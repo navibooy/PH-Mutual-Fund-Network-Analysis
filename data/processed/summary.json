@@ -1,0 +1,12 @@
+{
+  "rows_after_clean": 415,
+  "funds": 50,
+  "holdings": 245,
+  "bipartite_edges": 415,
+  "fund_fund_nodes": 50,
+  "fund_fund_edges": 261,
+  "fund_fund_density": 0.21306122448979592,
+  "holding_holding_nodes": 245,
+  "holding_holding_edges": 1299,
+  "output_dir": "data/processed"
+}

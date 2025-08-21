@@ -1,0 +1,2303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-08-21">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="bipartite" type="string" />
+      <attribute id="1" title="kind" type="string" />
+      <attribute id="2" title="Return_3Y" type="double" />
+      <attribute id="3" title="FundType" type="string" />
+    </attributes>
+    <nodes>
+      <node id="ABF Philippines Bond Index Fund" label="ABF Philippines Bond Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ALFM Growth Fund" label="ALFM Growth Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ALFM Money Market Fund" label="ALFM Money Market Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ALFM Peso Bond Fund" label="ALFM Peso Bond Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ATRAM Alpha Opportunity Fund, Inc." label="ATRAM Alpha Opportunity Fund, Inc.">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ATRAM Corporate Bond Fund, Inc." label="ATRAM Corporate Bond Fund, Inc.">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ATRAM Philippine Balanced Fund, Inc." label="ATRAM Philippine Balanced Fund, Inc.">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ATRAM Philippine Equity Opportunity Fund" label="ATRAM Philippine Equity Opportunity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ATRAM Unicapital Diversified Growth Fund" label="ATRAM Unicapital Diversified Growth Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI Equity Value Fund" label="BPI Equity Value Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI Philippine High Dividend Equity Fund" label="BPI Philippine High Dividend Equity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI Philippine Infrastructure Equity Index Fund" label="BPI Philippine Infrastructure Equity Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI Premium Bond Fund" label="BPI Premium Bond Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI Short Term Fund" label="BPI Short Term Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="BPI US Equity Index Feeder Fund (Php)" label="BPI US Equity Index Feeder Fund (Php)">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="First Metro Save and Learn Balanced Fund" label="First Metro Save and Learn Balanced Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." label="First Metro Save and Learn FOCCUS Dynamic Fund, Inc.">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="First Metro Save and Learn Money Market Fund" label="First Metro Save and Learn Money Market Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="MANULIFE EQUITY WEALTH FUND" label="MANULIFE EQUITY WEALTH FUND">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife American Growth Equity Feeder Fund" label="Manulife American Growth Equity Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Asia Best Select Equity Fund" label="Manulife Asia Best Select Equity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Asia Dynamic Bond Feeder Fund" label="Manulife Asia Dynamic Bond Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Dragon Growth Equity Feeder Fund" label="Manulife Dragon Growth Equity Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Global Healthcare Equity Feeder Fund" label="Manulife Global Healthcare Equity Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Global Multi-Asset Diversified Income Feeder Fund" label="Manulife Global Multi-Asset Diversified Income Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Global Technology Equity Feeder Fund" label="Manulife Global Technology Equity Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Global Thematic Opportunities Equity Feeder Fund" label="Manulife Global Thematic Opportunities Equity Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Income Builder Fund" label="Manulife Income Builder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Money Market Fund�" label="Manulife Money Market Fund�">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Manulife Stable Income Fund" label="Manulife Stable Income Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Odyssey Philippine High Conviction Equity Fund" label="Odyssey Philippine High Conviction Equity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="PAMI Equity Index Fund" label="PAMI Equity Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="PAMI Horizon Fund" label="PAMI Horizon Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="PhilEquity MSCI Philippines Index Fund" label="PhilEquity MSCI Philippines Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philam Bond Fund" label="Philam Bond Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philam Fund" label="Philam Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philam Managed Income Fund" label="Philam Managed Income Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philam Strategic Growth Fund" label="Philam Strategic Growth Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philequity Dividend Yield Fund" label="Philequity Dividend Yield Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philequity Fund" label="Philequity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philequity PSE Index Fund" label="Philequity PSE Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philippine Stock Index Fund" label="Philippine Stock Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Philippine Stock Index Fund (Unit Class)" label="Philippine Stock Index Fund (Unit Class)">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity Balanced Fund" label="Sun Life Prosperity Balanced Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity Bond Fund�" label="Sun Life Prosperity Bond Fund�">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity Equity Fund" label="Sun Life Prosperity Equity Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity GS Fund" label="Sun Life Prosperity GS Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity Peso Starter Fund" label="Sun Life Prosperity Peso Starter Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity Philippine Stock Index Fund" label="Sun Life Prosperity Philippine Stock Index Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="Sun Life Prosperity World Equity Index Feeder Fund" label="Sun Life Prosperity World Equity Index Feeder Fund">
+        <attvalues>
+          <attvalue for="0" value="fund" />
+          <attvalue for="1" value="fund" />
+          <attvalue for="2" value="NaN" />
+          <attvalue for="3" value="Unknown" />
+        </attvalues>
+      </node>
+      <node id="ACEN Corporation" label="ACEN Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="AIA Group Limited" label="AIA Group Limited">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="AMAZON.COM, INC." label="AMAZON.COM, INC.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="APPLE INC." label="APPLE INC.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="AREIT Inc." label="AREIT Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="AbbVie, Inc." label="AbbVie, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Abbott Laboratories" label="Abbott Laboratories">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Aboitiz Equity Ventures, Inc." label="Aboitiz Equity Ventures, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Aboitiz Equity Ventures, Inc. 2027" label="Aboitiz Equity Ventures, Inc. 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Aboitiz Power Corp." label="Aboitiz Power Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Aboitiz Power Corporation" label="Aboitiz Power Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Adobe Inc." label="Adobe Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alibaba Group Holding Limited" label="Alibaba Group Holding Limited">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet Inc" label="Alphabet Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet Inc A" label="Alphabet Inc A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet Inc C" label="Alphabet Inc C">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet Inc. Class A" label="Alphabet Inc. Class A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet, Inc. � Class A" label="Alphabet, Inc. � Class A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Alphabet, Inc. � Class C" label="Alphabet, Inc. � Class C">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Amazon.Com Inc" label="Amazon.Com Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Amazon.com Inc" label="Amazon.com Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Amazon.com, Inc." label="Amazon.com, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Amgen Inc." label="Amgen Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Anheuser-Busch InBev SA/NV Sponsored ADR" label="Anheuser-Busch InBev SA/NV Sponsored ADR">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Apple Inc" label="Apple Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Apple Inc." label="Apple Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Apple, Inc." label="Apple, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Areit, Inc." label="Areit, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="AstraZeneca PLC" label="AstraZeneca PLC">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ayala Corp." label="Ayala Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ayala Corporation" label="Ayala Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ayala Land Inc." label="Ayala Land Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ayala Land, Inc." label="Ayala Land, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BDO Unibank Inc." label="BDO Unibank Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BDO Unibank, Inc." label="BDO Unibank, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BDO Unibank, Inc. 2025" label="BDO Unibank, Inc. 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BROADCOM INC." label="BROADCOM INC.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 6/10/2025" label="BSP Bills 6/10/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 6/17/2025" label="BSP Bills 6/17/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 6/24/2025" label="BSP Bills 6/24/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 6/3/2025" label="BSP Bills 6/3/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 7/1/2025" label="BSP Bills 7/1/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 7/15/2025" label="BSP Bills 7/15/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 7/22/2025" label="BSP Bills 7/22/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 7/29/2025" label="BSP Bills 7/29/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BSP Bills 7/8/2025" label="BSP Bills 7/8/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="BYD Company Limited" label="BYD Company Limited">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Bank of the Philippine Islands" label="Bank of the Philippine Islands">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Berkshire Hathaway Inc" label="Berkshire Hathaway Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Broadcom Inc" label="Broadcom Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Broadcom, Inc." label="Broadcom, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" label="CLOUD SOFTWARE GROUP INC 9% 30/09/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="CMS ENERGY CORP 6.5% 01/06/2055" label="CMS ENERGY CORP 6.5% 01/06/2055">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Cheniere Energy, Inc." label="Cheniere Energy, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="China Banking Corporation" label="China Banking Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="China Construction Bank Corporation" label="China Construction Bank Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="China Merchants Bank Co., Ltd." label="China Merchants Bank Co., Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Converge ICT Solutions, Inc." label="Converge ICT Solutions, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Corporate Bond 2027" label="Corporate Bond 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Corporate Bond 2031" label="Corporate Bond 2031">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="DMCI Holdings, Inc." label="DMCI Holdings, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="DigiPlus Interactive Corporation" label="DigiPlus Interactive Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Eli Lilly and Company" label="Eli Lilly and Company">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" label="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" label="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FLI 27 R26" label="FLI 27 R26">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FVTPL PH GOV 6.375% 27 Jul 2030" label="FVTPL PH GOV 6.375% 27 Jul 2030">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 10-60" label="FXTN 10-60">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 10-69" label="FXTN 10-69">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 10-72" label="FXTN 10-72">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 10-73" label="FXTN 10-73">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 20-12" label="FXTN 20-12">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 20-27" label="FXTN 20-27">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="FXTN 5-77" label="FXTN 5-77">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond (2042)" label="Fixed Rate Treasury Bond (2042)">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond (2044)" label="Fixed Rate Treasury Bond (2044)">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond 2027" label="Fixed Rate Treasury Bond 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond 2032" label="Fixed Rate Treasury Bond 2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond 2035" label="Fixed Rate Treasury Bond 2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond 2042" label="Fixed Rate Treasury Bond 2042">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Bond 2044" label="Fixed Rate Treasury Bond 2044">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 1/10/2029" label="Fixed Rate Treasury Note 1/10/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 1/25/2034" label="Fixed Rate Treasury Note 1/25/2034">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 2025" label="Fixed Rate Treasury Note 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 2026" label="Fixed Rate Treasury Note 2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 2029" label="Fixed Rate Treasury Note 2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 2032" label="Fixed Rate Treasury Note 2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 4/22/2028" label="Fixed Rate Treasury Note 4/22/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 4/28/2035" label="Fixed Rate Treasury Note 4/28/2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 5/19/2029" label="Fixed Rate Treasury Note 5/19/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 5/4/2027" label="Fixed Rate Treasury Note 5/4/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 7/19/2031" label="Fixed Rate Treasury Note 7/19/2031">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 7/27/2030" label="Fixed Rate Treasury Note 7/27/2030">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 8/12/2028" label="Fixed Rate Treasury Note 8/12/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 9/15/2032" label="Fixed Rate Treasury Note 9/15/2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Fixed Rate Treasury Note 9/6/2027" label="Fixed Rate Treasury Note 9/6/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ginebra San Miguel, Inc." label="Ginebra San Miguel, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Globe Telecom, Inc." label="Globe Telecom, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HSBC Holdings Plc" label="HSBC Holdings Plc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC ACEN 6.0526% 22 Sep 2027" label="HTC ACEN 6.0526% 22 Sep 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC AEV 7.5321% 07 Dec 2029" label="HTC AEV 7.5321% 07 Dec 2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC NLEX 6.6407% 04 Jul 2025" label="HTC NLEX 6.6407% 04 Jul 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC PH GOV 5.875% 01 Mar 2032" label="HTC PH GOV 5.875% 01 Mar 2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC PH GOV 6.125% 22 Aug 2028" label="HTC PH GOV 6.125% 22 Aug 2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC RCB 4.18% 30 Jun 2026" label="HTC RCB 4.18% 30 Jun 2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC SMC 5.7613% 01 Mar 2027" label="HTC SMC 5.7613% 01 Mar 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC SMCGP 8.0288% 26 Jul 2032" label="HTC SMCGP 8.0288% 26 Jul 2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="HTC SMPH 5.0994% 15 Nov 2028" label="HTC SMPH 5.0994% 15 Nov 2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Hong Kong Exchanges &amp; Clearing Ltd." label="Hong Kong Exchanges &amp; Clearing Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="India Government Bond 7.17% 01/08/2028" label="India Government Bond 7.17% 01/08/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="India Government Bond 7.3% 06/19/2053" label="India Government Bond 7.3% 06/19/2053">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Indonesia Treasury Bond 6.125% 05/15/2028" label="Indonesia Treasury Bond 6.125% 05/15/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Indonesia Treasury Bond 6.75% 07/15/2035" label="Indonesia Treasury Bond 6.75% 07/15/2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Indonesia Treasury Bond 8.25% 05/15/2029" label="Indonesia Treasury Bond 8.25% 05/15/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Industrial and Commercial Bank of China Limited" label="Industrial and Commercial Bank of China Limited">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Int'l Container Terminal Services" label="Int'l Container Terminal Services">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Int'l Container Terminal Services, Inc." label="Int'l Container Terminal Services, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="International Container Terminal Services Inc." label="International Container Terminal Services Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="International Container Terminal Services, Inc." label="International Container Terminal Services, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Intuit Inc" label="Intuit Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Johnson &amp; Johnson" label="Johnson &amp; Johnson">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Jollibee Foods Corp." label="Jollibee Foods Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Jollibee Foods Corporation" label="Jollibee Foods Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="KKR &amp; Co Inc" label="KKR &amp; Co Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Korea Treasury Bond 2.375% 12/10/2031" label="Korea Treasury Bond 2.375% 12/10/2031">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Korea Treasury Bond 3.875% 12/10/2026" label="Korea Treasury Bond 3.875% 12/10/2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="L'oreal Sa" label="L'oreal Sa">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="MICROSOFT CORPORATION" label="MICROSOFT CORPORATION">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Manila Electric Co." label="Manila Electric Co.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Manila Electric Company" label="Manila Electric Company">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Manila Water Co., Inc." label="Manila Water Co., Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Manila Water Company" label="Manila Water Company">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Manila Water Company, Inc." label="Manila Water Company, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Mastercard Inc" label="Mastercard Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="McKesson Corporation" label="McKesson Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="MediaTek Inc" label="MediaTek Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Medtronic Plc" label="Medtronic Plc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Meituan" label="Meituan">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Meta Platforms Inc" label="Meta Platforms Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Meta Platforms Inc A" label="Meta Platforms Inc A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Meta Platforms, Inc. � Class A" label="Meta Platforms, Inc. � Class A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Metropolitan Bank &amp; Trust Co." label="Metropolitan Bank &amp; Trust Co.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Metropolitan Bank &amp; Trust Company" label="Metropolitan Bank &amp; Trust Company">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Microsoft Corp" label="Microsoft Corp">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Microsoft Corp." label="Microsoft Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Microsoft Corporation" label="Microsoft Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Money Market � Other Banks" label="Money Market � Other Banks">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="NVIDIA CORPORATION" label="NVIDIA CORPORATION">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="NVIDIA Corp" label="NVIDIA Corp">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Nasdaq, Inc." label="Nasdaq, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Nvidia Corp" label="Nvidia Corp">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Nvidia Corp." label="Nvidia Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 6.375% 27 Jul 2030" label="PH GOV 6.375% 27 Jul 2030">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 6.375% 28 Apr 2035" label="PH GOV 6.375% 28 Apr 2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 6.75% 15 Sep 2032" label="PH GOV 6.75% 15 Sep 2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 6.875% 10 Jan 2029" label="PH GOV 6.875% 10 Jan 2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 6.875% 23 May 2044" label="PH GOV 6.875% 23 May 2044">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PH GOV 8% 19 Jul 2031" label="PH GOV 8% 19 Jul 2031">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PLDT Inc." label="PLDT Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="PLDT, Inc." label="PLDT, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philex Mining Corporation" label="Philex Mining Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 3.625% 04/22/2028" label="Philippine Government Bond 3.625% 04/22/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 3.75% 08/12/2028" label="Philippine Government Bond 3.75% 08/12/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 4.625% 06/02/2027" label="Philippine Government Bond 4.625% 06/02/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 4.75% 05/04/2027" label="Philippine Government Bond 4.75% 05/04/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 4.875% 03/04/2027" label="Philippine Government Bond 4.875% 03/04/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 5.75% 03/07/2028" label="Philippine Government Bond 5.75% 03/07/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 6.125% 08/22/2028" label="Philippine Government Bond 6.125% 08/22/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 6.25% 02/14/2026" label="Philippine Government Bond 6.25% 02/14/2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 6.25% 02/28/2029" label="Philippine Government Bond 6.25% 02/28/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 6.5% 05/19/2029" label="Philippine Government Bond 6.5% 05/19/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 6.875% 01/10/2029" label="Philippine Government Bond 6.875% 01/10/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 7.5% 10/20/2032" label="Philippine Government Bond 7.5% 10/20/2032">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Government Bond 8.625% 09/06/2027" label="Philippine Government Bond 8.625% 09/06/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Long Distance Telephone Co." label="Philippine Long Distance Telephone Co.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Seven Corporation" label="Philippine Seven Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Treasury Bill 0% 02/18/2026" label="Philippine Treasury Bill 0% 02/18/2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Treasury Bill 0% 03/11/2026" label="Philippine Treasury Bill 0% 03/11/2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Treasury Bill 0% 05/13/2026" label="Philippine Treasury Bill 0% 05/13/2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Philippine Treasury Bill 0% 06/04/2025" label="Philippine Treasury Bill 0% 06/04/2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Ping An Insurance (Group) Company of China, Ltd." label="Ping An Insurance (Group) Company of China, Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="RL Commercial REIT, Inc." label="RL Commercial REIT, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="RTB 05-14" label="RTB 05-14">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="RTB 05-18" label="RTB 05-18">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Republic Services Inc" label="Republic Services Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond (2028)" label="Retail Treasury Bond (2028)">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 2/28/2029" label="Retail Treasury Bond 2/28/2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 2025" label="Retail Treasury Bond 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 2027" label="Retail Treasury Bond 2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 2028" label="Retail Treasury Bond 2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 2029" label="Retail Treasury Bond 2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 3/4/2027" label="Retail Treasury Bond 3/4/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 3/7/2028" label="Retail Treasury Bond 3/7/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 6/2/2027" label="Retail Treasury Bond 6/2/2027">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Retail Treasury Bond 8/22/2028" label="Retail Treasury Bond 8/22/2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Roper Technologies Inc" label="Roper Technologies Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SK hynix Inc." label="SK hynix Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SM Investments Corp." label="SM Investments Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SM Investments Corporation" label="SM Investments Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SM Prime Holdings Inc." label="SM Prime Holdings Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SM Prime Holdings, Inc" label="SM Prime Holdings, Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SM Prime Holdings, Inc." label="SM Prime Holdings, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" label="SPDR� Bloomberg Global Aggregate Bond UCITS ETF">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Samsung Electronics Co., Ltd." label="Samsung Electronics Co., Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="San Miguel Food and Beverages, Inc." label="San Miguel Food and Beverages, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Security Bank Corporation" label="Security Bank Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Semirara Mining Corp." label="Semirara Mining Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Servicenow Inc" label="Servicenow Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Stryker Corporation" label="Stryker Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Synergy Grid and Development Phil., Inc." label="Synergy Grid and Development Phil., Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Synopsys Inc" label="Synopsys Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Taiwan Semiconductor Manufacturing Co Ltd" label="Taiwan Semiconductor Manufacturing Co Ltd">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Taiwan Semiconductor Manufacturing Co. Ltd." label="Taiwan Semiconductor Manufacturing Co. Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Taiwan Semiconductor Manufacturing Co., Ltd." label="Taiwan Semiconductor Manufacturing Co., Ltd.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Tenaga Nasional Bhd" label="Tenaga Nasional Bhd">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Tencent Holdings Ltd" label="Tencent Holdings Ltd">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Tesla Inc" label="Tesla Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Tesla, Inc." label="Tesla, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="The Keepers Holdings, Inc." label="The Keepers Holdings, Inc.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Thermo Fisher Scientific Inc" label="Thermo Fisher Scientific Inc">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Time Deposit" label="Time Deposit">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Time Deposit 2025" label="Time Deposit 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Treasury Bill 2025" label="Treasury Bill 2025">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Treasury Bill 2026" label="Treasury Bill 2026">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Treasury Bond 2028" label="Treasury Bond 2028">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Treasury Bond 2029" label="Treasury Bond 2029">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Treasury Bond 2035" label="Treasury Bond 2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="United States Treasury Note/Bond 4.625% 02/15/2035" label="United States Treasury Note/Bond 4.625% 02/15/2035">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="United States Treasury Note/Bond 4.625% 02/15/2055" label="United States Treasury Note/Bond 4.625% 02/15/2055">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="UnitedHealth Group Incorporated" label="UnitedHealth Group Incorporated">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Universal Robina Corp." label="Universal Robina Corp.">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Universal Robina Corporation" label="Universal Robina Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="VENTURE GLOBAL LNG INC 9" label="VENTURE GLOBAL LNG INC 9">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Workday, Inc. Class A" label="Workday, Inc. Class A">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="Xiaomi Corporation" label="Xiaomi Corporation">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="iShares Core Global Aggregate Bond UCITS ETF" label="iShares Core Global Aggregate Bond UCITS ETF">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="iShares MSCI ACWI ETF" label="iShares MSCI ACWI ETF">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+      <node id="iShares MSCI ACWI UCITS ETF" label="iShares MSCI ACWI UCITS ETF">
+        <attvalues>
+          <attvalue for="0" value="holding" />
+          <attvalue for="1" value="holding" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 7/19/2031" id="0" weight="0.0696" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 1/10/2029" id="1" weight="0.0547" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 9/15/2032" id="2" weight="0.053" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 1/25/2034" id="3" weight="0.0528" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 4/28/2035" id="4" weight="0.0461" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 7/27/2030" id="5" weight="0.043" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 4/22/2028" id="6" weight="0.0403" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 8/12/2028" id="7" weight="0.0385" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 5/4/2027" id="8" weight="0.0381" />
+      <edge source="ABF Philippines Bond Index Fund" target="Fixed Rate Treasury Note 5/19/2029" id="9" weight="0.0373" />
+      <edge source="ALFM Growth Fund" target="Int'l Container Terminal Services, Inc." id="10" weight="0.1164" />
+      <edge source="ALFM Growth Fund" target="Bank of the Philippine Islands" id="11" weight="0.10679999999999999" />
+      <edge source="ALFM Growth Fund" target="BDO Unibank, Inc." id="12" weight="0.1061" />
+      <edge source="ALFM Growth Fund" target="SM Investments Corporation" id="13" weight="0.10300000000000001" />
+      <edge source="ALFM Growth Fund" target="SM Prime Holdings, Inc." id="14" weight="0.0765" />
+      <edge source="ALFM Money Market Fund" target="Retail Treasury Bond 2025" id="15" weight="0.0565" />
+      <edge source="ALFM Money Market Fund" target="Fixed Rate Treasury Note 2026" id="16" weight="0.0504" />
+      <edge source="ALFM Money Market Fund" target="Fixed Rate Treasury Note 2029" id="17" weight="0.0471" />
+      <edge source="ALFM Money Market Fund" target="BDO Unibank, Inc. 2025" id="18" weight="0.038599999999999995" />
+      <edge source="ALFM Money Market Fund" target="Retail Treasury Bond 2027" id="19" weight="0.028399999999999998" />
+      <edge source="ALFM Peso Bond Fund" target="Retail Treasury Bond 2029" id="20" weight="0.0816" />
+      <edge source="ALFM Peso Bond Fund" target="Retail Treasury Bond 2028" id="21" weight="0.0608" />
+      <edge source="ALFM Peso Bond Fund" target="Fixed Rate Treasury Note 2032" id="22" weight="0.0432" />
+      <edge source="ALFM Peso Bond Fund" target="Fixed Rate Treasury Note 2025" id="23" weight="0.037599999999999995" />
+      <edge source="ALFM Peso Bond Fund" target="Aboitiz Equity Ventures, Inc. 2027" id="24" weight="0.0345" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="DigiPlus Interactive Corporation" id="25" weight="0.1465" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="RL Commercial REIT, Inc." id="26" weight="0.0861" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Manila Water Company" id="27" weight="0.0842" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Philex Mining Corporation" id="28" weight="0.0509" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="The Keepers Holdings, Inc." id="29" weight="0.050499999999999996" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Converge ICT Solutions, Inc." id="30" weight="0.0493" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Synergy Grid and Development Phil., Inc." id="31" weight="0.0471" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Philippine Seven Corporation" id="32" weight="0.046" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Ginebra San Miguel, Inc." id="33" weight="0.044199999999999996" />
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Security Bank Corporation" id="34" weight="0.039" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC PH GOV 6.125% 22 Aug 2028" id="35" weight="0.18460000000000001" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC AEV 7.5321% 07 Dec 2029" id="36" weight="0.0748" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC ACEN 6.0526% 22 Sep 2027" id="37" weight="0.0718" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC SMCGP 8.0288% 26 Jul 2032" id="38" weight="0.0547" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC RCB 4.18% 30 Jun 2026" id="39" weight="0.0524" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC NLEX 6.6407% 04 Jul 2025" id="40" weight="0.0509" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC SMPH 5.0994% 15 Nov 2028" id="41" weight="0.0467" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC SMC 5.7613% 01 Mar 2027" id="42" weight="0.0436" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="HTC PH GOV 5.875% 01 Mar 2032" id="43" weight="0.0418" />
+      <edge source="ATRAM Corporate Bond Fund, Inc." target="FVTPL PH GOV 6.375% 27 Jul 2030" id="44" weight="0.04019999999999999" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PH GOV 6.875% 23 May 2044" id="45" weight="0.18239999999999998" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="BDO Unibank, Inc." id="46" weight="0.0687" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PH GOV 6.375% 27 Jul 2030" id="47" weight="0.0649" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PH GOV 6.375% 28 Apr 2035" id="48" weight="0.059800000000000006" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="International Container Terminal Services, Inc." id="49" weight="0.0576" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PH GOV 6.75% 15 Sep 2032" id="50" weight="0.053399999999999996" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="SM Investments Corporation" id="51" weight="0.053099999999999994" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="DigiPlus Interactive Corporation" id="52" weight="0.0394" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Ayala Land, Inc." id="53" weight="0.0374" />
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PH GOV 8% 19 Jul 2031" id="54" weight="0.0374" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="BDO Unibank, Inc." id="55" weight="0.13140000000000002" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="SM Investments Corporation" id="56" weight="0.1272" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="International Container Terminal Services, Inc." id="57" weight="0.1076" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Bank of the Philippine Islands" id="58" weight="0.0781" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="SM Prime Holdings, Inc." id="59" weight="0.0693" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Ayala Land, Inc." id="60" weight="0.0622" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Metropolitan Bank &amp; Trust Company" id="61" weight="0.0453" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="DigiPlus Interactive Corporation" id="62" weight="0.0387" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Converge ICT Solutions, Inc." id="63" weight="0.0354" />
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Jollibee Foods Corporation" id="64" weight="0.030600000000000002" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PH GOV 6.875% 23 May 2044" id="65" weight="0.1231" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="66" weight="0.11789999999999999" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="iShares MSCI ACWI UCITS ETF" id="67" weight="0.10880000000000001" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="iShares MSCI ACWI ETF" id="68" weight="0.0782" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="iShares Core Global Aggregate Bond UCITS ETF" id="69" weight="0.07429999999999999" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PH GOV 6.875% 10 Jan 2029" id="70" weight="0.049400000000000006" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="BDO Unibank, Inc." id="71" weight="0.0393" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="SM Investments Corporation" id="72" weight="0.0373" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PH GOV 6.375% 28 Apr 2035" id="73" weight="0.0316" />
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PH GOV 6.375% 27 Jul 2030" id="74" weight="0.031400000000000004" />
+      <edge source="BPI Equity Value Fund" target="SM Investments Corporation" id="75" weight="0.1404" />
+      <edge source="BPI Equity Value Fund" target="Bank of the Philippine Islands" id="76" weight="0.1094" />
+      <edge source="BPI Equity Value Fund" target="Int'l Container Terminal Services, Inc." id="77" weight="0.1063" />
+      <edge source="BPI Equity Value Fund" target="BDO Unibank, Inc." id="78" weight="0.1056" />
+      <edge source="BPI Equity Value Fund" target="SM Prime Holdings, Inc." id="79" weight="0.0639" />
+      <edge source="BPI Equity Value Fund" target="Ayala Corporation" id="80" weight="0.0538" />
+      <edge source="BPI Equity Value Fund" target="RL Commercial REIT, Inc." id="81" weight="0.0524" />
+      <edge source="BPI Equity Value Fund" target="Metropolitan Bank &amp; Trust Co." id="82" weight="0.0414" />
+      <edge source="BPI Equity Value Fund" target="Manila Electric Company" id="83" weight="0.04" />
+      <edge source="BPI Equity Value Fund" target="Ayala Land, Inc." id="84" weight="0.0388" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Bank of the Philippine Islands" id="85" weight="0.1139" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Int'l Container Terminal Services, Inc." id="86" weight="0.1134" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Manila Electric Company" id="87" weight="0.10949999999999999" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="BDO Unibank, Inc." id="88" weight="0.0981" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="PLDT Inc." id="89" weight="0.0931" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Globe Telecom, Inc." id="90" weight="0.0678" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Metropolitan Bank &amp; Trust Co." id="91" weight="0.06280000000000001" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="AREIT Inc." id="92" weight="0.059800000000000006" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="RL Commercial REIT, Inc." id="93" weight="0.0559" />
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Semirara Mining Corp." id="94" weight="0.0443" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Int'l Container Terminal Services, Inc." id="95" weight="0.4138" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Manila Electric Company" id="96" weight="0.1572" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="PLDT Inc." id="97" weight="0.1073" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Aboitiz Equity Ventures, Inc." id="98" weight="0.0851" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Globe Telecom, Inc." id="99" weight="0.0536" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Aboitiz Power Corp." id="100" weight="0.0432" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Manila Water Company, Inc." id="101" weight="0.0348" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="DMCI Holdings, Inc." id="102" weight="0.0346" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Semirara Mining Corp." id="103" weight="0.0325" />
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="ACEN Corporation" id="104" weight="0.024" />
+      <edge source="BPI Premium Bond Fund" target="Retail Treasury Bond 2/28/2029" id="105" weight="0.16920000000000002" />
+      <edge source="BPI Premium Bond Fund" target="Retail Treasury Bond 3/4/2027" id="106" weight="0.13449999999999998" />
+      <edge source="BPI Premium Bond Fund" target="Retail Treasury Bond 6/2/2027" id="107" weight="0.11539999999999999" />
+      <edge source="BPI Premium Bond Fund" target="Fixed Rate Treasury Note 7/19/2031" id="108" weight="0.0934" />
+      <edge source="BPI Premium Bond Fund" target="Retail Treasury Bond 3/7/2028" id="109" weight="0.0782" />
+      <edge source="BPI Premium Bond Fund" target="Fixed Rate Treasury Note 1/10/2029" id="110" weight="0.0661" />
+      <edge source="BPI Premium Bond Fund" target="Time Deposit" id="111" weight="0.049100000000000005" />
+      <edge source="BPI Premium Bond Fund" target="Fixed Rate Treasury Note 9/6/2027" id="112" weight="0.0458" />
+      <edge source="BPI Premium Bond Fund" target="Retail Treasury Bond 8/22/2028" id="113" weight="0.0446" />
+      <edge source="BPI Premium Bond Fund" target="Fixed Rate Treasury Note 8/12/2028" id="114" weight="0.0285" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 6/24/2025" id="115" weight="0.0824" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 6/17/2025" id="116" weight="0.0747" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 6/3/2025" id="117" weight="0.0712" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 6/10/2025" id="118" weight="0.0712" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 7/1/2025" id="119" weight="0.071" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 7/22/2025" id="120" weight="0.0708" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 7/15/2025" id="121" weight="0.0567" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 7/29/2025" id="122" weight="0.056600000000000004" />
+      <edge source="BPI Short Term Fund" target="BSP Bills 7/8/2025" id="123" weight="0.0436" />
+      <edge source="BPI Short Term Fund" target="Time Deposit" id="124" weight="0.024399999999999998" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Microsoft Corp" id="125" weight="0.0681" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="NVIDIA Corp" id="126" weight="0.0659" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Apple Inc" id="127" weight="0.0601" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Amazon.com Inc" id="128" weight="0.0385" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Meta Platforms Inc A" id="129" weight="0.0282" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Broadcom Inc" id="130" weight="0.0226" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Alphabet Inc A" id="131" weight="0.0199" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Tesla Inc" id="132" weight="0.019299999999999998" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Berkshire Hathaway Inc" id="133" weight="0.0184" />
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Alphabet Inc C" id="134" weight="0.0163" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="SM Investments Corporation" id="135" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="BDO Unibank, Inc." id="136" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="International Container Terminal Services, Inc." id="137" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="Bank of the Philippine Islands" id="138" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="Ayala Land, Inc." id="139" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="FXTN 10-73" id="140" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="RTB 05-18" id="141" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="FXTN 10-72" id="142" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="FXTN 20-27" id="143" weight="0.1" />
+      <edge source="First Metro Save and Learn Balanced Fund" target="San Miguel Food and Beverages, Inc." id="144" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="FXTN 10-73" id="145" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="RTB 05-18" id="146" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="FXTN 10-72" id="147" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="FXTN 20-27" id="148" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="FXTN 10-69" id="149" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="PLDT, Inc." id="150" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Metropolitan Bank &amp; Trust Company" id="151" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Manila Electric Company" id="152" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Aboitiz Power Corporation" id="153" weight="0.1" />
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Universal Robina Corporation" id="154" weight="0.1" />
+      <edge source="First Metro Save and Learn Money Market Fund" target="FXTN 10-60" id="155" weight="0.15" />
+      <edge source="First Metro Save and Learn Money Market Fund" target="RTB 05-14" id="156" weight="0.15" />
+      <edge source="First Metro Save and Learn Money Market Fund" target="FXTN 5-77" id="157" weight="0.15" />
+      <edge source="First Metro Save and Learn Money Market Fund" target="FLI 27 R26" id="158" weight="0.15" />
+      <edge source="First Metro Save and Learn Money Market Fund" target="FXTN 20-12" id="159" weight="0.15" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="SM Investments Corporation" id="160" weight="0.1406" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="International Container Terminal Services, Inc." id="161" weight="0.1272" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="BDO Unibank, Inc." id="162" weight="0.1114" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Bank of the Philippine Islands" id="163" weight="0.10550000000000001" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="SM Prime Holdings, Inc." id="164" weight="0.07339999999999999" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Metropolitan Bank &amp; Trust Co." id="165" weight="0.057300000000000004" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Ayala Corp." id="166" weight="0.054900000000000004" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Manila Electric Co." id="167" weight="0.0533" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Ayala Land Inc." id="168" weight="0.048" />
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Jollibee Foods Corp." id="169" weight="0.0467" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Amazon.com, Inc." id="170" weight="0.07200000000000001" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Apple Inc." id="171" weight="0.061799999999999994" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Alphabet Inc. Class A" id="172" weight="0.0553" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Cheniere Energy, Inc." id="173" weight="0.052199999999999996" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Microsoft Corporation" id="174" weight="0.044000000000000004" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Workday, Inc. Class A" id="175" weight="0.041299999999999996" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="KKR &amp; Co Inc" id="176" weight="0.0391" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Anheuser-Busch InBev SA/NV Sponsored ADR" id="177" weight="0.0333" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Adobe Inc." id="178" weight="0.031200000000000002" />
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Nasdaq, Inc." id="179" weight="0.030899999999999997" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Taiwan Semiconductor Manufacturing Co., Ltd." id="180" weight="0.0973" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Tencent Holdings Ltd" id="181" weight="0.056799999999999996" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Alibaba Group Holding Limited" id="182" weight="0.0382" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Industrial and Commercial Bank of China Limited" id="183" weight="0.0377" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Samsung Electronics Co., Ltd." id="184" weight="0.0308" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="SK hynix Inc." id="185" weight="0.0304" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Hong Kong Exchanges &amp; Clearing Ltd." id="186" weight="0.0288" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="HSBC Holdings Plc" id="187" weight="0.0279" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="MediaTek Inc" id="188" weight="0.027200000000000002" />
+      <edge source="Manulife Asia Best Select Equity Fund" target="Tenaga Nasional Bhd" id="189" weight="0.026099999999999998" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="190" weight="0.0643" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="India Government Bond 7.3% 06/19/2053" id="191" weight="0.0398" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="India Government Bond 7.17% 01/08/2028" id="192" weight="0.0387" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Philippine Government Bond 7.5% 10/20/2032" id="193" weight="0.0361" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Korea Treasury Bond 3.875% 12/10/2026" id="194" weight="0.0361" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="195" weight="0.0323" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Indonesia Treasury Bond 6.125% 05/15/2028" id="196" weight="0.0318" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Indonesia Treasury Bond 8.25% 05/15/2029" id="197" weight="0.027200000000000002" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Korea Treasury Bond 2.375% 12/10/2031" id="198" weight="0.0269" />
+      <edge source="Manulife Asia Dynamic Bond Feeder Fund" target="Indonesia Treasury Bond 6.75% 07/15/2035" id="199" weight="0.026000000000000002" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Tencent Holdings Ltd" id="200" weight="0.0946" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Alibaba Group Holding Limited" id="201" weight="0.0909" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Xiaomi Corporation" id="202" weight="0.0562" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="China Construction Bank Corporation" id="203" weight="0.0535" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="AIA Group Limited" id="204" weight="0.0418" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Meituan" id="205" weight="0.038599999999999995" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Hong Kong Exchanges &amp; Clearing Ltd." id="206" weight="0.0336" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="BYD Company Limited" id="207" weight="0.025699999999999997" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="China Merchants Bank Co., Ltd." id="208" weight="0.0252" />
+      <edge source="Manulife Dragon Growth Equity Feeder Fund" target="Ping An Insurance (Group) Company of China, Ltd." id="209" weight="0.025" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Eli Lilly and Company" id="210" weight="0.0925" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="AstraZeneca PLC" id="211" weight="0.0591" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Stryker Corporation" id="212" weight="0.0542" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="AbbVie, Inc." id="213" weight="0.050300000000000004" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Medtronic Plc" id="214" weight="0.04650000000000001" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="McKesson Corporation" id="215" weight="0.0452" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Abbott Laboratories" id="216" weight="0.0429" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Amgen Inc." id="217" weight="0.0387" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="Johnson &amp; Johnson" id="218" weight="0.037000000000000005" />
+      <edge source="Manulife Global Healthcare Equity Feeder Fund" target="UnitedHealth Group Incorporated" id="219" weight="0.0339" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="220" weight="0.0196" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="221" weight="0.0108" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="NVIDIA CORPORATION" id="222" weight="0.0104" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="MICROSOFT CORPORATION" id="223" weight="0.0087" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="APPLE INC." id="224" weight="0.0070999999999999995" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="AMAZON.COM, INC." id="225" weight="0.0066" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="BROADCOM INC." id="226" weight="0.006500000000000001" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="VENTURE GLOBAL LNG INC 9" id="227" weight="0.0045000000000000005" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" id="228" weight="0.0034000000000000002" />
+      <edge source="Manulife Global Multi-Asset Diversified Income Feeder Fund" target="CMS ENERGY CORP 6.5% 01/06/2055" id="229" weight="0.0032" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Nvidia Corp" id="230" weight="0.0993" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Microsoft Corp" id="231" weight="0.0889" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Broadcom Inc" id="232" weight="0.07519999999999999" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Apple Inc" id="233" weight="0.038599999999999995" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Taiwan Semiconductor Manufacturing Co Ltd" id="234" weight="0.0323" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Servicenow Inc" id="235" weight="0.0304" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Amazon.Com Inc" id="236" weight="0.0296" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Synopsys Inc" id="237" weight="0.025699999999999997" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Meta Platforms Inc" id="238" weight="0.022799999999999997" />
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Mastercard Inc" id="239" weight="0.0215" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Microsoft Corp" id="240" weight="0.0414" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Republic Services Inc" id="241" weight="0.0338" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Roper Technologies Inc" id="242" weight="0.0318" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Alphabet Inc" id="243" weight="0.0311" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Intuit Inc" id="244" weight="0.030600000000000002" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Amazon.Com Inc" id="245" weight="0.0296" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Nvidia Corp" id="246" weight="0.0281" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Thermo Fisher Scientific Inc" id="247" weight="0.0278" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="Meta Platforms Inc" id="248" weight="0.0274" />
+      <edge source="Manulife Global Thematic Opportunities Equity Feeder Fund" target="L'oreal Sa" id="249" weight="0.0273" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 6.25% 02/28/2029" id="250" weight="0.1297" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 4.875% 03/04/2027" id="251" weight="0.08900000000000001" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 5.75% 03/07/2028" id="252" weight="0.08410000000000001" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 6.875% 01/10/2029" id="253" weight="0.083" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 4.625% 06/02/2027" id="254" weight="0.0706" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 6.125% 08/22/2028" id="255" weight="0.062400000000000004" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 3.625% 04/22/2028" id="256" weight="0.061399999999999996" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 6.5% 05/19/2029" id="257" weight="0.0565" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 3.75% 08/12/2028" id="258" weight="0.0481" />
+      <edge source="Manulife Income Builder Fund" target="Philippine Government Bond 4.75% 05/04/2027" id="259" weight="0.0472" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" id="260" weight="0.16519999999999999" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" id="261" weight="0.0958" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" id="262" weight="0.0868" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="263" weight="0.086" />
+      <edge source="Manulife Money Market Fund�" target="Philippine Treasury Bill 0% 02/18/2026" id="264" weight="0.0675" />
+      <edge source="Manulife Money Market Fund�" target="Philippine Treasury Bill 0% 05/13/2026" id="265" weight="0.0634" />
+      <edge source="Manulife Money Market Fund�" target="Philippine Treasury Bill 0% 03/11/2026" id="266" weight="0.0623" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" id="267" weight="0.0521" />
+      <edge source="Manulife Money Market Fund�" target="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" id="268" weight="0.052000000000000005" />
+      <edge source="Manulife Money Market Fund�" target="Philippine Treasury Bill 0% 06/04/2025" id="269" weight="0.031" />
+      <edge source="Manulife Stable Income Fund" target="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" id="270" weight="0.3015" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 4.625% 06/02/2027" id="271" weight="0.0975" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 6.25% 02/28/2029" id="272" weight="0.09449999999999999" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 3.625% 04/22/2028" id="273" weight="0.09300000000000001" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 8.625% 09/06/2027" id="274" weight="0.0825" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 6.25% 02/14/2026" id="275" weight="0.0713" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 4.75% 05/04/2027" id="276" weight="0.0653" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 6.125% 08/22/2028" id="277" weight="0.062" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 4.875% 03/04/2027" id="278" weight="0.060700000000000004" />
+      <edge source="Manulife Stable Income Fund" target="Philippine Government Bond 5.75% 03/07/2028" id="279" weight="0.053099999999999994" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="SM Investments Corporation" id="280" weight="0.1341" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Int'l Container Terminal Services, Inc." id="281" weight="0.12560000000000002" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="BDO Unibank, Inc." id="282" weight="0.1061" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Bank of the Philippine Islands" id="283" weight="0.102" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="SM Prime Holdings, Inc." id="284" weight="0.073" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Ayala Land, Inc." id="285" weight="0.0643" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Ayala Corporation" id="286" weight="0.048799999999999996" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Metropolitan Bank &amp; Trust Co." id="287" weight="0.0484" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Jollibee Foods Corp." id="288" weight="0.0368" />
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Universal Robina Corp." id="289" weight="0.030699999999999998" />
+      <edge source="PAMI Equity Index Fund" target="SM Investments Corporation" id="290" weight="0.1351" />
+      <edge source="PAMI Equity Index Fund" target="Int'l Container Terminal Services, Inc." id="291" weight="0.1158" />
+      <edge source="PAMI Equity Index Fund" target="BDO Unibank, Inc." id="292" weight="0.1025" />
+      <edge source="PAMI Equity Index Fund" target="Bank of the Philippine Islands" id="293" weight="0.0986" />
+      <edge source="PAMI Equity Index Fund" target="SM Prime Holdings, Inc." id="294" weight="0.0661" />
+      <edge source="PAMI Horizon Fund" target="Retail Treasury Bond (2028)" id="295" weight="0.1198" />
+      <edge source="PAMI Horizon Fund" target="Fixed Rate Treasury Bond (2042)" id="296" weight="0.0679" />
+      <edge source="PAMI Horizon Fund" target="Int'l Container Terminal Services, Inc." id="297" weight="0.0613" />
+      <edge source="PAMI Horizon Fund" target="SM Investments Corporation" id="298" weight="0.0605" />
+      <edge source="PAMI Horizon Fund" target="Fixed Rate Treasury Bond (2044)" id="299" weight="0.0587" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="SM Investments Corporation" id="300" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="International Container Terminal Services, Inc." id="301" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="BDO Unibank Inc." id="302" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Bank of the Philippine Islands" id="303" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="SM Prime Holdings Inc." id="304" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Ayala Corporation" id="305" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Manila Electric Company" id="306" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Metropolitan Bank &amp; Trust Co." id="307" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Ayala Land Inc." id="308" weight="0.1" />
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Jollibee Foods Corp." id="309" weight="0.1" />
+      <edge source="Philam Bond Fund" target="Retail Treasury Bond 2029" id="310" weight="0.34240000000000004" />
+      <edge source="Philam Bond Fund" target="Fixed Rate Treasury Bond 2035" id="311" weight="0.1545" />
+      <edge source="Philam Bond Fund" target="Time Deposit 2025" id="312" weight="0.1134" />
+      <edge source="Philam Bond Fund" target="Fixed Rate Treasury Bond 2032" id="313" weight="0.09820000000000001" />
+      <edge source="Philam Bond Fund" target="Fixed Rate Treasury Bond 2044" id="314" weight="0.07719999999999999" />
+      <edge source="Philam Fund" target="Fixed Rate Treasury Bond 2042" id="315" weight="0.0958" />
+      <edge source="Philam Fund" target="Time Deposit 2025" id="316" weight="0.073" />
+      <edge source="Philam Fund" target="SM Investments Corporation" id="317" weight="0.0616" />
+      <edge source="Philam Fund" target="Fixed Rate Treasury Bond 2032" id="318" weight="0.060700000000000004" />
+      <edge source="Philam Fund" target="Int'l Container Terminal Services, Inc." id="319" weight="0.057699999999999994" />
+      <edge source="Philam Managed Income Fund" target="Retail Treasury Bond 2029" id="320" weight="0.1507" />
+      <edge source="Philam Managed Income Fund" target="Fixed Rate Treasury Bond 2027" id="321" weight="0.1359" />
+      <edge source="Philam Managed Income Fund" target="Retail Treasury Bond 2028" id="322" weight="0.1168" />
+      <edge source="Philam Managed Income Fund" target="Treasury Bill 2025" id="323" weight="0.0824" />
+      <edge source="Philam Strategic Growth Fund" target="Int'l Container Terminal Services, Inc." id="324" weight="0.11449999999999999" />
+      <edge source="Philam Strategic Growth Fund" target="Bank of the Philippine Islands" id="325" weight="0.1075" />
+      <edge source="Philam Strategic Growth Fund" target="BDO Unibank, Inc." id="326" weight="0.1063" />
+      <edge source="Philam Strategic Growth Fund" target="SM Investments Corporation" id="327" weight="0.10339999999999999" />
+      <edge source="Philam Strategic Growth Fund" target="SM Prime Holdings, Inc." id="328" weight="0.07769999999999999" />
+      <edge source="Philequity Dividend Yield Fund" target="Areit, Inc." id="329" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Manila Electric Co." id="330" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="International Container Terminal Services, Inc." id="331" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Globe Telecom, Inc." id="332" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Philippine Long Distance Telephone Co." id="333" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="RL Commercial REIT, Inc." id="334" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Aboitiz Power Corp." id="335" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="DMCI Holdings, Inc." id="336" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Manila Water Co., Inc." id="337" weight="0.07" />
+      <edge source="Philequity Dividend Yield Fund" target="Metropolitan Bank &amp; Trust Co." id="338" weight="0.07" />
+      <edge source="Philequity Fund" target="SM Investments Corp." id="339" weight="0.07" />
+      <edge source="Philequity Fund" target="International Container Terminal Services, Inc." id="340" weight="0.07" />
+      <edge source="Philequity Fund" target="Bank of the Philippine Islands" id="341" weight="0.07" />
+      <edge source="Philequity Fund" target="BDO Unibank, Inc." id="342" weight="0.07" />
+      <edge source="Philequity Fund" target="SM Prime Holdings, Inc." id="343" weight="0.07" />
+      <edge source="Philequity Fund" target="Jollibee Foods Corp." id="344" weight="0.07" />
+      <edge source="Philequity Fund" target="Metropolitan Bank &amp; Trust Co." id="345" weight="0.07" />
+      <edge source="Philequity Fund" target="Ayala Corp." id="346" weight="0.07" />
+      <edge source="Philequity Fund" target="Manila Electric Co." id="347" weight="0.07" />
+      <edge source="Philequity Fund" target="Ayala Land, Inc." id="348" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="SM Investments Corp." id="349" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="International Container Terminal Services, Inc." id="350" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Bank of the Philippine Islands" id="351" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="BDO Unibank, Inc." id="352" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="SM Prime Holdings, Inc." id="353" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Jollibee Foods Corp." id="354" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Metropolitan Bank &amp; Trust Co." id="355" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Ayala Corp." id="356" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Manila Electric Co." id="357" weight="0.07" />
+      <edge source="Philequity PSE Index Fund" target="Ayala Land, Inc." id="358" weight="0.07" />
+      <edge source="Philippine Stock Index Fund" target="SM Investments Corporation" id="359" weight="0.1325" />
+      <edge source="Philippine Stock Index Fund" target="Int'l Container Terminal Services, Inc." id="360" weight="0.1137" />
+      <edge source="Philippine Stock Index Fund" target="BDO Unibank, Inc." id="361" weight="0.1005" />
+      <edge source="Philippine Stock Index Fund" target="Bank of the Philippine Islands" id="362" weight="0.0967" />
+      <edge source="Philippine Stock Index Fund" target="SM Prime Holdings, Inc." id="363" weight="0.06480000000000001" />
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="SM Investments Corporation" id="364" weight="0.13269999999999998" />
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="Int'l Container Terminal Services" id="365" weight="0.11380000000000001" />
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="BDO Unibank, Inc." id="366" weight="0.10060000000000001" />
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="Bank of the Philippine Islands" id="367" weight="0.09699999999999999" />
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="SM Prime Holdings, Inc" id="368" weight="0.0649" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="International Container Terminal Services Inc." id="369" weight="0.0729" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="SM Investments Corporation" id="370" weight="0.07" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="BDO Unibank Inc." id="371" weight="0.0687" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="Bank of the Philippine Islands" id="372" weight="0.06709999999999999" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="Metropolitan Bank &amp; Trust Co." id="373" weight="0.044199999999999996" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="Treasury Bond 2029" id="374" weight="0.1602" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="Treasury Bond 2035" id="375" weight="0.0253" />
+      <edge source="Sun Life Prosperity Balanced Fund" target="Corporate Bond 2027" id="376" weight="0.0191" />
+      <edge source="Sun Life Prosperity Bond Fund�" target="Treasury Bond 2029" id="377" weight="0.3109" />
+      <edge source="Sun Life Prosperity Bond Fund�" target="Treasury Bond 2035" id="378" weight="0.053099999999999994" />
+      <edge source="Sun Life Prosperity Equity Fund" target="International Container Terminal Services Inc." id="379" weight="0.1457" />
+      <edge source="Sun Life Prosperity Equity Fund" target="SM Investments Corporation" id="380" weight="0.1301" />
+      <edge source="Sun Life Prosperity Equity Fund" target="BDO Unibank Inc." id="381" weight="0.1285" />
+      <edge source="Sun Life Prosperity Equity Fund" target="Bank of the Philippine Islands" id="382" weight="0.12240000000000001" />
+      <edge source="Sun Life Prosperity Equity Fund" target="Metropolitan Bank &amp; Trust Co." id="383" weight="0.0721" />
+      <edge source="Sun Life Prosperity Equity Fund" target="Jollibee Foods Corporation" id="384" weight="0.0629" />
+      <edge source="Sun Life Prosperity Equity Fund" target="SM Prime Holdings Inc." id="385" weight="0.060599999999999994" />
+      <edge source="Sun Life Prosperity Equity Fund" target="Ayala Land Inc." id="386" weight="0.038900000000000004" />
+      <edge source="Sun Life Prosperity Equity Fund" target="Ayala Corporation" id="387" weight="0.034300000000000004" />
+      <edge source="Sun Life Prosperity Equity Fund" target="PLDT, Inc." id="388" weight="0.034" />
+      <edge source="Sun Life Prosperity GS Fund" target="Treasury Bond 2029" id="389" weight="0.32420000000000004" />
+      <edge source="Sun Life Prosperity GS Fund" target="Treasury Bond 2028" id="390" weight="0.0774" />
+      <edge source="Sun Life Prosperity Peso Starter Fund" target="Money Market � Other Banks" id="391" weight="0.12359999999999999" />
+      <edge source="Sun Life Prosperity Peso Starter Fund" target="Corporate Bond 2031" id="392" weight="0.0818" />
+      <edge source="Sun Life Prosperity Peso Starter Fund" target="Treasury Bill 2026" id="393" weight="0.06570000000000001" />
+      <edge source="Sun Life Prosperity Peso Starter Fund" target="Time Deposit" id="394" weight="0.0613" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="SM Investments Corporation" id="395" weight="0.1325" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="International Container Terminal Services, Inc." id="396" weight="0.11460000000000001" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="BDO Unibank Inc." id="397" weight="0.102" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="Bank of the Philippine Islands" id="398" weight="0.09720000000000001" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="SM Prime Holdings Inc." id="399" weight="0.0652" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="Ayala Corporation" id="400" weight="0.0499" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="Manila Electric Company" id="401" weight="0.0436" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="Metropolitan Bank &amp; Trust Co." id="402" weight="0.0429" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="Ayala Land Inc." id="403" weight="0.042800000000000005" />
+      <edge source="Sun Life Prosperity Philippine Stock Index Fund" target="China Banking Corporation" id="404" weight="0.0319" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Nvidia Corp." id="405" weight="0.0408" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Microsoft Corp." id="406" weight="0.04" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Apple, Inc." id="407" weight="0.0373" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Amazon.com, Inc." id="408" weight="0.024" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Meta Platforms, Inc. � Class A" id="409" weight="0.0175" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Broadcom, Inc." id="410" weight="0.013300000000000001" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Tesla, Inc." id="411" weight="0.0124" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Alphabet, Inc. � Class A" id="412" weight="0.012" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Alphabet, Inc. � Class C" id="413" weight="0.010700000000000001" />
+      <edge source="Sun Life Prosperity World Equity Index Feeder Fund" target="Taiwan Semiconductor Manufacturing Co. Ltd." id="414" weight="0.0096" />
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,1556 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-08-21">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <nodes>
+      <node id="ACEN Corporation" label="ACEN Corporation" />
+      <node id="AIA Group Limited" label="AIA Group Limited" />
+      <node id="AMAZON.COM, INC." label="AMAZON.COM, INC." />
+      <node id="APPLE INC." label="APPLE INC." />
+      <node id="AREIT Inc." label="AREIT Inc." />
+      <node id="AbbVie, Inc." label="AbbVie, Inc." />
+      <node id="Abbott Laboratories" label="Abbott Laboratories" />
+      <node id="Aboitiz Equity Ventures, Inc." label="Aboitiz Equity Ventures, Inc." />
+      <node id="Aboitiz Equity Ventures, Inc. 2027" label="Aboitiz Equity Ventures, Inc. 2027" />
+      <node id="Aboitiz Power Corp." label="Aboitiz Power Corp." />
+      <node id="Aboitiz Power Corporation" label="Aboitiz Power Corporation" />
+      <node id="Adobe Inc." label="Adobe Inc." />
+      <node id="Alibaba Group Holding Limited" label="Alibaba Group Holding Limited" />
+      <node id="Alphabet Inc" label="Alphabet Inc" />
+      <node id="Alphabet Inc A" label="Alphabet Inc A" />
+      <node id="Alphabet Inc C" label="Alphabet Inc C" />
+      <node id="Alphabet Inc. Class A" label="Alphabet Inc. Class A" />
+      <node id="Alphabet, Inc. � Class A" label="Alphabet, Inc. � Class A" />
+      <node id="Alphabet, Inc. � Class C" label="Alphabet, Inc. � Class C" />
+      <node id="Amazon.Com Inc" label="Amazon.Com Inc" />
+      <node id="Amazon.com Inc" label="Amazon.com Inc" />
+      <node id="Amazon.com, Inc." label="Amazon.com, Inc." />
+      <node id="Amgen Inc." label="Amgen Inc." />
+      <node id="Anheuser-Busch InBev SA/NV Sponsored ADR" label="Anheuser-Busch InBev SA/NV Sponsored ADR" />
+      <node id="Apple Inc" label="Apple Inc" />
+      <node id="Apple Inc." label="Apple Inc." />
+      <node id="Apple, Inc." label="Apple, Inc." />
+      <node id="Areit, Inc." label="Areit, Inc." />
+      <node id="AstraZeneca PLC" label="AstraZeneca PLC" />
+      <node id="Ayala Corp." label="Ayala Corp." />
+      <node id="Ayala Corporation" label="Ayala Corporation" />
+      <node id="Ayala Land Inc." label="Ayala Land Inc." />
+      <node id="Ayala Land, Inc." label="Ayala Land, Inc." />
+      <node id="BDO Unibank Inc." label="BDO Unibank Inc." />
+      <node id="BDO Unibank, Inc." label="BDO Unibank, Inc." />
+      <node id="BDO Unibank, Inc. 2025" label="BDO Unibank, Inc. 2025" />
+      <node id="BROADCOM INC." label="BROADCOM INC." />
+      <node id="BSP Bills 6/10/2025" label="BSP Bills 6/10/2025" />
+      <node id="BSP Bills 6/17/2025" label="BSP Bills 6/17/2025" />
+      <node id="BSP Bills 6/24/2025" label="BSP Bills 6/24/2025" />
+      <node id="BSP Bills 6/3/2025" label="BSP Bills 6/3/2025" />
+      <node id="BSP Bills 7/1/2025" label="BSP Bills 7/1/2025" />
+      <node id="BSP Bills 7/15/2025" label="BSP Bills 7/15/2025" />
+      <node id="BSP Bills 7/22/2025" label="BSP Bills 7/22/2025" />
+      <node id="BSP Bills 7/29/2025" label="BSP Bills 7/29/2025" />
+      <node id="BSP Bills 7/8/2025" label="BSP Bills 7/8/2025" />
+      <node id="BYD Company Limited" label="BYD Company Limited" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" label="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" />
+      <node id="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" label="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" />
+      <node id="Bank of the Philippine Islands" label="Bank of the Philippine Islands" />
+      <node id="Berkshire Hathaway Inc" label="Berkshire Hathaway Inc" />
+      <node id="Broadcom Inc" label="Broadcom Inc" />
+      <node id="Broadcom, Inc." label="Broadcom, Inc." />
+      <node id="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" label="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" />
+      <node id="CMS ENERGY CORP 6.5% 01/06/2055" label="CMS ENERGY CORP 6.5% 01/06/2055" />
+      <node id="Cheniere Energy, Inc." label="Cheniere Energy, Inc." />
+      <node id="China Banking Corporation" label="China Banking Corporation" />
+      <node id="China Construction Bank Corporation" label="China Construction Bank Corporation" />
+      <node id="China Merchants Bank Co., Ltd." label="China Merchants Bank Co., Ltd." />
+      <node id="Converge ICT Solutions, Inc." label="Converge ICT Solutions, Inc." />
+      <node id="Corporate Bond 2027" label="Corporate Bond 2027" />
+      <node id="Corporate Bond 2031" label="Corporate Bond 2031" />
+      <node id="DMCI Holdings, Inc." label="DMCI Holdings, Inc." />
+      <node id="DigiPlus Interactive Corporation" label="DigiPlus Interactive Corporation" />
+      <node id="Eli Lilly and Company" label="Eli Lilly and Company" />
+      <node id="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" label="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" />
+      <node id="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" label="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" />
+      <node id="FLI 27 R26" label="FLI 27 R26" />
+      <node id="FVTPL PH GOV 6.375% 27 Jul 2030" label="FVTPL PH GOV 6.375% 27 Jul 2030" />
+      <node id="FXTN 10-60" label="FXTN 10-60" />
+      <node id="FXTN 10-69" label="FXTN 10-69" />
+      <node id="FXTN 10-72" label="FXTN 10-72" />
+      <node id="FXTN 10-73" label="FXTN 10-73" />
+      <node id="FXTN 20-12" label="FXTN 20-12" />
+      <node id="FXTN 20-27" label="FXTN 20-27" />
+      <node id="FXTN 5-77" label="FXTN 5-77" />
+      <node id="Fixed Rate Treasury Bond (2042)" label="Fixed Rate Treasury Bond (2042)" />
+      <node id="Fixed Rate Treasury Bond (2044)" label="Fixed Rate Treasury Bond (2044)" />
+      <node id="Fixed Rate Treasury Bond 2027" label="Fixed Rate Treasury Bond 2027" />
+      <node id="Fixed Rate Treasury Bond 2032" label="Fixed Rate Treasury Bond 2032" />
+      <node id="Fixed Rate Treasury Bond 2035" label="Fixed Rate Treasury Bond 2035" />
+      <node id="Fixed Rate Treasury Bond 2042" label="Fixed Rate Treasury Bond 2042" />
+      <node id="Fixed Rate Treasury Bond 2044" label="Fixed Rate Treasury Bond 2044" />
+      <node id="Fixed Rate Treasury Note 1/10/2029" label="Fixed Rate Treasury Note 1/10/2029" />
+      <node id="Fixed Rate Treasury Note 1/25/2034" label="Fixed Rate Treasury Note 1/25/2034" />
+      <node id="Fixed Rate Treasury Note 2025" label="Fixed Rate Treasury Note 2025" />
+      <node id="Fixed Rate Treasury Note 2026" label="Fixed Rate Treasury Note 2026" />
+      <node id="Fixed Rate Treasury Note 2029" label="Fixed Rate Treasury Note 2029" />
+      <node id="Fixed Rate Treasury Note 2032" label="Fixed Rate Treasury Note 2032" />
+      <node id="Fixed Rate Treasury Note 4/22/2028" label="Fixed Rate Treasury Note 4/22/2028" />
+      <node id="Fixed Rate Treasury Note 4/28/2035" label="Fixed Rate Treasury Note 4/28/2035" />
+      <node id="Fixed Rate Treasury Note 5/19/2029" label="Fixed Rate Treasury Note 5/19/2029" />
+      <node id="Fixed Rate Treasury Note 5/4/2027" label="Fixed Rate Treasury Note 5/4/2027" />
+      <node id="Fixed Rate Treasury Note 7/19/2031" label="Fixed Rate Treasury Note 7/19/2031" />
+      <node id="Fixed Rate Treasury Note 7/27/2030" label="Fixed Rate Treasury Note 7/27/2030" />
+      <node id="Fixed Rate Treasury Note 8/12/2028" label="Fixed Rate Treasury Note 8/12/2028" />
+      <node id="Fixed Rate Treasury Note 9/15/2032" label="Fixed Rate Treasury Note 9/15/2032" />
+      <node id="Fixed Rate Treasury Note 9/6/2027" label="Fixed Rate Treasury Note 9/6/2027" />
+      <node id="Ginebra San Miguel, Inc." label="Ginebra San Miguel, Inc." />
+      <node id="Globe Telecom, Inc." label="Globe Telecom, Inc." />
+      <node id="HSBC Holdings Plc" label="HSBC Holdings Plc" />
+      <node id="HTC ACEN 6.0526% 22 Sep 2027" label="HTC ACEN 6.0526% 22 Sep 2027" />
+      <node id="HTC AEV 7.5321% 07 Dec 2029" label="HTC AEV 7.5321% 07 Dec 2029" />
+      <node id="HTC NLEX 6.6407% 04 Jul 2025" label="HTC NLEX 6.6407% 04 Jul 2025" />
+      <node id="HTC PH GOV 5.875% 01 Mar 2032" label="HTC PH GOV 5.875% 01 Mar 2032" />
+      <node id="HTC PH GOV 6.125% 22 Aug 2028" label="HTC PH GOV 6.125% 22 Aug 2028" />
+      <node id="HTC RCB 4.18% 30 Jun 2026" label="HTC RCB 4.18% 30 Jun 2026" />
+      <node id="HTC SMC 5.7613% 01 Mar 2027" label="HTC SMC 5.7613% 01 Mar 2027" />
+      <node id="HTC SMCGP 8.0288% 26 Jul 2032" label="HTC SMCGP 8.0288% 26 Jul 2032" />
+      <node id="HTC SMPH 5.0994% 15 Nov 2028" label="HTC SMPH 5.0994% 15 Nov 2028" />
+      <node id="Hong Kong Exchanges &amp; Clearing Ltd." label="Hong Kong Exchanges &amp; Clearing Ltd." />
+      <node id="India Government Bond 7.17% 01/08/2028" label="India Government Bond 7.17% 01/08/2028" />
+      <node id="India Government Bond 7.3% 06/19/2053" label="India Government Bond 7.3% 06/19/2053" />
+      <node id="Indonesia Treasury Bond 6.125% 05/15/2028" label="Indonesia Treasury Bond 6.125% 05/15/2028" />
+      <node id="Indonesia Treasury Bond 6.75% 07/15/2035" label="Indonesia Treasury Bond 6.75% 07/15/2035" />
+      <node id="Indonesia Treasury Bond 8.25% 05/15/2029" label="Indonesia Treasury Bond 8.25% 05/15/2029" />
+      <node id="Industrial and Commercial Bank of China Limited" label="Industrial and Commercial Bank of China Limited" />
+      <node id="Int'l Container Terminal Services" label="Int'l Container Terminal Services" />
+      <node id="Int'l Container Terminal Services, Inc." label="Int'l Container Terminal Services, Inc." />
+      <node id="International Container Terminal Services Inc." label="International Container Terminal Services Inc." />
+      <node id="International Container Terminal Services, Inc." label="International Container Terminal Services, Inc." />
+      <node id="Intuit Inc" label="Intuit Inc" />
+      <node id="Johnson &amp; Johnson" label="Johnson &amp; Johnson" />
+      <node id="Jollibee Foods Corp." label="Jollibee Foods Corp." />
+      <node id="Jollibee Foods Corporation" label="Jollibee Foods Corporation" />
+      <node id="KKR &amp; Co Inc" label="KKR &amp; Co Inc" />
+      <node id="Korea Treasury Bond 2.375% 12/10/2031" label="Korea Treasury Bond 2.375% 12/10/2031" />
+      <node id="Korea Treasury Bond 3.875% 12/10/2026" label="Korea Treasury Bond 3.875% 12/10/2026" />
+      <node id="L'oreal Sa" label="L'oreal Sa" />
+      <node id="MICROSOFT CORPORATION" label="MICROSOFT CORPORATION" />
+      <node id="Manila Electric Co." label="Manila Electric Co." />
+      <node id="Manila Electric Company" label="Manila Electric Company" />
+      <node id="Manila Water Co., Inc." label="Manila Water Co., Inc." />
+      <node id="Manila Water Company" label="Manila Water Company" />
+      <node id="Manila Water Company, Inc." label="Manila Water Company, Inc." />
+      <node id="Mastercard Inc" label="Mastercard Inc" />
+      <node id="McKesson Corporation" label="McKesson Corporation" />
+      <node id="MediaTek Inc" label="MediaTek Inc" />
+      <node id="Medtronic Plc" label="Medtronic Plc" />
+      <node id="Meituan" label="Meituan" />
+      <node id="Meta Platforms Inc" label="Meta Platforms Inc" />
+      <node id="Meta Platforms Inc A" label="Meta Platforms Inc A" />
+      <node id="Meta Platforms, Inc. � Class A" label="Meta Platforms, Inc. � Class A" />
+      <node id="Metropolitan Bank &amp; Trust Co." label="Metropolitan Bank &amp; Trust Co." />
+      <node id="Metropolitan Bank &amp; Trust Company" label="Metropolitan Bank &amp; Trust Company" />
+      <node id="Microsoft Corp" label="Microsoft Corp" />
+      <node id="Microsoft Corp." label="Microsoft Corp." />
+      <node id="Microsoft Corporation" label="Microsoft Corporation" />
+      <node id="Money Market � Other Banks" label="Money Market � Other Banks" />
+      <node id="NVIDIA CORPORATION" label="NVIDIA CORPORATION" />
+      <node id="NVIDIA Corp" label="NVIDIA Corp" />
+      <node id="Nasdaq, Inc." label="Nasdaq, Inc." />
+      <node id="Nvidia Corp" label="Nvidia Corp" />
+      <node id="Nvidia Corp." label="Nvidia Corp." />
+      <node id="PH GOV 6.375% 27 Jul 2030" label="PH GOV 6.375% 27 Jul 2030" />
+      <node id="PH GOV 6.375% 28 Apr 2035" label="PH GOV 6.375% 28 Apr 2035" />
+      <node id="PH GOV 6.75% 15 Sep 2032" label="PH GOV 6.75% 15 Sep 2032" />
+      <node id="PH GOV 6.875% 10 Jan 2029" label="PH GOV 6.875% 10 Jan 2029" />
+      <node id="PH GOV 6.875% 23 May 2044" label="PH GOV 6.875% 23 May 2044" />
+      <node id="PH GOV 8% 19 Jul 2031" label="PH GOV 8% 19 Jul 2031" />
+      <node id="PLDT Inc." label="PLDT Inc." />
+      <node id="PLDT, Inc." label="PLDT, Inc." />
+      <node id="Philex Mining Corporation" label="Philex Mining Corporation" />
+      <node id="Philippine Government Bond 3.625% 04/22/2028" label="Philippine Government Bond 3.625% 04/22/2028" />
+      <node id="Philippine Government Bond 3.75% 08/12/2028" label="Philippine Government Bond 3.75% 08/12/2028" />
+      <node id="Philippine Government Bond 4.625% 06/02/2027" label="Philippine Government Bond 4.625% 06/02/2027" />
+      <node id="Philippine Government Bond 4.75% 05/04/2027" label="Philippine Government Bond 4.75% 05/04/2027" />
+      <node id="Philippine Government Bond 4.875% 03/04/2027" label="Philippine Government Bond 4.875% 03/04/2027" />
+      <node id="Philippine Government Bond 5.75% 03/07/2028" label="Philippine Government Bond 5.75% 03/07/2028" />
+      <node id="Philippine Government Bond 6.125% 08/22/2028" label="Philippine Government Bond 6.125% 08/22/2028" />
+      <node id="Philippine Government Bond 6.25% 02/14/2026" label="Philippine Government Bond 6.25% 02/14/2026" />
+      <node id="Philippine Government Bond 6.25% 02/28/2029" label="Philippine Government Bond 6.25% 02/28/2029" />
+      <node id="Philippine Government Bond 6.5% 05/19/2029" label="Philippine Government Bond 6.5% 05/19/2029" />
+      <node id="Philippine Government Bond 6.875% 01/10/2029" label="Philippine Government Bond 6.875% 01/10/2029" />
+      <node id="Philippine Government Bond 7.5% 10/20/2032" label="Philippine Government Bond 7.5% 10/20/2032" />
+      <node id="Philippine Government Bond 8.625% 09/06/2027" label="Philippine Government Bond 8.625% 09/06/2027" />
+      <node id="Philippine Long Distance Telephone Co." label="Philippine Long Distance Telephone Co." />
+      <node id="Philippine Seven Corporation" label="Philippine Seven Corporation" />
+      <node id="Philippine Treasury Bill 0% 02/18/2026" label="Philippine Treasury Bill 0% 02/18/2026" />
+      <node id="Philippine Treasury Bill 0% 03/11/2026" label="Philippine Treasury Bill 0% 03/11/2026" />
+      <node id="Philippine Treasury Bill 0% 05/13/2026" label="Philippine Treasury Bill 0% 05/13/2026" />
+      <node id="Philippine Treasury Bill 0% 06/04/2025" label="Philippine Treasury Bill 0% 06/04/2025" />
+      <node id="Ping An Insurance (Group) Company of China, Ltd." label="Ping An Insurance (Group) Company of China, Ltd." />
+      <node id="RL Commercial REIT, Inc." label="RL Commercial REIT, Inc." />
+      <node id="RTB 05-14" label="RTB 05-14" />
+      <node id="RTB 05-18" label="RTB 05-18" />
+      <node id="Republic Services Inc" label="Republic Services Inc" />
+      <node id="Retail Treasury Bond (2028)" label="Retail Treasury Bond (2028)" />
+      <node id="Retail Treasury Bond 2/28/2029" label="Retail Treasury Bond 2/28/2029" />
+      <node id="Retail Treasury Bond 2025" label="Retail Treasury Bond 2025" />
+      <node id="Retail Treasury Bond 2027" label="Retail Treasury Bond 2027" />
+      <node id="Retail Treasury Bond 2028" label="Retail Treasury Bond 2028" />
+      <node id="Retail Treasury Bond 2029" label="Retail Treasury Bond 2029" />
+      <node id="Retail Treasury Bond 3/4/2027" label="Retail Treasury Bond 3/4/2027" />
+      <node id="Retail Treasury Bond 3/7/2028" label="Retail Treasury Bond 3/7/2028" />
+      <node id="Retail Treasury Bond 6/2/2027" label="Retail Treasury Bond 6/2/2027" />
+      <node id="Retail Treasury Bond 8/22/2028" label="Retail Treasury Bond 8/22/2028" />
+      <node id="Roper Technologies Inc" label="Roper Technologies Inc" />
+      <node id="SK hynix Inc." label="SK hynix Inc." />
+      <node id="SM Investments Corp." label="SM Investments Corp." />
+      <node id="SM Investments Corporation" label="SM Investments Corporation" />
+      <node id="SM Prime Holdings Inc." label="SM Prime Holdings Inc." />
+      <node id="SM Prime Holdings, Inc" label="SM Prime Holdings, Inc" />
+      <node id="SM Prime Holdings, Inc." label="SM Prime Holdings, Inc." />
+      <node id="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" label="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" />
+      <node id="Samsung Electronics Co., Ltd." label="Samsung Electronics Co., Ltd." />
+      <node id="San Miguel Food and Beverages, Inc." label="San Miguel Food and Beverages, Inc." />
+      <node id="Security Bank Corporation" label="Security Bank Corporation" />
+      <node id="Semirara Mining Corp." label="Semirara Mining Corp." />
+      <node id="Servicenow Inc" label="Servicenow Inc" />
+      <node id="Stryker Corporation" label="Stryker Corporation" />
+      <node id="Synergy Grid and Development Phil., Inc." label="Synergy Grid and Development Phil., Inc." />
+      <node id="Synopsys Inc" label="Synopsys Inc" />
+      <node id="Taiwan Semiconductor Manufacturing Co Ltd" label="Taiwan Semiconductor Manufacturing Co Ltd" />
+      <node id="Taiwan Semiconductor Manufacturing Co. Ltd." label="Taiwan Semiconductor Manufacturing Co. Ltd." />
+      <node id="Taiwan Semiconductor Manufacturing Co., Ltd." label="Taiwan Semiconductor Manufacturing Co., Ltd." />
+      <node id="Tenaga Nasional Bhd" label="Tenaga Nasional Bhd" />
+      <node id="Tencent Holdings Ltd" label="Tencent Holdings Ltd" />
+      <node id="Tesla Inc" label="Tesla Inc" />
+      <node id="Tesla, Inc." label="Tesla, Inc." />
+      <node id="The Keepers Holdings, Inc." label="The Keepers Holdings, Inc." />
+      <node id="Thermo Fisher Scientific Inc" label="Thermo Fisher Scientific Inc" />
+      <node id="Time Deposit" label="Time Deposit" />
+      <node id="Time Deposit 2025" label="Time Deposit 2025" />
+      <node id="Treasury Bill 2025" label="Treasury Bill 2025" />
+      <node id="Treasury Bill 2026" label="Treasury Bill 2026" />
+      <node id="Treasury Bond 2028" label="Treasury Bond 2028" />
+      <node id="Treasury Bond 2029" label="Treasury Bond 2029" />
+      <node id="Treasury Bond 2035" label="Treasury Bond 2035" />
+      <node id="United States Treasury Note/Bond 4.625% 02/15/2035" label="United States Treasury Note/Bond 4.625% 02/15/2035" />
+      <node id="United States Treasury Note/Bond 4.625% 02/15/2055" label="United States Treasury Note/Bond 4.625% 02/15/2055" />
+      <node id="UnitedHealth Group Incorporated" label="UnitedHealth Group Incorporated" />
+      <node id="Universal Robina Corp." label="Universal Robina Corp." />
+      <node id="Universal Robina Corporation" label="Universal Robina Corporation" />
+      <node id="VENTURE GLOBAL LNG INC 9" label="VENTURE GLOBAL LNG INC 9" />
+      <node id="Workday, Inc. Class A" label="Workday, Inc. Class A" />
+      <node id="Xiaomi Corporation" label="Xiaomi Corporation" />
+      <node id="iShares Core Global Aggregate Bond UCITS ETF" label="iShares Core Global Aggregate Bond UCITS ETF" />
+      <node id="iShares MSCI ACWI ETF" label="iShares MSCI ACWI ETF" />
+      <node id="iShares MSCI ACWI UCITS ETF" label="iShares MSCI ACWI UCITS ETF" />
+    </nodes>
+    <edges>
+      <edge source="ACEN Corporation" target="Aboitiz Equity Ventures, Inc." id="0" weight="1" />
+      <edge source="ACEN Corporation" target="Aboitiz Power Corp." id="1" weight="1" />
+      <edge source="ACEN Corporation" target="DMCI Holdings, Inc." id="2" weight="1" />
+      <edge source="ACEN Corporation" target="Globe Telecom, Inc." id="3" weight="1" />
+      <edge source="ACEN Corporation" target="Int'l Container Terminal Services, Inc." id="4" weight="1" />
+      <edge source="ACEN Corporation" target="Manila Electric Company" id="5" weight="1" />
+      <edge source="ACEN Corporation" target="Manila Water Company, Inc." id="6" weight="1" />
+      <edge source="ACEN Corporation" target="PLDT Inc." id="7" weight="1" />
+      <edge source="ACEN Corporation" target="Semirara Mining Corp." id="8" weight="1" />
+      <edge source="AIA Group Limited" target="Alibaba Group Holding Limited" id="9" weight="1" />
+      <edge source="AIA Group Limited" target="BYD Company Limited" id="10" weight="1" />
+      <edge source="AIA Group Limited" target="China Construction Bank Corporation" id="11" weight="1" />
+      <edge source="AIA Group Limited" target="China Merchants Bank Co., Ltd." id="12" weight="1" />
+      <edge source="AIA Group Limited" target="Hong Kong Exchanges &amp; Clearing Ltd." id="13" weight="1" />
+      <edge source="AIA Group Limited" target="Meituan" id="14" weight="1" />
+      <edge source="AIA Group Limited" target="Ping An Insurance (Group) Company of China, Ltd." id="15" weight="1" />
+      <edge source="AIA Group Limited" target="Tencent Holdings Ltd" id="16" weight="1" />
+      <edge source="AIA Group Limited" target="Xiaomi Corporation" id="17" weight="1" />
+      <edge source="AMAZON.COM, INC." target="APPLE INC." id="18" weight="1" />
+      <edge source="AMAZON.COM, INC." target="BROADCOM INC." id="19" weight="1" />
+      <edge source="AMAZON.COM, INC." target="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" id="20" weight="1" />
+      <edge source="AMAZON.COM, INC." target="CMS ENERGY CORP 6.5% 01/06/2055" id="21" weight="1" />
+      <edge source="AMAZON.COM, INC." target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="22" weight="1" />
+      <edge source="AMAZON.COM, INC." target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="23" weight="1" />
+      <edge source="AMAZON.COM, INC." target="MICROSOFT CORPORATION" id="24" weight="1" />
+      <edge source="AMAZON.COM, INC." target="NVIDIA CORPORATION" id="25" weight="1" />
+      <edge source="AMAZON.COM, INC." target="VENTURE GLOBAL LNG INC 9" id="26" weight="1" />
+      <edge source="APPLE INC." target="BROADCOM INC." id="27" weight="1" />
+      <edge source="APPLE INC." target="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" id="28" weight="1" />
+      <edge source="APPLE INC." target="CMS ENERGY CORP 6.5% 01/06/2055" id="29" weight="1" />
+      <edge source="APPLE INC." target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="30" weight="1" />
+      <edge source="APPLE INC." target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="31" weight="1" />
+      <edge source="APPLE INC." target="MICROSOFT CORPORATION" id="32" weight="1" />
+      <edge source="APPLE INC." target="NVIDIA CORPORATION" id="33" weight="1" />
+      <edge source="APPLE INC." target="VENTURE GLOBAL LNG INC 9" id="34" weight="1" />
+      <edge source="AREIT Inc." target="BDO Unibank, Inc." id="35" weight="1" />
+      <edge source="AREIT Inc." target="Bank of the Philippine Islands" id="36" weight="1" />
+      <edge source="AREIT Inc." target="Globe Telecom, Inc." id="37" weight="1" />
+      <edge source="AREIT Inc." target="Int'l Container Terminal Services, Inc." id="38" weight="1" />
+      <edge source="AREIT Inc." target="Manila Electric Company" id="39" weight="1" />
+      <edge source="AREIT Inc." target="Metropolitan Bank &amp; Trust Co." id="40" weight="1" />
+      <edge source="AREIT Inc." target="PLDT Inc." id="41" weight="1" />
+      <edge source="AREIT Inc." target="RL Commercial REIT, Inc." id="42" weight="1" />
+      <edge source="AREIT Inc." target="Semirara Mining Corp." id="43" weight="1" />
+      <edge source="AbbVie, Inc." target="Abbott Laboratories" id="44" weight="1" />
+      <edge source="AbbVie, Inc." target="Amgen Inc." id="45" weight="1" />
+      <edge source="AbbVie, Inc." target="AstraZeneca PLC" id="46" weight="1" />
+      <edge source="AbbVie, Inc." target="Eli Lilly and Company" id="47" weight="1" />
+      <edge source="AbbVie, Inc." target="Johnson &amp; Johnson" id="48" weight="1" />
+      <edge source="AbbVie, Inc." target="McKesson Corporation" id="49" weight="1" />
+      <edge source="AbbVie, Inc." target="Medtronic Plc" id="50" weight="1" />
+      <edge source="AbbVie, Inc." target="Stryker Corporation" id="51" weight="1" />
+      <edge source="AbbVie, Inc." target="UnitedHealth Group Incorporated" id="52" weight="1" />
+      <edge source="Abbott Laboratories" target="Amgen Inc." id="53" weight="1" />
+      <edge source="Abbott Laboratories" target="AstraZeneca PLC" id="54" weight="1" />
+      <edge source="Abbott Laboratories" target="Eli Lilly and Company" id="55" weight="1" />
+      <edge source="Abbott Laboratories" target="Johnson &amp; Johnson" id="56" weight="1" />
+      <edge source="Abbott Laboratories" target="McKesson Corporation" id="57" weight="1" />
+      <edge source="Abbott Laboratories" target="Medtronic Plc" id="58" weight="1" />
+      <edge source="Abbott Laboratories" target="Stryker Corporation" id="59" weight="1" />
+      <edge source="Abbott Laboratories" target="UnitedHealth Group Incorporated" id="60" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Aboitiz Power Corp." id="61" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="DMCI Holdings, Inc." id="62" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Globe Telecom, Inc." id="63" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Int'l Container Terminal Services, Inc." id="64" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Manila Electric Company" id="65" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Manila Water Company, Inc." id="66" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="PLDT Inc." id="67" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc." target="Semirara Mining Corp." id="68" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc. 2027" target="Fixed Rate Treasury Note 2025" id="69" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc. 2027" target="Fixed Rate Treasury Note 2032" id="70" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc. 2027" target="Retail Treasury Bond 2028" id="71" weight="1" />
+      <edge source="Aboitiz Equity Ventures, Inc. 2027" target="Retail Treasury Bond 2029" id="72" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Areit, Inc." id="73" weight="1" />
+      <edge source="Aboitiz Power Corp." target="DMCI Holdings, Inc." id="74" weight="2" />
+      <edge source="Aboitiz Power Corp." target="Globe Telecom, Inc." id="75" weight="2" />
+      <edge source="Aboitiz Power Corp." target="Int'l Container Terminal Services, Inc." id="76" weight="1" />
+      <edge source="Aboitiz Power Corp." target="International Container Terminal Services, Inc." id="77" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Manila Electric Co." id="78" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Manila Electric Company" id="79" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Manila Water Co., Inc." id="80" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Manila Water Company, Inc." id="81" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Metropolitan Bank &amp; Trust Co." id="82" weight="1" />
+      <edge source="Aboitiz Power Corp." target="PLDT Inc." id="83" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Philippine Long Distance Telephone Co." id="84" weight="1" />
+      <edge source="Aboitiz Power Corp." target="RL Commercial REIT, Inc." id="85" weight="1" />
+      <edge source="Aboitiz Power Corp." target="Semirara Mining Corp." id="86" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="FXTN 10-69" id="87" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="FXTN 10-72" id="88" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="FXTN 10-73" id="89" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="FXTN 20-27" id="90" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="Manila Electric Company" id="91" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="Metropolitan Bank &amp; Trust Company" id="92" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="PLDT, Inc." id="93" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="RTB 05-18" id="94" weight="1" />
+      <edge source="Aboitiz Power Corporation" target="Universal Robina Corporation" id="95" weight="1" />
+      <edge source="Adobe Inc." target="Alphabet Inc. Class A" id="96" weight="1" />
+      <edge source="Adobe Inc." target="Amazon.com, Inc." id="97" weight="1" />
+      <edge source="Adobe Inc." target="Anheuser-Busch InBev SA/NV Sponsored ADR" id="98" weight="1" />
+      <edge source="Adobe Inc." target="Apple Inc." id="99" weight="1" />
+      <edge source="Adobe Inc." target="Cheniere Energy, Inc." id="100" weight="1" />
+      <edge source="Adobe Inc." target="KKR &amp; Co Inc" id="101" weight="1" />
+      <edge source="Adobe Inc." target="Microsoft Corporation" id="102" weight="1" />
+      <edge source="Adobe Inc." target="Nasdaq, Inc." id="103" weight="1" />
+      <edge source="Adobe Inc." target="Workday, Inc. Class A" id="104" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="BYD Company Limited" id="105" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="China Construction Bank Corporation" id="106" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="China Merchants Bank Co., Ltd." id="107" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="HSBC Holdings Plc" id="108" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Hong Kong Exchanges &amp; Clearing Ltd." id="109" weight="2" />
+      <edge source="Alibaba Group Holding Limited" target="Industrial and Commercial Bank of China Limited" id="110" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="MediaTek Inc" id="111" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Meituan" id="112" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Ping An Insurance (Group) Company of China, Ltd." id="113" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="SK hynix Inc." id="114" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Samsung Electronics Co., Ltd." id="115" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Taiwan Semiconductor Manufacturing Co., Ltd." id="116" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Tenaga Nasional Bhd" id="117" weight="1" />
+      <edge source="Alibaba Group Holding Limited" target="Tencent Holdings Ltd" id="118" weight="2" />
+      <edge source="Alibaba Group Holding Limited" target="Xiaomi Corporation" id="119" weight="1" />
+      <edge source="Alphabet Inc" target="Amazon.Com Inc" id="120" weight="1" />
+      <edge source="Alphabet Inc" target="Intuit Inc" id="121" weight="1" />
+      <edge source="Alphabet Inc" target="L'oreal Sa" id="122" weight="1" />
+      <edge source="Alphabet Inc" target="Meta Platforms Inc" id="123" weight="1" />
+      <edge source="Alphabet Inc" target="Microsoft Corp" id="124" weight="1" />
+      <edge source="Alphabet Inc" target="Nvidia Corp" id="125" weight="1" />
+      <edge source="Alphabet Inc" target="Republic Services Inc" id="126" weight="1" />
+      <edge source="Alphabet Inc" target="Roper Technologies Inc" id="127" weight="1" />
+      <edge source="Alphabet Inc" target="Thermo Fisher Scientific Inc" id="128" weight="1" />
+      <edge source="Alphabet Inc A" target="Alphabet Inc C" id="129" weight="1" />
+      <edge source="Alphabet Inc A" target="Amazon.com Inc" id="130" weight="1" />
+      <edge source="Alphabet Inc A" target="Apple Inc" id="131" weight="1" />
+      <edge source="Alphabet Inc A" target="Berkshire Hathaway Inc" id="132" weight="1" />
+      <edge source="Alphabet Inc A" target="Broadcom Inc" id="133" weight="1" />
+      <edge source="Alphabet Inc A" target="Meta Platforms Inc A" id="134" weight="1" />
+      <edge source="Alphabet Inc A" target="Microsoft Corp" id="135" weight="1" />
+      <edge source="Alphabet Inc A" target="NVIDIA Corp" id="136" weight="1" />
+      <edge source="Alphabet Inc A" target="Tesla Inc" id="137" weight="1" />
+      <edge source="Alphabet Inc C" target="Amazon.com Inc" id="138" weight="1" />
+      <edge source="Alphabet Inc C" target="Apple Inc" id="139" weight="1" />
+      <edge source="Alphabet Inc C" target="Berkshire Hathaway Inc" id="140" weight="1" />
+      <edge source="Alphabet Inc C" target="Broadcom Inc" id="141" weight="1" />
+      <edge source="Alphabet Inc C" target="Meta Platforms Inc A" id="142" weight="1" />
+      <edge source="Alphabet Inc C" target="Microsoft Corp" id="143" weight="1" />
+      <edge source="Alphabet Inc C" target="NVIDIA Corp" id="144" weight="1" />
+      <edge source="Alphabet Inc C" target="Tesla Inc" id="145" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Amazon.com, Inc." id="146" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Anheuser-Busch InBev SA/NV Sponsored ADR" id="147" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Apple Inc." id="148" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Cheniere Energy, Inc." id="149" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="KKR &amp; Co Inc" id="150" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Microsoft Corporation" id="151" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Nasdaq, Inc." id="152" weight="1" />
+      <edge source="Alphabet Inc. Class A" target="Workday, Inc. Class A" id="153" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Alphabet, Inc. � Class C" id="154" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Amazon.com, Inc." id="155" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Apple, Inc." id="156" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Broadcom, Inc." id="157" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Meta Platforms, Inc. � Class A" id="158" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Microsoft Corp." id="159" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Nvidia Corp." id="160" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Taiwan Semiconductor Manufacturing Co. Ltd." id="161" weight="1" />
+      <edge source="Alphabet, Inc. � Class A" target="Tesla, Inc." id="162" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Amazon.com, Inc." id="163" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Apple, Inc." id="164" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Broadcom, Inc." id="165" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Meta Platforms, Inc. � Class A" id="166" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Microsoft Corp." id="167" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Nvidia Corp." id="168" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Taiwan Semiconductor Manufacturing Co. Ltd." id="169" weight="1" />
+      <edge source="Alphabet, Inc. � Class C" target="Tesla, Inc." id="170" weight="1" />
+      <edge source="Amazon.Com Inc" target="Apple Inc" id="171" weight="1" />
+      <edge source="Amazon.Com Inc" target="Broadcom Inc" id="172" weight="1" />
+      <edge source="Amazon.Com Inc" target="Intuit Inc" id="173" weight="1" />
+      <edge source="Amazon.Com Inc" target="L'oreal Sa" id="174" weight="1" />
+      <edge source="Amazon.Com Inc" target="Mastercard Inc" id="175" weight="1" />
+      <edge source="Amazon.Com Inc" target="Meta Platforms Inc" id="176" weight="2" />
+      <edge source="Amazon.Com Inc" target="Microsoft Corp" id="177" weight="2" />
+      <edge source="Amazon.Com Inc" target="Nvidia Corp" id="178" weight="2" />
+      <edge source="Amazon.Com Inc" target="Republic Services Inc" id="179" weight="1" />
+      <edge source="Amazon.Com Inc" target="Roper Technologies Inc" id="180" weight="1" />
+      <edge source="Amazon.Com Inc" target="Servicenow Inc" id="181" weight="1" />
+      <edge source="Amazon.Com Inc" target="Synopsys Inc" id="182" weight="1" />
+      <edge source="Amazon.Com Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="183" weight="1" />
+      <edge source="Amazon.Com Inc" target="Thermo Fisher Scientific Inc" id="184" weight="1" />
+      <edge source="Amazon.com Inc" target="Apple Inc" id="185" weight="1" />
+      <edge source="Amazon.com Inc" target="Berkshire Hathaway Inc" id="186" weight="1" />
+      <edge source="Amazon.com Inc" target="Broadcom Inc" id="187" weight="1" />
+      <edge source="Amazon.com Inc" target="Meta Platforms Inc A" id="188" weight="1" />
+      <edge source="Amazon.com Inc" target="Microsoft Corp" id="189" weight="1" />
+      <edge source="Amazon.com Inc" target="NVIDIA Corp" id="190" weight="1" />
+      <edge source="Amazon.com Inc" target="Tesla Inc" id="191" weight="1" />
+      <edge source="Amazon.com, Inc." target="Anheuser-Busch InBev SA/NV Sponsored ADR" id="192" weight="1" />
+      <edge source="Amazon.com, Inc." target="Apple Inc." id="193" weight="1" />
+      <edge source="Amazon.com, Inc." target="Apple, Inc." id="194" weight="1" />
+      <edge source="Amazon.com, Inc." target="Broadcom, Inc." id="195" weight="1" />
+      <edge source="Amazon.com, Inc." target="Cheniere Energy, Inc." id="196" weight="1" />
+      <edge source="Amazon.com, Inc." target="KKR &amp; Co Inc" id="197" weight="1" />
+      <edge source="Amazon.com, Inc." target="Meta Platforms, Inc. � Class A" id="198" weight="1" />
+      <edge source="Amazon.com, Inc." target="Microsoft Corp." id="199" weight="1" />
+      <edge source="Amazon.com, Inc." target="Microsoft Corporation" id="200" weight="1" />
+      <edge source="Amazon.com, Inc." target="Nasdaq, Inc." id="201" weight="1" />
+      <edge source="Amazon.com, Inc." target="Nvidia Corp." id="202" weight="1" />
+      <edge source="Amazon.com, Inc." target="Taiwan Semiconductor Manufacturing Co. Ltd." id="203" weight="1" />
+      <edge source="Amazon.com, Inc." target="Tesla, Inc." id="204" weight="1" />
+      <edge source="Amazon.com, Inc." target="Workday, Inc. Class A" id="205" weight="1" />
+      <edge source="Amgen Inc." target="AstraZeneca PLC" id="206" weight="1" />
+      <edge source="Amgen Inc." target="Eli Lilly and Company" id="207" weight="1" />
+      <edge source="Amgen Inc." target="Johnson &amp; Johnson" id="208" weight="1" />
+      <edge source="Amgen Inc." target="McKesson Corporation" id="209" weight="1" />
+      <edge source="Amgen Inc." target="Medtronic Plc" id="210" weight="1" />
+      <edge source="Amgen Inc." target="Stryker Corporation" id="211" weight="1" />
+      <edge source="Amgen Inc." target="UnitedHealth Group Incorporated" id="212" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="Apple Inc." id="213" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="Cheniere Energy, Inc." id="214" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="KKR &amp; Co Inc" id="215" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="Microsoft Corporation" id="216" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="Nasdaq, Inc." id="217" weight="1" />
+      <edge source="Anheuser-Busch InBev SA/NV Sponsored ADR" target="Workday, Inc. Class A" id="218" weight="1" />
+      <edge source="Apple Inc" target="Berkshire Hathaway Inc" id="219" weight="1" />
+      <edge source="Apple Inc" target="Broadcom Inc" id="220" weight="2" />
+      <edge source="Apple Inc" target="Mastercard Inc" id="221" weight="1" />
+      <edge source="Apple Inc" target="Meta Platforms Inc" id="222" weight="1" />
+      <edge source="Apple Inc" target="Meta Platforms Inc A" id="223" weight="1" />
+      <edge source="Apple Inc" target="Microsoft Corp" id="224" weight="2" />
+      <edge source="Apple Inc" target="NVIDIA Corp" id="225" weight="1" />
+      <edge source="Apple Inc" target="Nvidia Corp" id="226" weight="1" />
+      <edge source="Apple Inc" target="Servicenow Inc" id="227" weight="1" />
+      <edge source="Apple Inc" target="Synopsys Inc" id="228" weight="1" />
+      <edge source="Apple Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="229" weight="1" />
+      <edge source="Apple Inc" target="Tesla Inc" id="230" weight="1" />
+      <edge source="Apple Inc." target="Cheniere Energy, Inc." id="231" weight="1" />
+      <edge source="Apple Inc." target="KKR &amp; Co Inc" id="232" weight="1" />
+      <edge source="Apple Inc." target="Microsoft Corporation" id="233" weight="1" />
+      <edge source="Apple Inc." target="Nasdaq, Inc." id="234" weight="1" />
+      <edge source="Apple Inc." target="Workday, Inc. Class A" id="235" weight="1" />
+      <edge source="Apple, Inc." target="Broadcom, Inc." id="236" weight="1" />
+      <edge source="Apple, Inc." target="Meta Platforms, Inc. � Class A" id="237" weight="1" />
+      <edge source="Apple, Inc." target="Microsoft Corp." id="238" weight="1" />
+      <edge source="Apple, Inc." target="Nvidia Corp." id="239" weight="1" />
+      <edge source="Apple, Inc." target="Taiwan Semiconductor Manufacturing Co. Ltd." id="240" weight="1" />
+      <edge source="Apple, Inc." target="Tesla, Inc." id="241" weight="1" />
+      <edge source="Areit, Inc." target="DMCI Holdings, Inc." id="242" weight="1" />
+      <edge source="Areit, Inc." target="Globe Telecom, Inc." id="243" weight="1" />
+      <edge source="Areit, Inc." target="International Container Terminal Services, Inc." id="244" weight="1" />
+      <edge source="Areit, Inc." target="Manila Electric Co." id="245" weight="1" />
+      <edge source="Areit, Inc." target="Manila Water Co., Inc." id="246" weight="1" />
+      <edge source="Areit, Inc." target="Metropolitan Bank &amp; Trust Co." id="247" weight="1" />
+      <edge source="Areit, Inc." target="Philippine Long Distance Telephone Co." id="248" weight="1" />
+      <edge source="Areit, Inc." target="RL Commercial REIT, Inc." id="249" weight="1" />
+      <edge source="AstraZeneca PLC" target="Eli Lilly and Company" id="250" weight="1" />
+      <edge source="AstraZeneca PLC" target="Johnson &amp; Johnson" id="251" weight="1" />
+      <edge source="AstraZeneca PLC" target="McKesson Corporation" id="252" weight="1" />
+      <edge source="AstraZeneca PLC" target="Medtronic Plc" id="253" weight="1" />
+      <edge source="AstraZeneca PLC" target="Stryker Corporation" id="254" weight="1" />
+      <edge source="AstraZeneca PLC" target="UnitedHealth Group Incorporated" id="255" weight="1" />
+      <edge source="Ayala Corp." target="Ayala Land Inc." id="256" weight="1" />
+      <edge source="Ayala Corp." target="Ayala Land, Inc." id="257" weight="2" />
+      <edge source="Ayala Corp." target="BDO Unibank, Inc." id="258" weight="3" />
+      <edge source="Ayala Corp." target="Bank of the Philippine Islands" id="259" weight="3" />
+      <edge source="Ayala Corp." target="International Container Terminal Services, Inc." id="260" weight="3" />
+      <edge source="Ayala Corp." target="Jollibee Foods Corp." id="261" weight="3" />
+      <edge source="Ayala Corp." target="Manila Electric Co." id="262" weight="3" />
+      <edge source="Ayala Corp." target="Metropolitan Bank &amp; Trust Co." id="263" weight="3" />
+      <edge source="Ayala Corp." target="SM Investments Corp." id="264" weight="2" />
+      <edge source="Ayala Corp." target="SM Investments Corporation" id="265" weight="1" />
+      <edge source="Ayala Corp." target="SM Prime Holdings, Inc." id="266" weight="3" />
+      <edge source="Ayala Corporation" target="Ayala Land Inc." id="267" weight="3" />
+      <edge source="Ayala Corporation" target="Ayala Land, Inc." id="268" weight="2" />
+      <edge source="Ayala Corporation" target="BDO Unibank Inc." id="269" weight="3" />
+      <edge source="Ayala Corporation" target="BDO Unibank, Inc." id="270" weight="2" />
+      <edge source="Ayala Corporation" target="Bank of the Philippine Islands" id="271" weight="5" />
+      <edge source="Ayala Corporation" target="China Banking Corporation" id="272" weight="1" />
+      <edge source="Ayala Corporation" target="Int'l Container Terminal Services, Inc." id="273" weight="2" />
+      <edge source="Ayala Corporation" target="International Container Terminal Services Inc." id="274" weight="1" />
+      <edge source="Ayala Corporation" target="International Container Terminal Services, Inc." id="275" weight="2" />
+      <edge source="Ayala Corporation" target="Jollibee Foods Corp." id="276" weight="2" />
+      <edge source="Ayala Corporation" target="Jollibee Foods Corporation" id="277" weight="1" />
+      <edge source="Ayala Corporation" target="Manila Electric Company" id="278" weight="3" />
+      <edge source="Ayala Corporation" target="Metropolitan Bank &amp; Trust Co." id="279" weight="5" />
+      <edge source="Ayala Corporation" target="PLDT, Inc." id="280" weight="1" />
+      <edge source="Ayala Corporation" target="RL Commercial REIT, Inc." id="281" weight="1" />
+      <edge source="Ayala Corporation" target="SM Investments Corporation" id="282" weight="5" />
+      <edge source="Ayala Corporation" target="SM Prime Holdings Inc." id="283" weight="3" />
+      <edge source="Ayala Corporation" target="SM Prime Holdings, Inc." id="284" weight="2" />
+      <edge source="Ayala Corporation" target="Universal Robina Corp." id="285" weight="1" />
+      <edge source="Ayala Land Inc." target="BDO Unibank Inc." id="286" weight="3" />
+      <edge source="Ayala Land Inc." target="BDO Unibank, Inc." id="287" weight="1" />
+      <edge source="Ayala Land Inc." target="Bank of the Philippine Islands" id="288" weight="4" />
+      <edge source="Ayala Land Inc." target="China Banking Corporation" id="289" weight="1" />
+      <edge source="Ayala Land Inc." target="International Container Terminal Services Inc." id="290" weight="1" />
+      <edge source="Ayala Land Inc." target="International Container Terminal Services, Inc." id="291" weight="3" />
+      <edge source="Ayala Land Inc." target="Jollibee Foods Corp." id="292" weight="2" />
+      <edge source="Ayala Land Inc." target="Jollibee Foods Corporation" id="293" weight="1" />
+      <edge source="Ayala Land Inc." target="Manila Electric Co." id="294" weight="1" />
+      <edge source="Ayala Land Inc." target="Manila Electric Company" id="295" weight="2" />
+      <edge source="Ayala Land Inc." target="Metropolitan Bank &amp; Trust Co." id="296" weight="4" />
+      <edge source="Ayala Land Inc." target="PLDT, Inc." id="297" weight="1" />
+      <edge source="Ayala Land Inc." target="SM Investments Corporation" id="298" weight="4" />
+      <edge source="Ayala Land Inc." target="SM Prime Holdings Inc." id="299" weight="3" />
+      <edge source="Ayala Land Inc." target="SM Prime Holdings, Inc." id="300" weight="1" />
+      <edge source="Ayala Land, Inc." target="BDO Unibank, Inc." id="301" weight="7" />
+      <edge source="Ayala Land, Inc." target="Bank of the Philippine Islands" id="302" weight="6" />
+      <edge source="Ayala Land, Inc." target="Converge ICT Solutions, Inc." id="303" weight="1" />
+      <edge source="Ayala Land, Inc." target="DigiPlus Interactive Corporation" id="304" weight="2" />
+      <edge source="Ayala Land, Inc." target="FXTN 10-72" id="305" weight="1" />
+      <edge source="Ayala Land, Inc." target="FXTN 10-73" id="306" weight="1" />
+      <edge source="Ayala Land, Inc." target="FXTN 20-27" id="307" weight="1" />
+      <edge source="Ayala Land, Inc." target="Int'l Container Terminal Services, Inc." id="308" weight="2" />
+      <edge source="Ayala Land, Inc." target="International Container Terminal Services, Inc." id="309" weight="5" />
+      <edge source="Ayala Land, Inc." target="Jollibee Foods Corp." id="310" weight="3" />
+      <edge source="Ayala Land, Inc." target="Jollibee Foods Corporation" id="311" weight="1" />
+      <edge source="Ayala Land, Inc." target="Manila Electric Co." id="312" weight="2" />
+      <edge source="Ayala Land, Inc." target="Manila Electric Company" id="313" weight="1" />
+      <edge source="Ayala Land, Inc." target="Metropolitan Bank &amp; Trust Co." id="314" weight="4" />
+      <edge source="Ayala Land, Inc." target="Metropolitan Bank &amp; Trust Company" id="315" weight="1" />
+      <edge source="Ayala Land, Inc." target="PH GOV 6.375% 27 Jul 2030" id="316" weight="1" />
+      <edge source="Ayala Land, Inc." target="PH GOV 6.375% 28 Apr 2035" id="317" weight="1" />
+      <edge source="Ayala Land, Inc." target="PH GOV 6.75% 15 Sep 2032" id="318" weight="1" />
+      <edge source="Ayala Land, Inc." target="PH GOV 6.875% 23 May 2044" id="319" weight="1" />
+      <edge source="Ayala Land, Inc." target="PH GOV 8% 19 Jul 2031" id="320" weight="1" />
+      <edge source="Ayala Land, Inc." target="RL Commercial REIT, Inc." id="321" weight="1" />
+      <edge source="Ayala Land, Inc." target="RTB 05-18" id="322" weight="1" />
+      <edge source="Ayala Land, Inc." target="SM Investments Corp." id="323" weight="2" />
+      <edge source="Ayala Land, Inc." target="SM Investments Corporation" id="324" weight="5" />
+      <edge source="Ayala Land, Inc." target="SM Prime Holdings, Inc." id="325" weight="5" />
+      <edge source="Ayala Land, Inc." target="San Miguel Food and Beverages, Inc." id="326" weight="1" />
+      <edge source="Ayala Land, Inc." target="Universal Robina Corp." id="327" weight="1" />
+      <edge source="BDO Unibank Inc." target="Bank of the Philippine Islands" id="328" weight="4" />
+      <edge source="BDO Unibank Inc." target="China Banking Corporation" id="329" weight="1" />
+      <edge source="BDO Unibank Inc." target="Corporate Bond 2027" id="330" weight="1" />
+      <edge source="BDO Unibank Inc." target="International Container Terminal Services Inc." id="331" weight="2" />
+      <edge source="BDO Unibank Inc." target="International Container Terminal Services, Inc." id="332" weight="2" />
+      <edge source="BDO Unibank Inc." target="Jollibee Foods Corp." id="333" weight="1" />
+      <edge source="BDO Unibank Inc." target="Jollibee Foods Corporation" id="334" weight="1" />
+      <edge source="BDO Unibank Inc." target="Manila Electric Company" id="335" weight="2" />
+      <edge source="BDO Unibank Inc." target="Metropolitan Bank &amp; Trust Co." id="336" weight="4" />
+      <edge source="BDO Unibank Inc." target="PLDT, Inc." id="337" weight="1" />
+      <edge source="BDO Unibank Inc." target="SM Investments Corporation" id="338" weight="4" />
+      <edge source="BDO Unibank Inc." target="SM Prime Holdings Inc." id="339" weight="3" />
+      <edge source="BDO Unibank Inc." target="Treasury Bond 2029" id="340" weight="1" />
+      <edge source="BDO Unibank Inc." target="Treasury Bond 2035" id="341" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Bank of the Philippine Islands" id="342" weight="13" />
+      <edge source="BDO Unibank, Inc." target="Converge ICT Solutions, Inc." id="343" weight="1" />
+      <edge source="BDO Unibank, Inc." target="DigiPlus Interactive Corporation" id="344" weight="2" />
+      <edge source="BDO Unibank, Inc." target="FXTN 10-72" id="345" weight="1" />
+      <edge source="BDO Unibank, Inc." target="FXTN 10-73" id="346" weight="1" />
+      <edge source="BDO Unibank, Inc." target="FXTN 20-27" id="347" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Globe Telecom, Inc." id="348" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Int'l Container Terminal Services" id="349" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Int'l Container Terminal Services, Inc." id="350" weight="7" />
+      <edge source="BDO Unibank, Inc." target="International Container Terminal Services, Inc." id="351" weight="6" />
+      <edge source="BDO Unibank, Inc." target="Jollibee Foods Corp." id="352" weight="4" />
+      <edge source="BDO Unibank, Inc." target="Jollibee Foods Corporation" id="353" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Manila Electric Co." id="354" weight="3" />
+      <edge source="BDO Unibank, Inc." target="Manila Electric Company" id="355" weight="2" />
+      <edge source="BDO Unibank, Inc." target="Metropolitan Bank &amp; Trust Co." id="356" weight="6" />
+      <edge source="BDO Unibank, Inc." target="Metropolitan Bank &amp; Trust Company" id="357" weight="1" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 6.375% 27 Jul 2030" id="358" weight="2" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 6.375% 28 Apr 2035" id="359" weight="2" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 6.75% 15 Sep 2032" id="360" weight="1" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 6.875% 10 Jan 2029" id="361" weight="1" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 6.875% 23 May 2044" id="362" weight="2" />
+      <edge source="BDO Unibank, Inc." target="PH GOV 8% 19 Jul 2031" id="363" weight="1" />
+      <edge source="BDO Unibank, Inc." target="PLDT Inc." id="364" weight="1" />
+      <edge source="BDO Unibank, Inc." target="RL Commercial REIT, Inc." id="365" weight="2" />
+      <edge source="BDO Unibank, Inc." target="RTB 05-18" id="366" weight="1" />
+      <edge source="BDO Unibank, Inc." target="SM Investments Corp." id="367" weight="2" />
+      <edge source="BDO Unibank, Inc." target="SM Investments Corporation" id="368" weight="12" />
+      <edge source="BDO Unibank, Inc." target="SM Prime Holdings, Inc" id="369" weight="1" />
+      <edge source="BDO Unibank, Inc." target="SM Prime Holdings, Inc." id="370" weight="10" />
+      <edge source="BDO Unibank, Inc." target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="371" weight="1" />
+      <edge source="BDO Unibank, Inc." target="San Miguel Food and Beverages, Inc." id="372" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Semirara Mining Corp." id="373" weight="1" />
+      <edge source="BDO Unibank, Inc." target="Universal Robina Corp." id="374" weight="1" />
+      <edge source="BDO Unibank, Inc." target="iShares Core Global Aggregate Bond UCITS ETF" id="375" weight="1" />
+      <edge source="BDO Unibank, Inc." target="iShares MSCI ACWI ETF" id="376" weight="1" />
+      <edge source="BDO Unibank, Inc." target="iShares MSCI ACWI UCITS ETF" id="377" weight="1" />
+      <edge source="BDO Unibank, Inc. 2025" target="Fixed Rate Treasury Note 2026" id="378" weight="1" />
+      <edge source="BDO Unibank, Inc. 2025" target="Fixed Rate Treasury Note 2029" id="379" weight="1" />
+      <edge source="BDO Unibank, Inc. 2025" target="Retail Treasury Bond 2025" id="380" weight="1" />
+      <edge source="BDO Unibank, Inc. 2025" target="Retail Treasury Bond 2027" id="381" weight="1" />
+      <edge source="BROADCOM INC." target="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" id="382" weight="1" />
+      <edge source="BROADCOM INC." target="CMS ENERGY CORP 6.5% 01/06/2055" id="383" weight="1" />
+      <edge source="BROADCOM INC." target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="384" weight="1" />
+      <edge source="BROADCOM INC." target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="385" weight="1" />
+      <edge source="BROADCOM INC." target="MICROSOFT CORPORATION" id="386" weight="1" />
+      <edge source="BROADCOM INC." target="NVIDIA CORPORATION" id="387" weight="1" />
+      <edge source="BROADCOM INC." target="VENTURE GLOBAL LNG INC 9" id="388" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 6/17/2025" id="389" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 6/24/2025" id="390" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 6/3/2025" id="391" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 7/1/2025" id="392" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 7/15/2025" id="393" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 7/22/2025" id="394" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 7/29/2025" id="395" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="BSP Bills 7/8/2025" id="396" weight="1" />
+      <edge source="BSP Bills 6/10/2025" target="Time Deposit" id="397" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 6/24/2025" id="398" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 6/3/2025" id="399" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 7/1/2025" id="400" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 7/15/2025" id="401" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 7/22/2025" id="402" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 7/29/2025" id="403" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="BSP Bills 7/8/2025" id="404" weight="1" />
+      <edge source="BSP Bills 6/17/2025" target="Time Deposit" id="405" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 6/3/2025" id="406" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 7/1/2025" id="407" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 7/15/2025" id="408" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 7/22/2025" id="409" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 7/29/2025" id="410" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="BSP Bills 7/8/2025" id="411" weight="1" />
+      <edge source="BSP Bills 6/24/2025" target="Time Deposit" id="412" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="BSP Bills 7/1/2025" id="413" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="BSP Bills 7/15/2025" id="414" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="BSP Bills 7/22/2025" id="415" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="BSP Bills 7/29/2025" id="416" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="BSP Bills 7/8/2025" id="417" weight="1" />
+      <edge source="BSP Bills 6/3/2025" target="Time Deposit" id="418" weight="1" />
+      <edge source="BSP Bills 7/1/2025" target="BSP Bills 7/15/2025" id="419" weight="1" />
+      <edge source="BSP Bills 7/1/2025" target="BSP Bills 7/22/2025" id="420" weight="1" />
+      <edge source="BSP Bills 7/1/2025" target="BSP Bills 7/29/2025" id="421" weight="1" />
+      <edge source="BSP Bills 7/1/2025" target="BSP Bills 7/8/2025" id="422" weight="1" />
+      <edge source="BSP Bills 7/1/2025" target="Time Deposit" id="423" weight="1" />
+      <edge source="BSP Bills 7/15/2025" target="BSP Bills 7/22/2025" id="424" weight="1" />
+      <edge source="BSP Bills 7/15/2025" target="BSP Bills 7/29/2025" id="425" weight="1" />
+      <edge source="BSP Bills 7/15/2025" target="BSP Bills 7/8/2025" id="426" weight="1" />
+      <edge source="BSP Bills 7/15/2025" target="Time Deposit" id="427" weight="1" />
+      <edge source="BSP Bills 7/22/2025" target="BSP Bills 7/29/2025" id="428" weight="1" />
+      <edge source="BSP Bills 7/22/2025" target="BSP Bills 7/8/2025" id="429" weight="1" />
+      <edge source="BSP Bills 7/22/2025" target="Time Deposit" id="430" weight="1" />
+      <edge source="BSP Bills 7/29/2025" target="BSP Bills 7/8/2025" id="431" weight="1" />
+      <edge source="BSP Bills 7/29/2025" target="Time Deposit" id="432" weight="1" />
+      <edge source="BSP Bills 7/8/2025" target="Time Deposit" id="433" weight="1" />
+      <edge source="BYD Company Limited" target="China Construction Bank Corporation" id="434" weight="1" />
+      <edge source="BYD Company Limited" target="China Merchants Bank Co., Ltd." id="435" weight="1" />
+      <edge source="BYD Company Limited" target="Hong Kong Exchanges &amp; Clearing Ltd." id="436" weight="1" />
+      <edge source="BYD Company Limited" target="Meituan" id="437" weight="1" />
+      <edge source="BYD Company Limited" target="Ping An Insurance (Group) Company of China, Ltd." id="438" weight="1" />
+      <edge source="BYD Company Limited" target="Tencent Holdings Ltd" id="439" weight="1" />
+      <edge source="BYD Company Limited" target="Xiaomi Corporation" id="440" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" id="441" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" id="442" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" id="443" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" id="444" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="445" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="446" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="447" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="448" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/03/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="449" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" id="450" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" id="451" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" id="452" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="453" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="454" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="455" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="456" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/17/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="457" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" id="458" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" id="459" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="460" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="461" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="462" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="463" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 06/24/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="464" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" id="465" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="466" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="467" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="468" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="469" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/01/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="470" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" target="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" id="471" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="472" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="473" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="474" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/08/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="475" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" target="Philippine Treasury Bill 0% 02/18/2026" id="476" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" target="Philippine Treasury Bill 0% 03/11/2026" id="477" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" target="Philippine Treasury Bill 0% 05/13/2026" id="478" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/15/2025" target="Philippine Treasury Bill 0% 06/04/2025" id="479" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 3.625% 04/22/2028" id="480" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 4.625% 06/02/2027" id="481" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 4.75% 05/04/2027" id="482" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 4.875% 03/04/2027" id="483" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 5.75% 03/07/2028" id="484" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 6.125% 08/22/2028" id="485" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 6.25% 02/14/2026" id="486" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 6.25% 02/28/2029" id="487" weight="1" />
+      <edge source="Bangko Sentral ng Pilipinas Bill 0% 07/22/2025" target="Philippine Government Bond 8.625% 09/06/2027" id="488" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="China Banking Corporation" id="489" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Converge ICT Solutions, Inc." id="490" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Corporate Bond 2027" id="491" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="DigiPlus Interactive Corporation" id="492" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="FXTN 10-72" id="493" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="FXTN 10-73" id="494" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="FXTN 20-27" id="495" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Globe Telecom, Inc." id="496" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Int'l Container Terminal Services" id="497" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Int'l Container Terminal Services, Inc." id="498" weight="7" />
+      <edge source="Bank of the Philippine Islands" target="International Container Terminal Services Inc." id="499" weight="2" />
+      <edge source="Bank of the Philippine Islands" target="International Container Terminal Services, Inc." id="500" weight="7" />
+      <edge source="Bank of the Philippine Islands" target="Jollibee Foods Corp." id="501" weight="5" />
+      <edge source="Bank of the Philippine Islands" target="Jollibee Foods Corporation" id="502" weight="2" />
+      <edge source="Bank of the Philippine Islands" target="Manila Electric Co." id="503" weight="3" />
+      <edge source="Bank of the Philippine Islands" target="Manila Electric Company" id="504" weight="4" />
+      <edge source="Bank of the Philippine Islands" target="Metropolitan Bank &amp; Trust Co." id="505" weight="10" />
+      <edge source="Bank of the Philippine Islands" target="Metropolitan Bank &amp; Trust Company" id="506" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="PLDT Inc." id="507" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="PLDT, Inc." id="508" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="RL Commercial REIT, Inc." id="509" weight="2" />
+      <edge source="Bank of the Philippine Islands" target="RTB 05-18" id="510" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="SM Investments Corp." id="511" weight="2" />
+      <edge source="Bank of the Philippine Islands" target="SM Investments Corporation" id="512" weight="14" />
+      <edge source="Bank of the Philippine Islands" target="SM Prime Holdings Inc." id="513" weight="3" />
+      <edge source="Bank of the Philippine Islands" target="SM Prime Holdings, Inc" id="514" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="SM Prime Holdings, Inc." id="515" weight="10" />
+      <edge source="Bank of the Philippine Islands" target="San Miguel Food and Beverages, Inc." id="516" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Semirara Mining Corp." id="517" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Treasury Bond 2029" id="518" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Treasury Bond 2035" id="519" weight="1" />
+      <edge source="Bank of the Philippine Islands" target="Universal Robina Corp." id="520" weight="1" />
+      <edge source="Berkshire Hathaway Inc" target="Broadcom Inc" id="521" weight="1" />
+      <edge source="Berkshire Hathaway Inc" target="Meta Platforms Inc A" id="522" weight="1" />
+      <edge source="Berkshire Hathaway Inc" target="Microsoft Corp" id="523" weight="1" />
+      <edge source="Berkshire Hathaway Inc" target="NVIDIA Corp" id="524" weight="1" />
+      <edge source="Berkshire Hathaway Inc" target="Tesla Inc" id="525" weight="1" />
+      <edge source="Broadcom Inc" target="Mastercard Inc" id="526" weight="1" />
+      <edge source="Broadcom Inc" target="Meta Platforms Inc" id="527" weight="1" />
+      <edge source="Broadcom Inc" target="Meta Platforms Inc A" id="528" weight="1" />
+      <edge source="Broadcom Inc" target="Microsoft Corp" id="529" weight="2" />
+      <edge source="Broadcom Inc" target="NVIDIA Corp" id="530" weight="1" />
+      <edge source="Broadcom Inc" target="Nvidia Corp" id="531" weight="1" />
+      <edge source="Broadcom Inc" target="Servicenow Inc" id="532" weight="1" />
+      <edge source="Broadcom Inc" target="Synopsys Inc" id="533" weight="1" />
+      <edge source="Broadcom Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="534" weight="1" />
+      <edge source="Broadcom Inc" target="Tesla Inc" id="535" weight="1" />
+      <edge source="Broadcom, Inc." target="Meta Platforms, Inc. � Class A" id="536" weight="1" />
+      <edge source="Broadcom, Inc." target="Microsoft Corp." id="537" weight="1" />
+      <edge source="Broadcom, Inc." target="Nvidia Corp." id="538" weight="1" />
+      <edge source="Broadcom, Inc." target="Taiwan Semiconductor Manufacturing Co. Ltd." id="539" weight="1" />
+      <edge source="Broadcom, Inc." target="Tesla, Inc." id="540" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="CMS ENERGY CORP 6.5% 01/06/2055" id="541" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="542" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="543" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="MICROSOFT CORPORATION" id="544" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="NVIDIA CORPORATION" id="545" weight="1" />
+      <edge source="CLOUD SOFTWARE GROUP INC 9% 30/09/2029" target="VENTURE GLOBAL LNG INC 9" id="546" weight="1" />
+      <edge source="CMS ENERGY CORP 6.5% 01/06/2055" target="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" id="547" weight="1" />
+      <edge source="CMS ENERGY CORP 6.5% 01/06/2055" target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="548" weight="1" />
+      <edge source="CMS ENERGY CORP 6.5% 01/06/2055" target="MICROSOFT CORPORATION" id="549" weight="1" />
+      <edge source="CMS ENERGY CORP 6.5% 01/06/2055" target="NVIDIA CORPORATION" id="550" weight="1" />
+      <edge source="CMS ENERGY CORP 6.5% 01/06/2055" target="VENTURE GLOBAL LNG INC 9" id="551" weight="1" />
+      <edge source="Cheniere Energy, Inc." target="KKR &amp; Co Inc" id="552" weight="1" />
+      <edge source="Cheniere Energy, Inc." target="Microsoft Corporation" id="553" weight="1" />
+      <edge source="Cheniere Energy, Inc." target="Nasdaq, Inc." id="554" weight="1" />
+      <edge source="Cheniere Energy, Inc." target="Workday, Inc. Class A" id="555" weight="1" />
+      <edge source="China Banking Corporation" target="International Container Terminal Services, Inc." id="556" weight="1" />
+      <edge source="China Banking Corporation" target="Manila Electric Company" id="557" weight="1" />
+      <edge source="China Banking Corporation" target="Metropolitan Bank &amp; Trust Co." id="558" weight="1" />
+      <edge source="China Banking Corporation" target="SM Investments Corporation" id="559" weight="1" />
+      <edge source="China Banking Corporation" target="SM Prime Holdings Inc." id="560" weight="1" />
+      <edge source="China Construction Bank Corporation" target="China Merchants Bank Co., Ltd." id="561" weight="1" />
+      <edge source="China Construction Bank Corporation" target="Hong Kong Exchanges &amp; Clearing Ltd." id="562" weight="1" />
+      <edge source="China Construction Bank Corporation" target="Meituan" id="563" weight="1" />
+      <edge source="China Construction Bank Corporation" target="Ping An Insurance (Group) Company of China, Ltd." id="564" weight="1" />
+      <edge source="China Construction Bank Corporation" target="Tencent Holdings Ltd" id="565" weight="1" />
+      <edge source="China Construction Bank Corporation" target="Xiaomi Corporation" id="566" weight="1" />
+      <edge source="China Merchants Bank Co., Ltd." target="Hong Kong Exchanges &amp; Clearing Ltd." id="567" weight="1" />
+      <edge source="China Merchants Bank Co., Ltd." target="Meituan" id="568" weight="1" />
+      <edge source="China Merchants Bank Co., Ltd." target="Ping An Insurance (Group) Company of China, Ltd." id="569" weight="1" />
+      <edge source="China Merchants Bank Co., Ltd." target="Tencent Holdings Ltd" id="570" weight="1" />
+      <edge source="China Merchants Bank Co., Ltd." target="Xiaomi Corporation" id="571" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="DigiPlus Interactive Corporation" id="572" weight="2" />
+      <edge source="Converge ICT Solutions, Inc." target="Ginebra San Miguel, Inc." id="573" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="International Container Terminal Services, Inc." id="574" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Jollibee Foods Corporation" id="575" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Manila Water Company" id="576" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Metropolitan Bank &amp; Trust Company" id="577" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Philex Mining Corporation" id="578" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Philippine Seven Corporation" id="579" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="RL Commercial REIT, Inc." id="580" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="SM Investments Corporation" id="581" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="SM Prime Holdings, Inc." id="582" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Security Bank Corporation" id="583" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="Synergy Grid and Development Phil., Inc." id="584" weight="1" />
+      <edge source="Converge ICT Solutions, Inc." target="The Keepers Holdings, Inc." id="585" weight="1" />
+      <edge source="Corporate Bond 2027" target="International Container Terminal Services Inc." id="586" weight="1" />
+      <edge source="Corporate Bond 2027" target="Metropolitan Bank &amp; Trust Co." id="587" weight="1" />
+      <edge source="Corporate Bond 2027" target="SM Investments Corporation" id="588" weight="1" />
+      <edge source="Corporate Bond 2027" target="Treasury Bond 2029" id="589" weight="1" />
+      <edge source="Corporate Bond 2027" target="Treasury Bond 2035" id="590" weight="1" />
+      <edge source="Corporate Bond 2031" target="Money Market � Other Banks" id="591" weight="1" />
+      <edge source="Corporate Bond 2031" target="Time Deposit" id="592" weight="1" />
+      <edge source="Corporate Bond 2031" target="Treasury Bill 2026" id="593" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Globe Telecom, Inc." id="594" weight="2" />
+      <edge source="DMCI Holdings, Inc." target="Int'l Container Terminal Services, Inc." id="595" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="International Container Terminal Services, Inc." id="596" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Manila Electric Co." id="597" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Manila Electric Company" id="598" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Manila Water Co., Inc." id="599" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Manila Water Company, Inc." id="600" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Metropolitan Bank &amp; Trust Co." id="601" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="PLDT Inc." id="602" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Philippine Long Distance Telephone Co." id="603" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="RL Commercial REIT, Inc." id="604" weight="1" />
+      <edge source="DMCI Holdings, Inc." target="Semirara Mining Corp." id="605" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Ginebra San Miguel, Inc." id="606" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="International Container Terminal Services, Inc." id="607" weight="2" />
+      <edge source="DigiPlus Interactive Corporation" target="Jollibee Foods Corporation" id="608" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Manila Water Company" id="609" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Metropolitan Bank &amp; Trust Company" id="610" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="PH GOV 6.375% 27 Jul 2030" id="611" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="PH GOV 6.375% 28 Apr 2035" id="612" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="PH GOV 6.75% 15 Sep 2032" id="613" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="PH GOV 6.875% 23 May 2044" id="614" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="PH GOV 8% 19 Jul 2031" id="615" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Philex Mining Corporation" id="616" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Philippine Seven Corporation" id="617" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="RL Commercial REIT, Inc." id="618" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="SM Investments Corporation" id="619" weight="2" />
+      <edge source="DigiPlus Interactive Corporation" target="SM Prime Holdings, Inc." id="620" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Security Bank Corporation" id="621" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="Synergy Grid and Development Phil., Inc." id="622" weight="1" />
+      <edge source="DigiPlus Interactive Corporation" target="The Keepers Holdings, Inc." id="623" weight="1" />
+      <edge source="Eli Lilly and Company" target="Johnson &amp; Johnson" id="624" weight="1" />
+      <edge source="Eli Lilly and Company" target="McKesson Corporation" id="625" weight="1" />
+      <edge source="Eli Lilly and Company" target="Medtronic Plc" id="626" weight="1" />
+      <edge source="Eli Lilly and Company" target="Stryker Corporation" id="627" weight="1" />
+      <edge source="Eli Lilly and Company" target="UnitedHealth Group Incorporated" id="628" weight="1" />
+      <edge source="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" target="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" id="629" weight="1" />
+      <edge source="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" target="MICROSOFT CORPORATION" id="630" weight="1" />
+      <edge source="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" target="NVIDIA CORPORATION" id="631" weight="1" />
+      <edge source="FEDERAL AGRICULTURAL MORTGAGE CORP DISCOUNT NOTES 0% 02/06/2025" target="VENTURE GLOBAL LNG INC 9" id="632" weight="1" />
+      <edge source="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" target="MICROSOFT CORPORATION" id="633" weight="1" />
+      <edge source="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" target="NVIDIA CORPORATION" id="634" weight="1" />
+      <edge source="FEDERAL HOME LOAN BANK DISCOUNT NOTES 0% 02/06/2025" target="VENTURE GLOBAL LNG INC 9" id="635" weight="1" />
+      <edge source="FLI 27 R26" target="FXTN 10-60" id="636" weight="1" />
+      <edge source="FLI 27 R26" target="FXTN 20-12" id="637" weight="1" />
+      <edge source="FLI 27 R26" target="FXTN 5-77" id="638" weight="1" />
+      <edge source="FLI 27 R26" target="RTB 05-14" id="639" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC ACEN 6.0526% 22 Sep 2027" id="640" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC AEV 7.5321% 07 Dec 2029" id="641" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC NLEX 6.6407% 04 Jul 2025" id="642" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC PH GOV 5.875% 01 Mar 2032" id="643" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC PH GOV 6.125% 22 Aug 2028" id="644" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC RCB 4.18% 30 Jun 2026" id="645" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC SMC 5.7613% 01 Mar 2027" id="646" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC SMCGP 8.0288% 26 Jul 2032" id="647" weight="1" />
+      <edge source="FVTPL PH GOV 6.375% 27 Jul 2030" target="HTC SMPH 5.0994% 15 Nov 2028" id="648" weight="1" />
+      <edge source="FXTN 10-60" target="FXTN 20-12" id="649" weight="1" />
+      <edge source="FXTN 10-60" target="FXTN 5-77" id="650" weight="1" />
+      <edge source="FXTN 10-60" target="RTB 05-14" id="651" weight="1" />
+      <edge source="FXTN 10-69" target="FXTN 10-72" id="652" weight="1" />
+      <edge source="FXTN 10-69" target="FXTN 10-73" id="653" weight="1" />
+      <edge source="FXTN 10-69" target="FXTN 20-27" id="654" weight="1" />
+      <edge source="FXTN 10-69" target="Manila Electric Company" id="655" weight="1" />
+      <edge source="FXTN 10-69" target="Metropolitan Bank &amp; Trust Company" id="656" weight="1" />
+      <edge source="FXTN 10-69" target="PLDT, Inc." id="657" weight="1" />
+      <edge source="FXTN 10-69" target="RTB 05-18" id="658" weight="1" />
+      <edge source="FXTN 10-69" target="Universal Robina Corporation" id="659" weight="1" />
+      <edge source="FXTN 10-72" target="FXTN 10-73" id="660" weight="2" />
+      <edge source="FXTN 10-72" target="FXTN 20-27" id="661" weight="2" />
+      <edge source="FXTN 10-72" target="International Container Terminal Services, Inc." id="662" weight="1" />
+      <edge source="FXTN 10-72" target="Manila Electric Company" id="663" weight="1" />
+      <edge source="FXTN 10-72" target="Metropolitan Bank &amp; Trust Company" id="664" weight="1" />
+      <edge source="FXTN 10-72" target="PLDT, Inc." id="665" weight="1" />
+      <edge source="FXTN 10-72" target="RTB 05-18" id="666" weight="2" />
+      <edge source="FXTN 10-72" target="SM Investments Corporation" id="667" weight="1" />
+      <edge source="FXTN 10-72" target="San Miguel Food and Beverages, Inc." id="668" weight="1" />
+      <edge source="FXTN 10-72" target="Universal Robina Corporation" id="669" weight="1" />
+      <edge source="FXTN 10-73" target="FXTN 20-27" id="670" weight="2" />
+      <edge source="FXTN 10-73" target="International Container Terminal Services, Inc." id="671" weight="1" />
+      <edge source="FXTN 10-73" target="Manila Electric Company" id="672" weight="1" />
+      <edge source="FXTN 10-73" target="Metropolitan Bank &amp; Trust Company" id="673" weight="1" />
+      <edge source="FXTN 10-73" target="PLDT, Inc." id="674" weight="1" />
+      <edge source="FXTN 10-73" target="RTB 05-18" id="675" weight="2" />
+      <edge source="FXTN 10-73" target="SM Investments Corporation" id="676" weight="1" />
+      <edge source="FXTN 10-73" target="San Miguel Food and Beverages, Inc." id="677" weight="1" />
+      <edge source="FXTN 10-73" target="Universal Robina Corporation" id="678" weight="1" />
+      <edge source="FXTN 20-12" target="FXTN 5-77" id="679" weight="1" />
+      <edge source="FXTN 20-12" target="RTB 05-14" id="680" weight="1" />
+      <edge source="FXTN 20-27" target="International Container Terminal Services, Inc." id="681" weight="1" />
+      <edge source="FXTN 20-27" target="Manila Electric Company" id="682" weight="1" />
+      <edge source="FXTN 20-27" target="Metropolitan Bank &amp; Trust Company" id="683" weight="1" />
+      <edge source="FXTN 20-27" target="PLDT, Inc." id="684" weight="1" />
+      <edge source="FXTN 20-27" target="RTB 05-18" id="685" weight="2" />
+      <edge source="FXTN 20-27" target="SM Investments Corporation" id="686" weight="1" />
+      <edge source="FXTN 20-27" target="San Miguel Food and Beverages, Inc." id="687" weight="1" />
+      <edge source="FXTN 20-27" target="Universal Robina Corporation" id="688" weight="1" />
+      <edge source="FXTN 5-77" target="RTB 05-14" id="689" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2042)" target="Fixed Rate Treasury Bond (2044)" id="690" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2042)" target="Int'l Container Terminal Services, Inc." id="691" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2042)" target="Retail Treasury Bond (2028)" id="692" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2042)" target="SM Investments Corporation" id="693" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2044)" target="Int'l Container Terminal Services, Inc." id="694" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2044)" target="Retail Treasury Bond (2028)" id="695" weight="1" />
+      <edge source="Fixed Rate Treasury Bond (2044)" target="SM Investments Corporation" id="696" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2027" target="Retail Treasury Bond 2028" id="697" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2027" target="Retail Treasury Bond 2029" id="698" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2027" target="Treasury Bill 2025" id="699" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Fixed Rate Treasury Bond 2035" id="700" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Fixed Rate Treasury Bond 2042" id="701" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Fixed Rate Treasury Bond 2044" id="702" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Int'l Container Terminal Services, Inc." id="703" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Retail Treasury Bond 2029" id="704" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="SM Investments Corporation" id="705" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2032" target="Time Deposit 2025" id="706" weight="2" />
+      <edge source="Fixed Rate Treasury Bond 2035" target="Fixed Rate Treasury Bond 2044" id="707" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2035" target="Retail Treasury Bond 2029" id="708" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2035" target="Time Deposit 2025" id="709" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2042" target="Int'l Container Terminal Services, Inc." id="710" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2042" target="SM Investments Corporation" id="711" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2042" target="Time Deposit 2025" id="712" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2044" target="Retail Treasury Bond 2029" id="713" weight="1" />
+      <edge source="Fixed Rate Treasury Bond 2044" target="Time Deposit 2025" id="714" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 1/25/2034" id="715" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 4/22/2028" id="716" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 4/28/2035" id="717" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 5/19/2029" id="718" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 5/4/2027" id="719" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 7/19/2031" id="720" weight="2" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 7/27/2030" id="721" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 8/12/2028" id="722" weight="2" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 9/15/2032" id="723" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Fixed Rate Treasury Note 9/6/2027" id="724" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Retail Treasury Bond 2/28/2029" id="725" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Retail Treasury Bond 3/4/2027" id="726" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Retail Treasury Bond 3/7/2028" id="727" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Retail Treasury Bond 6/2/2027" id="728" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Retail Treasury Bond 8/22/2028" id="729" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/10/2029" target="Time Deposit" id="730" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 4/22/2028" id="731" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 4/28/2035" id="732" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 5/19/2029" id="733" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 5/4/2027" id="734" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 7/19/2031" id="735" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 7/27/2030" id="736" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 8/12/2028" id="737" weight="1" />
+      <edge source="Fixed Rate Treasury Note 1/25/2034" target="Fixed Rate Treasury Note 9/15/2032" id="738" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2025" target="Fixed Rate Treasury Note 2032" id="739" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2025" target="Retail Treasury Bond 2028" id="740" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2025" target="Retail Treasury Bond 2029" id="741" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2026" target="Fixed Rate Treasury Note 2029" id="742" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2026" target="Retail Treasury Bond 2025" id="743" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2026" target="Retail Treasury Bond 2027" id="744" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2029" target="Retail Treasury Bond 2025" id="745" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2029" target="Retail Treasury Bond 2027" id="746" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2032" target="Retail Treasury Bond 2028" id="747" weight="1" />
+      <edge source="Fixed Rate Treasury Note 2032" target="Retail Treasury Bond 2029" id="748" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 4/28/2035" id="749" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 5/19/2029" id="750" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 5/4/2027" id="751" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 7/19/2031" id="752" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 7/27/2030" id="753" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 8/12/2028" id="754" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/22/2028" target="Fixed Rate Treasury Note 9/15/2032" id="755" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 5/19/2029" id="756" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 5/4/2027" id="757" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 7/19/2031" id="758" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 7/27/2030" id="759" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 8/12/2028" id="760" weight="1" />
+      <edge source="Fixed Rate Treasury Note 4/28/2035" target="Fixed Rate Treasury Note 9/15/2032" id="761" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/19/2029" target="Fixed Rate Treasury Note 5/4/2027" id="762" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/19/2029" target="Fixed Rate Treasury Note 7/19/2031" id="763" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/19/2029" target="Fixed Rate Treasury Note 7/27/2030" id="764" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/19/2029" target="Fixed Rate Treasury Note 8/12/2028" id="765" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/19/2029" target="Fixed Rate Treasury Note 9/15/2032" id="766" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/4/2027" target="Fixed Rate Treasury Note 7/19/2031" id="767" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/4/2027" target="Fixed Rate Treasury Note 7/27/2030" id="768" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/4/2027" target="Fixed Rate Treasury Note 8/12/2028" id="769" weight="1" />
+      <edge source="Fixed Rate Treasury Note 5/4/2027" target="Fixed Rate Treasury Note 9/15/2032" id="770" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Fixed Rate Treasury Note 7/27/2030" id="771" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Fixed Rate Treasury Note 8/12/2028" id="772" weight="2" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Fixed Rate Treasury Note 9/15/2032" id="773" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Fixed Rate Treasury Note 9/6/2027" id="774" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Retail Treasury Bond 2/28/2029" id="775" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Retail Treasury Bond 3/4/2027" id="776" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Retail Treasury Bond 3/7/2028" id="777" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Retail Treasury Bond 6/2/2027" id="778" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Retail Treasury Bond 8/22/2028" id="779" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/19/2031" target="Time Deposit" id="780" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/27/2030" target="Fixed Rate Treasury Note 8/12/2028" id="781" weight="1" />
+      <edge source="Fixed Rate Treasury Note 7/27/2030" target="Fixed Rate Treasury Note 9/15/2032" id="782" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Fixed Rate Treasury Note 9/15/2032" id="783" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Fixed Rate Treasury Note 9/6/2027" id="784" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Retail Treasury Bond 2/28/2029" id="785" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Retail Treasury Bond 3/4/2027" id="786" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Retail Treasury Bond 3/7/2028" id="787" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Retail Treasury Bond 6/2/2027" id="788" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Retail Treasury Bond 8/22/2028" id="789" weight="1" />
+      <edge source="Fixed Rate Treasury Note 8/12/2028" target="Time Deposit" id="790" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Retail Treasury Bond 2/28/2029" id="791" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Retail Treasury Bond 3/4/2027" id="792" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Retail Treasury Bond 3/7/2028" id="793" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Retail Treasury Bond 6/2/2027" id="794" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Retail Treasury Bond 8/22/2028" id="795" weight="1" />
+      <edge source="Fixed Rate Treasury Note 9/6/2027" target="Time Deposit" id="796" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="Manila Water Company" id="797" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="Philex Mining Corporation" id="798" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="Philippine Seven Corporation" id="799" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="RL Commercial REIT, Inc." id="800" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="Security Bank Corporation" id="801" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="Synergy Grid and Development Phil., Inc." id="802" weight="1" />
+      <edge source="Ginebra San Miguel, Inc." target="The Keepers Holdings, Inc." id="803" weight="1" />
+      <edge source="Globe Telecom, Inc." target="Int'l Container Terminal Services, Inc." id="804" weight="2" />
+      <edge source="Globe Telecom, Inc." target="International Container Terminal Services, Inc." id="805" weight="1" />
+      <edge source="Globe Telecom, Inc." target="Manila Electric Co." id="806" weight="1" />
+      <edge source="Globe Telecom, Inc." target="Manila Electric Company" id="807" weight="2" />
+      <edge source="Globe Telecom, Inc." target="Manila Water Co., Inc." id="808" weight="1" />
+      <edge source="Globe Telecom, Inc." target="Manila Water Company, Inc." id="809" weight="1" />
+      <edge source="Globe Telecom, Inc." target="Metropolitan Bank &amp; Trust Co." id="810" weight="2" />
+      <edge source="Globe Telecom, Inc." target="PLDT Inc." id="811" weight="2" />
+      <edge source="Globe Telecom, Inc." target="Philippine Long Distance Telephone Co." id="812" weight="1" />
+      <edge source="Globe Telecom, Inc." target="RL Commercial REIT, Inc." id="813" weight="2" />
+      <edge source="Globe Telecom, Inc." target="Semirara Mining Corp." id="814" weight="2" />
+      <edge source="HSBC Holdings Plc" target="Hong Kong Exchanges &amp; Clearing Ltd." id="815" weight="1" />
+      <edge source="HSBC Holdings Plc" target="Industrial and Commercial Bank of China Limited" id="816" weight="1" />
+      <edge source="HSBC Holdings Plc" target="MediaTek Inc" id="817" weight="1" />
+      <edge source="HSBC Holdings Plc" target="SK hynix Inc." id="818" weight="1" />
+      <edge source="HSBC Holdings Plc" target="Samsung Electronics Co., Ltd." id="819" weight="1" />
+      <edge source="HSBC Holdings Plc" target="Taiwan Semiconductor Manufacturing Co., Ltd." id="820" weight="1" />
+      <edge source="HSBC Holdings Plc" target="Tenaga Nasional Bhd" id="821" weight="1" />
+      <edge source="HSBC Holdings Plc" target="Tencent Holdings Ltd" id="822" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC AEV 7.5321% 07 Dec 2029" id="823" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC NLEX 6.6407% 04 Jul 2025" id="824" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC PH GOV 5.875% 01 Mar 2032" id="825" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC PH GOV 6.125% 22 Aug 2028" id="826" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC RCB 4.18% 30 Jun 2026" id="827" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC SMC 5.7613% 01 Mar 2027" id="828" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC SMCGP 8.0288% 26 Jul 2032" id="829" weight="1" />
+      <edge source="HTC ACEN 6.0526% 22 Sep 2027" target="HTC SMPH 5.0994% 15 Nov 2028" id="830" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC NLEX 6.6407% 04 Jul 2025" id="831" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC PH GOV 5.875% 01 Mar 2032" id="832" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC PH GOV 6.125% 22 Aug 2028" id="833" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC RCB 4.18% 30 Jun 2026" id="834" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC SMC 5.7613% 01 Mar 2027" id="835" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC SMCGP 8.0288% 26 Jul 2032" id="836" weight="1" />
+      <edge source="HTC AEV 7.5321% 07 Dec 2029" target="HTC SMPH 5.0994% 15 Nov 2028" id="837" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC PH GOV 5.875% 01 Mar 2032" id="838" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC PH GOV 6.125% 22 Aug 2028" id="839" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC RCB 4.18% 30 Jun 2026" id="840" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC SMC 5.7613% 01 Mar 2027" id="841" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC SMCGP 8.0288% 26 Jul 2032" id="842" weight="1" />
+      <edge source="HTC NLEX 6.6407% 04 Jul 2025" target="HTC SMPH 5.0994% 15 Nov 2028" id="843" weight="1" />
+      <edge source="HTC PH GOV 5.875% 01 Mar 2032" target="HTC PH GOV 6.125% 22 Aug 2028" id="844" weight="1" />
+      <edge source="HTC PH GOV 5.875% 01 Mar 2032" target="HTC RCB 4.18% 30 Jun 2026" id="845" weight="1" />
+      <edge source="HTC PH GOV 5.875% 01 Mar 2032" target="HTC SMC 5.7613% 01 Mar 2027" id="846" weight="1" />
+      <edge source="HTC PH GOV 5.875% 01 Mar 2032" target="HTC SMCGP 8.0288% 26 Jul 2032" id="847" weight="1" />
+      <edge source="HTC PH GOV 5.875% 01 Mar 2032" target="HTC SMPH 5.0994% 15 Nov 2028" id="848" weight="1" />
+      <edge source="HTC PH GOV 6.125% 22 Aug 2028" target="HTC RCB 4.18% 30 Jun 2026" id="849" weight="1" />
+      <edge source="HTC PH GOV 6.125% 22 Aug 2028" target="HTC SMC 5.7613% 01 Mar 2027" id="850" weight="1" />
+      <edge source="HTC PH GOV 6.125% 22 Aug 2028" target="HTC SMCGP 8.0288% 26 Jul 2032" id="851" weight="1" />
+      <edge source="HTC PH GOV 6.125% 22 Aug 2028" target="HTC SMPH 5.0994% 15 Nov 2028" id="852" weight="1" />
+      <edge source="HTC RCB 4.18% 30 Jun 2026" target="HTC SMC 5.7613% 01 Mar 2027" id="853" weight="1" />
+      <edge source="HTC RCB 4.18% 30 Jun 2026" target="HTC SMCGP 8.0288% 26 Jul 2032" id="854" weight="1" />
+      <edge source="HTC RCB 4.18% 30 Jun 2026" target="HTC SMPH 5.0994% 15 Nov 2028" id="855" weight="1" />
+      <edge source="HTC SMC 5.7613% 01 Mar 2027" target="HTC SMCGP 8.0288% 26 Jul 2032" id="856" weight="1" />
+      <edge source="HTC SMC 5.7613% 01 Mar 2027" target="HTC SMPH 5.0994% 15 Nov 2028" id="857" weight="1" />
+      <edge source="HTC SMCGP 8.0288% 26 Jul 2032" target="HTC SMPH 5.0994% 15 Nov 2028" id="858" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Industrial and Commercial Bank of China Limited" id="859" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="MediaTek Inc" id="860" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Meituan" id="861" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Ping An Insurance (Group) Company of China, Ltd." id="862" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="SK hynix Inc." id="863" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Samsung Electronics Co., Ltd." id="864" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Taiwan Semiconductor Manufacturing Co., Ltd." id="865" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Tenaga Nasional Bhd" id="866" weight="1" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Tencent Holdings Ltd" id="867" weight="2" />
+      <edge source="Hong Kong Exchanges &amp; Clearing Ltd." target="Xiaomi Corporation" id="868" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="India Government Bond 7.3% 06/19/2053" id="869" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Indonesia Treasury Bond 6.125% 05/15/2028" id="870" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Indonesia Treasury Bond 6.75% 07/15/2035" id="871" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Indonesia Treasury Bond 8.25% 05/15/2029" id="872" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Korea Treasury Bond 2.375% 12/10/2031" id="873" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Korea Treasury Bond 3.875% 12/10/2026" id="874" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="Philippine Government Bond 7.5% 10/20/2032" id="875" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="876" weight="1" />
+      <edge source="India Government Bond 7.17% 01/08/2028" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="877" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Indonesia Treasury Bond 6.125% 05/15/2028" id="878" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Indonesia Treasury Bond 6.75% 07/15/2035" id="879" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Indonesia Treasury Bond 8.25% 05/15/2029" id="880" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Korea Treasury Bond 2.375% 12/10/2031" id="881" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Korea Treasury Bond 3.875% 12/10/2026" id="882" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="Philippine Government Bond 7.5% 10/20/2032" id="883" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="884" weight="1" />
+      <edge source="India Government Bond 7.3% 06/19/2053" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="885" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="Indonesia Treasury Bond 6.75% 07/15/2035" id="886" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="Indonesia Treasury Bond 8.25% 05/15/2029" id="887" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="Korea Treasury Bond 2.375% 12/10/2031" id="888" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="Korea Treasury Bond 3.875% 12/10/2026" id="889" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="Philippine Government Bond 7.5% 10/20/2032" id="890" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="891" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.125% 05/15/2028" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="892" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="Indonesia Treasury Bond 8.25% 05/15/2029" id="893" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="Korea Treasury Bond 2.375% 12/10/2031" id="894" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="Korea Treasury Bond 3.875% 12/10/2026" id="895" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="Philippine Government Bond 7.5% 10/20/2032" id="896" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="897" weight="1" />
+      <edge source="Indonesia Treasury Bond 6.75% 07/15/2035" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="898" weight="1" />
+      <edge source="Indonesia Treasury Bond 8.25% 05/15/2029" target="Korea Treasury Bond 2.375% 12/10/2031" id="899" weight="1" />
+      <edge source="Indonesia Treasury Bond 8.25% 05/15/2029" target="Korea Treasury Bond 3.875% 12/10/2026" id="900" weight="1" />
+      <edge source="Indonesia Treasury Bond 8.25% 05/15/2029" target="Philippine Government Bond 7.5% 10/20/2032" id="901" weight="1" />
+      <edge source="Indonesia Treasury Bond 8.25% 05/15/2029" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="902" weight="1" />
+      <edge source="Indonesia Treasury Bond 8.25% 05/15/2029" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="903" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="MediaTek Inc" id="904" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="SK hynix Inc." id="905" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="Samsung Electronics Co., Ltd." id="906" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="Taiwan Semiconductor Manufacturing Co., Ltd." id="907" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="Tenaga Nasional Bhd" id="908" weight="1" />
+      <edge source="Industrial and Commercial Bank of China Limited" target="Tencent Holdings Ltd" id="909" weight="1" />
+      <edge source="Int'l Container Terminal Services" target="SM Investments Corporation" id="910" weight="1" />
+      <edge source="Int'l Container Terminal Services" target="SM Prime Holdings, Inc" id="911" weight="1" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Jollibee Foods Corp." id="912" weight="1" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Manila Electric Company" id="913" weight="3" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Manila Water Company, Inc." id="914" weight="1" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Metropolitan Bank &amp; Trust Co." id="915" weight="3" />
+      <edge source="Int'l Container Terminal Services, Inc." target="PLDT Inc." id="916" weight="2" />
+      <edge source="Int'l Container Terminal Services, Inc." target="RL Commercial REIT, Inc." id="917" weight="2" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Retail Treasury Bond (2028)" id="918" weight="1" />
+      <edge source="Int'l Container Terminal Services, Inc." target="SM Investments Corporation" id="919" weight="8" />
+      <edge source="Int'l Container Terminal Services, Inc." target="SM Prime Holdings, Inc." id="920" weight="6" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Semirara Mining Corp." id="921" weight="2" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Time Deposit 2025" id="922" weight="1" />
+      <edge source="Int'l Container Terminal Services, Inc." target="Universal Robina Corp." id="923" weight="1" />
+      <edge source="International Container Terminal Services Inc." target="Jollibee Foods Corporation" id="924" weight="1" />
+      <edge source="International Container Terminal Services Inc." target="Metropolitan Bank &amp; Trust Co." id="925" weight="2" />
+      <edge source="International Container Terminal Services Inc." target="PLDT, Inc." id="926" weight="1" />
+      <edge source="International Container Terminal Services Inc." target="SM Investments Corporation" id="927" weight="2" />
+      <edge source="International Container Terminal Services Inc." target="SM Prime Holdings Inc." id="928" weight="1" />
+      <edge source="International Container Terminal Services Inc." target="Treasury Bond 2029" id="929" weight="1" />
+      <edge source="International Container Terminal Services Inc." target="Treasury Bond 2035" id="930" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="Jollibee Foods Corp." id="931" weight="4" />
+      <edge source="International Container Terminal Services, Inc." target="Jollibee Foods Corporation" id="932" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="Manila Electric Co." id="933" weight="4" />
+      <edge source="International Container Terminal Services, Inc." target="Manila Electric Company" id="934" weight="2" />
+      <edge source="International Container Terminal Services, Inc." target="Manila Water Co., Inc." id="935" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="Metropolitan Bank &amp; Trust Co." id="936" weight="6" />
+      <edge source="International Container Terminal Services, Inc." target="Metropolitan Bank &amp; Trust Company" id="937" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="PH GOV 6.375% 27 Jul 2030" id="938" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="PH GOV 6.375% 28 Apr 2035" id="939" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="PH GOV 6.75% 15 Sep 2032" id="940" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="PH GOV 6.875% 23 May 2044" id="941" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="PH GOV 8% 19 Jul 2031" id="942" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="Philippine Long Distance Telephone Co." id="943" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="RL Commercial REIT, Inc." id="944" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="RTB 05-18" id="945" weight="1" />
+      <edge source="International Container Terminal Services, Inc." target="SM Investments Corp." id="946" weight="2" />
+      <edge source="International Container Terminal Services, Inc." target="SM Investments Corporation" id="947" weight="6" />
+      <edge source="International Container Terminal Services, Inc." target="SM Prime Holdings Inc." id="948" weight="2" />
+      <edge source="International Container Terminal Services, Inc." target="SM Prime Holdings, Inc." id="949" weight="4" />
+      <edge source="International Container Terminal Services, Inc." target="San Miguel Food and Beverages, Inc." id="950" weight="1" />
+      <edge source="Intuit Inc" target="L'oreal Sa" id="951" weight="1" />
+      <edge source="Intuit Inc" target="Meta Platforms Inc" id="952" weight="1" />
+      <edge source="Intuit Inc" target="Microsoft Corp" id="953" weight="1" />
+      <edge source="Intuit Inc" target="Nvidia Corp" id="954" weight="1" />
+      <edge source="Intuit Inc" target="Republic Services Inc" id="955" weight="1" />
+      <edge source="Intuit Inc" target="Roper Technologies Inc" id="956" weight="1" />
+      <edge source="Intuit Inc" target="Thermo Fisher Scientific Inc" id="957" weight="1" />
+      <edge source="Johnson &amp; Johnson" target="McKesson Corporation" id="958" weight="1" />
+      <edge source="Johnson &amp; Johnson" target="Medtronic Plc" id="959" weight="1" />
+      <edge source="Johnson &amp; Johnson" target="Stryker Corporation" id="960" weight="1" />
+      <edge source="Johnson &amp; Johnson" target="UnitedHealth Group Incorporated" id="961" weight="1" />
+      <edge source="Jollibee Foods Corp." target="Manila Electric Co." id="962" weight="3" />
+      <edge source="Jollibee Foods Corp." target="Manila Electric Company" id="963" weight="1" />
+      <edge source="Jollibee Foods Corp." target="Metropolitan Bank &amp; Trust Co." id="964" weight="5" />
+      <edge source="Jollibee Foods Corp." target="SM Investments Corp." id="965" weight="2" />
+      <edge source="Jollibee Foods Corp." target="SM Investments Corporation" id="966" weight="3" />
+      <edge source="Jollibee Foods Corp." target="SM Prime Holdings Inc." id="967" weight="1" />
+      <edge source="Jollibee Foods Corp." target="SM Prime Holdings, Inc." id="968" weight="4" />
+      <edge source="Jollibee Foods Corp." target="Universal Robina Corp." id="969" weight="1" />
+      <edge source="Jollibee Foods Corporation" target="Metropolitan Bank &amp; Trust Co." id="970" weight="1" />
+      <edge source="Jollibee Foods Corporation" target="Metropolitan Bank &amp; Trust Company" id="971" weight="1" />
+      <edge source="Jollibee Foods Corporation" target="PLDT, Inc." id="972" weight="1" />
+      <edge source="Jollibee Foods Corporation" target="SM Investments Corporation" id="973" weight="2" />
+      <edge source="Jollibee Foods Corporation" target="SM Prime Holdings Inc." id="974" weight="1" />
+      <edge source="Jollibee Foods Corporation" target="SM Prime Holdings, Inc." id="975" weight="1" />
+      <edge source="KKR &amp; Co Inc" target="Microsoft Corporation" id="976" weight="1" />
+      <edge source="KKR &amp; Co Inc" target="Nasdaq, Inc." id="977" weight="1" />
+      <edge source="KKR &amp; Co Inc" target="Workday, Inc. Class A" id="978" weight="1" />
+      <edge source="Korea Treasury Bond 2.375% 12/10/2031" target="Korea Treasury Bond 3.875% 12/10/2026" id="979" weight="1" />
+      <edge source="Korea Treasury Bond 2.375% 12/10/2031" target="Philippine Government Bond 7.5% 10/20/2032" id="980" weight="1" />
+      <edge source="Korea Treasury Bond 2.375% 12/10/2031" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="981" weight="1" />
+      <edge source="Korea Treasury Bond 2.375% 12/10/2031" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="982" weight="1" />
+      <edge source="Korea Treasury Bond 3.875% 12/10/2026" target="Philippine Government Bond 7.5% 10/20/2032" id="983" weight="1" />
+      <edge source="Korea Treasury Bond 3.875% 12/10/2026" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="984" weight="1" />
+      <edge source="Korea Treasury Bond 3.875% 12/10/2026" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="985" weight="1" />
+      <edge source="L'oreal Sa" target="Meta Platforms Inc" id="986" weight="1" />
+      <edge source="L'oreal Sa" target="Microsoft Corp" id="987" weight="1" />
+      <edge source="L'oreal Sa" target="Nvidia Corp" id="988" weight="1" />
+      <edge source="L'oreal Sa" target="Republic Services Inc" id="989" weight="1" />
+      <edge source="L'oreal Sa" target="Roper Technologies Inc" id="990" weight="1" />
+      <edge source="L'oreal Sa" target="Thermo Fisher Scientific Inc" id="991" weight="1" />
+      <edge source="MICROSOFT CORPORATION" target="NVIDIA CORPORATION" id="992" weight="1" />
+      <edge source="MICROSOFT CORPORATION" target="VENTURE GLOBAL LNG INC 9" id="993" weight="1" />
+      <edge source="Manila Electric Co." target="Manila Water Co., Inc." id="994" weight="1" />
+      <edge source="Manila Electric Co." target="Metropolitan Bank &amp; Trust Co." id="995" weight="4" />
+      <edge source="Manila Electric Co." target="Philippine Long Distance Telephone Co." id="996" weight="1" />
+      <edge source="Manila Electric Co." target="RL Commercial REIT, Inc." id="997" weight="1" />
+      <edge source="Manila Electric Co." target="SM Investments Corp." id="998" weight="2" />
+      <edge source="Manila Electric Co." target="SM Investments Corporation" id="999" weight="1" />
+      <edge source="Manila Electric Co." target="SM Prime Holdings, Inc." id="1000" weight="3" />
+      <edge source="Manila Electric Company" target="Manila Water Company, Inc." id="1001" weight="1" />
+      <edge source="Manila Electric Company" target="Metropolitan Bank &amp; Trust Co." id="1002" weight="4" />
+      <edge source="Manila Electric Company" target="Metropolitan Bank &amp; Trust Company" id="1003" weight="1" />
+      <edge source="Manila Electric Company" target="PLDT Inc." id="1004" weight="2" />
+      <edge source="Manila Electric Company" target="PLDT, Inc." id="1005" weight="1" />
+      <edge source="Manila Electric Company" target="RL Commercial REIT, Inc." id="1006" weight="2" />
+      <edge source="Manila Electric Company" target="RTB 05-18" id="1007" weight="1" />
+      <edge source="Manila Electric Company" target="SM Investments Corporation" id="1008" weight="3" />
+      <edge source="Manila Electric Company" target="SM Prime Holdings Inc." id="1009" weight="2" />
+      <edge source="Manila Electric Company" target="SM Prime Holdings, Inc." id="1010" weight="1" />
+      <edge source="Manila Electric Company" target="Semirara Mining Corp." id="1011" weight="2" />
+      <edge source="Manila Electric Company" target="Universal Robina Corporation" id="1012" weight="1" />
+      <edge source="Manila Water Co., Inc." target="Metropolitan Bank &amp; Trust Co." id="1013" weight="1" />
+      <edge source="Manila Water Co., Inc." target="Philippine Long Distance Telephone Co." id="1014" weight="1" />
+      <edge source="Manila Water Co., Inc." target="RL Commercial REIT, Inc." id="1015" weight="1" />
+      <edge source="Manila Water Company" target="Philex Mining Corporation" id="1016" weight="1" />
+      <edge source="Manila Water Company" target="Philippine Seven Corporation" id="1017" weight="1" />
+      <edge source="Manila Water Company" target="RL Commercial REIT, Inc." id="1018" weight="1" />
+      <edge source="Manila Water Company" target="Security Bank Corporation" id="1019" weight="1" />
+      <edge source="Manila Water Company" target="Synergy Grid and Development Phil., Inc." id="1020" weight="1" />
+      <edge source="Manila Water Company" target="The Keepers Holdings, Inc." id="1021" weight="1" />
+      <edge source="Manila Water Company, Inc." target="PLDT Inc." id="1022" weight="1" />
+      <edge source="Manila Water Company, Inc." target="Semirara Mining Corp." id="1023" weight="1" />
+      <edge source="Mastercard Inc" target="Meta Platforms Inc" id="1024" weight="1" />
+      <edge source="Mastercard Inc" target="Microsoft Corp" id="1025" weight="1" />
+      <edge source="Mastercard Inc" target="Nvidia Corp" id="1026" weight="1" />
+      <edge source="Mastercard Inc" target="Servicenow Inc" id="1027" weight="1" />
+      <edge source="Mastercard Inc" target="Synopsys Inc" id="1028" weight="1" />
+      <edge source="Mastercard Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1029" weight="1" />
+      <edge source="McKesson Corporation" target="Medtronic Plc" id="1030" weight="1" />
+      <edge source="McKesson Corporation" target="Stryker Corporation" id="1031" weight="1" />
+      <edge source="McKesson Corporation" target="UnitedHealth Group Incorporated" id="1032" weight="1" />
+      <edge source="MediaTek Inc" target="SK hynix Inc." id="1033" weight="1" />
+      <edge source="MediaTek Inc" target="Samsung Electronics Co., Ltd." id="1034" weight="1" />
+      <edge source="MediaTek Inc" target="Taiwan Semiconductor Manufacturing Co., Ltd." id="1035" weight="1" />
+      <edge source="MediaTek Inc" target="Tenaga Nasional Bhd" id="1036" weight="1" />
+      <edge source="MediaTek Inc" target="Tencent Holdings Ltd" id="1037" weight="1" />
+      <edge source="Medtronic Plc" target="Stryker Corporation" id="1038" weight="1" />
+      <edge source="Medtronic Plc" target="UnitedHealth Group Incorporated" id="1039" weight="1" />
+      <edge source="Meituan" target="Ping An Insurance (Group) Company of China, Ltd." id="1040" weight="1" />
+      <edge source="Meituan" target="Tencent Holdings Ltd" id="1041" weight="1" />
+      <edge source="Meituan" target="Xiaomi Corporation" id="1042" weight="1" />
+      <edge source="Meta Platforms Inc" target="Microsoft Corp" id="1043" weight="2" />
+      <edge source="Meta Platforms Inc" target="Nvidia Corp" id="1044" weight="2" />
+      <edge source="Meta Platforms Inc" target="Republic Services Inc" id="1045" weight="1" />
+      <edge source="Meta Platforms Inc" target="Roper Technologies Inc" id="1046" weight="1" />
+      <edge source="Meta Platforms Inc" target="Servicenow Inc" id="1047" weight="1" />
+      <edge source="Meta Platforms Inc" target="Synopsys Inc" id="1048" weight="1" />
+      <edge source="Meta Platforms Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1049" weight="1" />
+      <edge source="Meta Platforms Inc" target="Thermo Fisher Scientific Inc" id="1050" weight="1" />
+      <edge source="Meta Platforms Inc A" target="Microsoft Corp" id="1051" weight="1" />
+      <edge source="Meta Platforms Inc A" target="NVIDIA Corp" id="1052" weight="1" />
+      <edge source="Meta Platforms Inc A" target="Tesla Inc" id="1053" weight="1" />
+      <edge source="Meta Platforms, Inc. � Class A" target="Microsoft Corp." id="1054" weight="1" />
+      <edge source="Meta Platforms, Inc. � Class A" target="Nvidia Corp." id="1055" weight="1" />
+      <edge source="Meta Platforms, Inc. � Class A" target="Taiwan Semiconductor Manufacturing Co. Ltd." id="1056" weight="1" />
+      <edge source="Meta Platforms, Inc. � Class A" target="Tesla, Inc." id="1057" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="PLDT Inc." id="1058" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="PLDT, Inc." id="1059" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="Philippine Long Distance Telephone Co." id="1060" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="RL Commercial REIT, Inc." id="1061" weight="3" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="SM Investments Corp." id="1062" weight="2" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="SM Investments Corporation" id="1063" weight="7" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="SM Prime Holdings Inc." id="1064" weight="3" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="SM Prime Holdings, Inc." id="1065" weight="5" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="Semirara Mining Corp." id="1066" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="Treasury Bond 2029" id="1067" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="Treasury Bond 2035" id="1068" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Co." target="Universal Robina Corp." id="1069" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Company" target="PLDT, Inc." id="1070" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Company" target="RTB 05-18" id="1071" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Company" target="SM Investments Corporation" id="1072" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Company" target="SM Prime Holdings, Inc." id="1073" weight="1" />
+      <edge source="Metropolitan Bank &amp; Trust Company" target="Universal Robina Corporation" id="1074" weight="1" />
+      <edge source="Microsoft Corp" target="NVIDIA Corp" id="1075" weight="1" />
+      <edge source="Microsoft Corp" target="Nvidia Corp" id="1076" weight="2" />
+      <edge source="Microsoft Corp" target="Republic Services Inc" id="1077" weight="1" />
+      <edge source="Microsoft Corp" target="Roper Technologies Inc" id="1078" weight="1" />
+      <edge source="Microsoft Corp" target="Servicenow Inc" id="1079" weight="1" />
+      <edge source="Microsoft Corp" target="Synopsys Inc" id="1080" weight="1" />
+      <edge source="Microsoft Corp" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1081" weight="1" />
+      <edge source="Microsoft Corp" target="Tesla Inc" id="1082" weight="1" />
+      <edge source="Microsoft Corp" target="Thermo Fisher Scientific Inc" id="1083" weight="1" />
+      <edge source="Microsoft Corp." target="Nvidia Corp." id="1084" weight="1" />
+      <edge source="Microsoft Corp." target="Taiwan Semiconductor Manufacturing Co. Ltd." id="1085" weight="1" />
+      <edge source="Microsoft Corp." target="Tesla, Inc." id="1086" weight="1" />
+      <edge source="Microsoft Corporation" target="Nasdaq, Inc." id="1087" weight="1" />
+      <edge source="Microsoft Corporation" target="Workday, Inc. Class A" id="1088" weight="1" />
+      <edge source="Money Market � Other Banks" target="Time Deposit" id="1089" weight="1" />
+      <edge source="Money Market � Other Banks" target="Treasury Bill 2026" id="1090" weight="1" />
+      <edge source="NVIDIA CORPORATION" target="VENTURE GLOBAL LNG INC 9" id="1091" weight="1" />
+      <edge source="NVIDIA Corp" target="Tesla Inc" id="1092" weight="1" />
+      <edge source="Nasdaq, Inc." target="Workday, Inc. Class A" id="1093" weight="1" />
+      <edge source="Nvidia Corp" target="Republic Services Inc" id="1094" weight="1" />
+      <edge source="Nvidia Corp" target="Roper Technologies Inc" id="1095" weight="1" />
+      <edge source="Nvidia Corp" target="Servicenow Inc" id="1096" weight="1" />
+      <edge source="Nvidia Corp" target="Synopsys Inc" id="1097" weight="1" />
+      <edge source="Nvidia Corp" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1098" weight="1" />
+      <edge source="Nvidia Corp" target="Thermo Fisher Scientific Inc" id="1099" weight="1" />
+      <edge source="Nvidia Corp." target="Taiwan Semiconductor Manufacturing Co. Ltd." id="1100" weight="1" />
+      <edge source="Nvidia Corp." target="Tesla, Inc." id="1101" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="PH GOV 6.375% 28 Apr 2035" id="1102" weight="2" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="PH GOV 6.75% 15 Sep 2032" id="1103" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="PH GOV 6.875% 10 Jan 2029" id="1104" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="PH GOV 6.875% 23 May 2044" id="1105" weight="2" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="PH GOV 8% 19 Jul 2031" id="1106" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="SM Investments Corporation" id="1107" weight="2" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="1108" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="iShares Core Global Aggregate Bond UCITS ETF" id="1109" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="iShares MSCI ACWI ETF" id="1110" weight="1" />
+      <edge source="PH GOV 6.375% 27 Jul 2030" target="iShares MSCI ACWI UCITS ETF" id="1111" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="PH GOV 6.75% 15 Sep 2032" id="1112" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="PH GOV 6.875% 10 Jan 2029" id="1113" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="PH GOV 6.875% 23 May 2044" id="1114" weight="2" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="PH GOV 8% 19 Jul 2031" id="1115" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="SM Investments Corporation" id="1116" weight="2" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="1117" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="iShares Core Global Aggregate Bond UCITS ETF" id="1118" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="iShares MSCI ACWI ETF" id="1119" weight="1" />
+      <edge source="PH GOV 6.375% 28 Apr 2035" target="iShares MSCI ACWI UCITS ETF" id="1120" weight="1" />
+      <edge source="PH GOV 6.75% 15 Sep 2032" target="PH GOV 6.875% 23 May 2044" id="1121" weight="1" />
+      <edge source="PH GOV 6.75% 15 Sep 2032" target="PH GOV 8% 19 Jul 2031" id="1122" weight="1" />
+      <edge source="PH GOV 6.75% 15 Sep 2032" target="SM Investments Corporation" id="1123" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="PH GOV 6.875% 23 May 2044" id="1124" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="SM Investments Corporation" id="1125" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="1126" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="iShares Core Global Aggregate Bond UCITS ETF" id="1127" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="iShares MSCI ACWI ETF" id="1128" weight="1" />
+      <edge source="PH GOV 6.875% 10 Jan 2029" target="iShares MSCI ACWI UCITS ETF" id="1129" weight="1" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="PH GOV 8% 19 Jul 2031" id="1130" weight="1" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="SM Investments Corporation" id="1131" weight="2" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="1132" weight="1" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="iShares Core Global Aggregate Bond UCITS ETF" id="1133" weight="1" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="iShares MSCI ACWI ETF" id="1134" weight="1" />
+      <edge source="PH GOV 6.875% 23 May 2044" target="iShares MSCI ACWI UCITS ETF" id="1135" weight="1" />
+      <edge source="PH GOV 8% 19 Jul 2031" target="SM Investments Corporation" id="1136" weight="1" />
+      <edge source="PLDT Inc." target="RL Commercial REIT, Inc." id="1137" weight="1" />
+      <edge source="PLDT Inc." target="Semirara Mining Corp." id="1138" weight="2" />
+      <edge source="PLDT, Inc." target="RTB 05-18" id="1139" weight="1" />
+      <edge source="PLDT, Inc." target="SM Investments Corporation" id="1140" weight="1" />
+      <edge source="PLDT, Inc." target="SM Prime Holdings Inc." id="1141" weight="1" />
+      <edge source="PLDT, Inc." target="Universal Robina Corporation" id="1142" weight="1" />
+      <edge source="Philex Mining Corporation" target="Philippine Seven Corporation" id="1143" weight="1" />
+      <edge source="Philex Mining Corporation" target="RL Commercial REIT, Inc." id="1144" weight="1" />
+      <edge source="Philex Mining Corporation" target="Security Bank Corporation" id="1145" weight="1" />
+      <edge source="Philex Mining Corporation" target="Synergy Grid and Development Phil., Inc." id="1146" weight="1" />
+      <edge source="Philex Mining Corporation" target="The Keepers Holdings, Inc." id="1147" weight="1" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 3.75% 08/12/2028" id="1148" weight="1" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 4.625% 06/02/2027" id="1149" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 4.75% 05/04/2027" id="1150" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 4.875% 03/04/2027" id="1151" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 5.75% 03/07/2028" id="1152" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 6.125% 08/22/2028" id="1153" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 6.25% 02/14/2026" id="1154" weight="1" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 6.25% 02/28/2029" id="1155" weight="2" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 6.5% 05/19/2029" id="1156" weight="1" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 6.875% 01/10/2029" id="1157" weight="1" />
+      <edge source="Philippine Government Bond 3.625% 04/22/2028" target="Philippine Government Bond 8.625% 09/06/2027" id="1158" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 4.625% 06/02/2027" id="1159" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 4.75% 05/04/2027" id="1160" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 4.875% 03/04/2027" id="1161" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 5.75% 03/07/2028" id="1162" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 6.125% 08/22/2028" id="1163" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 6.25% 02/28/2029" id="1164" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 6.5% 05/19/2029" id="1165" weight="1" />
+      <edge source="Philippine Government Bond 3.75% 08/12/2028" target="Philippine Government Bond 6.875% 01/10/2029" id="1166" weight="1" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 4.75% 05/04/2027" id="1167" weight="2" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 4.875% 03/04/2027" id="1168" weight="2" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 5.75% 03/07/2028" id="1169" weight="2" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 6.125% 08/22/2028" id="1170" weight="2" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 6.25% 02/14/2026" id="1171" weight="1" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 6.25% 02/28/2029" id="1172" weight="2" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 6.5% 05/19/2029" id="1173" weight="1" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 6.875% 01/10/2029" id="1174" weight="1" />
+      <edge source="Philippine Government Bond 4.625% 06/02/2027" target="Philippine Government Bond 8.625% 09/06/2027" id="1175" weight="1" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 4.875% 03/04/2027" id="1176" weight="2" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 5.75% 03/07/2028" id="1177" weight="2" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 6.125% 08/22/2028" id="1178" weight="2" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 6.25% 02/14/2026" id="1179" weight="1" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 6.25% 02/28/2029" id="1180" weight="2" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 6.5% 05/19/2029" id="1181" weight="1" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 6.875% 01/10/2029" id="1182" weight="1" />
+      <edge source="Philippine Government Bond 4.75% 05/04/2027" target="Philippine Government Bond 8.625% 09/06/2027" id="1183" weight="1" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 5.75% 03/07/2028" id="1184" weight="2" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 6.125% 08/22/2028" id="1185" weight="2" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 6.25% 02/14/2026" id="1186" weight="1" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 6.25% 02/28/2029" id="1187" weight="2" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 6.5% 05/19/2029" id="1188" weight="1" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 6.875% 01/10/2029" id="1189" weight="1" />
+      <edge source="Philippine Government Bond 4.875% 03/04/2027" target="Philippine Government Bond 8.625% 09/06/2027" id="1190" weight="1" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 6.125% 08/22/2028" id="1191" weight="2" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 6.25% 02/14/2026" id="1192" weight="1" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 6.25% 02/28/2029" id="1193" weight="2" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 6.5% 05/19/2029" id="1194" weight="1" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 6.875% 01/10/2029" id="1195" weight="1" />
+      <edge source="Philippine Government Bond 5.75% 03/07/2028" target="Philippine Government Bond 8.625% 09/06/2027" id="1196" weight="1" />
+      <edge source="Philippine Government Bond 6.125% 08/22/2028" target="Philippine Government Bond 6.25% 02/14/2026" id="1197" weight="1" />
+      <edge source="Philippine Government Bond 6.125% 08/22/2028" target="Philippine Government Bond 6.25% 02/28/2029" id="1198" weight="2" />
+      <edge source="Philippine Government Bond 6.125% 08/22/2028" target="Philippine Government Bond 6.5% 05/19/2029" id="1199" weight="1" />
+      <edge source="Philippine Government Bond 6.125% 08/22/2028" target="Philippine Government Bond 6.875% 01/10/2029" id="1200" weight="1" />
+      <edge source="Philippine Government Bond 6.125% 08/22/2028" target="Philippine Government Bond 8.625% 09/06/2027" id="1201" weight="1" />
+      <edge source="Philippine Government Bond 6.25% 02/14/2026" target="Philippine Government Bond 6.25% 02/28/2029" id="1202" weight="1" />
+      <edge source="Philippine Government Bond 6.25% 02/14/2026" target="Philippine Government Bond 8.625% 09/06/2027" id="1203" weight="1" />
+      <edge source="Philippine Government Bond 6.25% 02/28/2029" target="Philippine Government Bond 6.5% 05/19/2029" id="1204" weight="1" />
+      <edge source="Philippine Government Bond 6.25% 02/28/2029" target="Philippine Government Bond 6.875% 01/10/2029" id="1205" weight="1" />
+      <edge source="Philippine Government Bond 6.25% 02/28/2029" target="Philippine Government Bond 8.625% 09/06/2027" id="1206" weight="1" />
+      <edge source="Philippine Government Bond 6.5% 05/19/2029" target="Philippine Government Bond 6.875% 01/10/2029" id="1207" weight="1" />
+      <edge source="Philippine Government Bond 7.5% 10/20/2032" target="United States Treasury Note/Bond 4.625% 02/15/2035" id="1208" weight="1" />
+      <edge source="Philippine Government Bond 7.5% 10/20/2032" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="1209" weight="1" />
+      <edge source="Philippine Long Distance Telephone Co." target="RL Commercial REIT, Inc." id="1210" weight="1" />
+      <edge source="Philippine Seven Corporation" target="RL Commercial REIT, Inc." id="1211" weight="1" />
+      <edge source="Philippine Seven Corporation" target="Security Bank Corporation" id="1212" weight="1" />
+      <edge source="Philippine Seven Corporation" target="Synergy Grid and Development Phil., Inc." id="1213" weight="1" />
+      <edge source="Philippine Seven Corporation" target="The Keepers Holdings, Inc." id="1214" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 02/18/2026" target="Philippine Treasury Bill 0% 03/11/2026" id="1215" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 02/18/2026" target="Philippine Treasury Bill 0% 05/13/2026" id="1216" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 02/18/2026" target="Philippine Treasury Bill 0% 06/04/2025" id="1217" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 03/11/2026" target="Philippine Treasury Bill 0% 05/13/2026" id="1218" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 03/11/2026" target="Philippine Treasury Bill 0% 06/04/2025" id="1219" weight="1" />
+      <edge source="Philippine Treasury Bill 0% 05/13/2026" target="Philippine Treasury Bill 0% 06/04/2025" id="1220" weight="1" />
+      <edge source="Ping An Insurance (Group) Company of China, Ltd." target="Tencent Holdings Ltd" id="1221" weight="1" />
+      <edge source="Ping An Insurance (Group) Company of China, Ltd." target="Xiaomi Corporation" id="1222" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="SM Investments Corporation" id="1223" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="SM Prime Holdings, Inc." id="1224" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="Security Bank Corporation" id="1225" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="Semirara Mining Corp." id="1226" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="Synergy Grid and Development Phil., Inc." id="1227" weight="1" />
+      <edge source="RL Commercial REIT, Inc." target="The Keepers Holdings, Inc." id="1228" weight="1" />
+      <edge source="RTB 05-18" target="SM Investments Corporation" id="1229" weight="1" />
+      <edge source="RTB 05-18" target="San Miguel Food and Beverages, Inc." id="1230" weight="1" />
+      <edge source="RTB 05-18" target="Universal Robina Corporation" id="1231" weight="1" />
+      <edge source="Republic Services Inc" target="Roper Technologies Inc" id="1232" weight="1" />
+      <edge source="Republic Services Inc" target="Thermo Fisher Scientific Inc" id="1233" weight="1" />
+      <edge source="Retail Treasury Bond (2028)" target="SM Investments Corporation" id="1234" weight="1" />
+      <edge source="Retail Treasury Bond 2/28/2029" target="Retail Treasury Bond 3/4/2027" id="1235" weight="1" />
+      <edge source="Retail Treasury Bond 2/28/2029" target="Retail Treasury Bond 3/7/2028" id="1236" weight="1" />
+      <edge source="Retail Treasury Bond 2/28/2029" target="Retail Treasury Bond 6/2/2027" id="1237" weight="1" />
+      <edge source="Retail Treasury Bond 2/28/2029" target="Retail Treasury Bond 8/22/2028" id="1238" weight="1" />
+      <edge source="Retail Treasury Bond 2/28/2029" target="Time Deposit" id="1239" weight="1" />
+      <edge source="Retail Treasury Bond 2025" target="Retail Treasury Bond 2027" id="1240" weight="1" />
+      <edge source="Retail Treasury Bond 2028" target="Retail Treasury Bond 2029" id="1241" weight="2" />
+      <edge source="Retail Treasury Bond 2028" target="Treasury Bill 2025" id="1242" weight="1" />
+      <edge source="Retail Treasury Bond 2029" target="Time Deposit 2025" id="1243" weight="1" />
+      <edge source="Retail Treasury Bond 2029" target="Treasury Bill 2025" id="1244" weight="1" />
+      <edge source="Retail Treasury Bond 3/4/2027" target="Retail Treasury Bond 3/7/2028" id="1245" weight="1" />
+      <edge source="Retail Treasury Bond 3/4/2027" target="Retail Treasury Bond 6/2/2027" id="1246" weight="1" />
+      <edge source="Retail Treasury Bond 3/4/2027" target="Retail Treasury Bond 8/22/2028" id="1247" weight="1" />
+      <edge source="Retail Treasury Bond 3/4/2027" target="Time Deposit" id="1248" weight="1" />
+      <edge source="Retail Treasury Bond 3/7/2028" target="Retail Treasury Bond 6/2/2027" id="1249" weight="1" />
+      <edge source="Retail Treasury Bond 3/7/2028" target="Retail Treasury Bond 8/22/2028" id="1250" weight="1" />
+      <edge source="Retail Treasury Bond 3/7/2028" target="Time Deposit" id="1251" weight="1" />
+      <edge source="Retail Treasury Bond 6/2/2027" target="Retail Treasury Bond 8/22/2028" id="1252" weight="1" />
+      <edge source="Retail Treasury Bond 6/2/2027" target="Time Deposit" id="1253" weight="1" />
+      <edge source="Retail Treasury Bond 8/22/2028" target="Time Deposit" id="1254" weight="1" />
+      <edge source="Roper Technologies Inc" target="Thermo Fisher Scientific Inc" id="1255" weight="1" />
+      <edge source="SK hynix Inc." target="Samsung Electronics Co., Ltd." id="1256" weight="1" />
+      <edge source="SK hynix Inc." target="Taiwan Semiconductor Manufacturing Co., Ltd." id="1257" weight="1" />
+      <edge source="SK hynix Inc." target="Tenaga Nasional Bhd" id="1258" weight="1" />
+      <edge source="SK hynix Inc." target="Tencent Holdings Ltd" id="1259" weight="1" />
+      <edge source="SM Investments Corp." target="SM Prime Holdings, Inc." id="1260" weight="2" />
+      <edge source="SM Investments Corporation" target="SM Prime Holdings Inc." id="1261" weight="3" />
+      <edge source="SM Investments Corporation" target="SM Prime Holdings, Inc" id="1262" weight="1" />
+      <edge source="SM Investments Corporation" target="SM Prime Holdings, Inc." id="1263" weight="8" />
+      <edge source="SM Investments Corporation" target="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" id="1264" weight="1" />
+      <edge source="SM Investments Corporation" target="San Miguel Food and Beverages, Inc." id="1265" weight="1" />
+      <edge source="SM Investments Corporation" target="Time Deposit 2025" id="1266" weight="1" />
+      <edge source="SM Investments Corporation" target="Treasury Bond 2029" id="1267" weight="1" />
+      <edge source="SM Investments Corporation" target="Treasury Bond 2035" id="1268" weight="1" />
+      <edge source="SM Investments Corporation" target="Universal Robina Corp." id="1269" weight="1" />
+      <edge source="SM Investments Corporation" target="iShares Core Global Aggregate Bond UCITS ETF" id="1270" weight="1" />
+      <edge source="SM Investments Corporation" target="iShares MSCI ACWI ETF" id="1271" weight="1" />
+      <edge source="SM Investments Corporation" target="iShares MSCI ACWI UCITS ETF" id="1272" weight="1" />
+      <edge source="SM Prime Holdings, Inc." target="Universal Robina Corp." id="1273" weight="1" />
+      <edge source="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" target="iShares Core Global Aggregate Bond UCITS ETF" id="1274" weight="1" />
+      <edge source="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" target="iShares MSCI ACWI ETF" id="1275" weight="1" />
+      <edge source="SPDR� Bloomberg Global Aggregate Bond UCITS ETF" target="iShares MSCI ACWI UCITS ETF" id="1276" weight="1" />
+      <edge source="Samsung Electronics Co., Ltd." target="Taiwan Semiconductor Manufacturing Co., Ltd." id="1277" weight="1" />
+      <edge source="Samsung Electronics Co., Ltd." target="Tenaga Nasional Bhd" id="1278" weight="1" />
+      <edge source="Samsung Electronics Co., Ltd." target="Tencent Holdings Ltd" id="1279" weight="1" />
+      <edge source="Security Bank Corporation" target="Synergy Grid and Development Phil., Inc." id="1280" weight="1" />
+      <edge source="Security Bank Corporation" target="The Keepers Holdings, Inc." id="1281" weight="1" />
+      <edge source="Servicenow Inc" target="Synopsys Inc" id="1282" weight="1" />
+      <edge source="Servicenow Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1283" weight="1" />
+      <edge source="Stryker Corporation" target="UnitedHealth Group Incorporated" id="1284" weight="1" />
+      <edge source="Synergy Grid and Development Phil., Inc." target="The Keepers Holdings, Inc." id="1285" weight="1" />
+      <edge source="Synopsys Inc" target="Taiwan Semiconductor Manufacturing Co Ltd" id="1286" weight="1" />
+      <edge source="Taiwan Semiconductor Manufacturing Co. Ltd." target="Tesla, Inc." id="1287" weight="1" />
+      <edge source="Taiwan Semiconductor Manufacturing Co., Ltd." target="Tenaga Nasional Bhd" id="1288" weight="1" />
+      <edge source="Taiwan Semiconductor Manufacturing Co., Ltd." target="Tencent Holdings Ltd" id="1289" weight="1" />
+      <edge source="Tenaga Nasional Bhd" target="Tencent Holdings Ltd" id="1290" weight="1" />
+      <edge source="Tencent Holdings Ltd" target="Xiaomi Corporation" id="1291" weight="1" />
+      <edge source="Time Deposit" target="Treasury Bill 2026" id="1292" weight="1" />
+      <edge source="Treasury Bond 2028" target="Treasury Bond 2029" id="1293" weight="1" />
+      <edge source="Treasury Bond 2029" target="Treasury Bond 2035" id="1294" weight="2" />
+      <edge source="United States Treasury Note/Bond 4.625% 02/15/2035" target="United States Treasury Note/Bond 4.625% 02/15/2055" id="1295" weight="1" />
+      <edge source="iShares Core Global Aggregate Bond UCITS ETF" target="iShares MSCI ACWI ETF" id="1296" weight="1" />
+      <edge source="iShares Core Global Aggregate Bond UCITS ETF" target="iShares MSCI ACWI UCITS ETF" id="1297" weight="1" />
+      <edge source="iShares MSCI ACWI ETF" target="iShares MSCI ACWI UCITS ETF" id="1298" weight="1" />
+    </edges>
+  </graph>
+</gexf>

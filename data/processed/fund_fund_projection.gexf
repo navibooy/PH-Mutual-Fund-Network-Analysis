@@ -1,0 +1,1370 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-08-21">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="shared_count" type="long" />
+    </attributes>
+    <nodes>
+      <node id="ABF Philippines Bond Index Fund" label="ABF Philippines Bond Index Fund" />
+      <node id="ALFM Growth Fund" label="ALFM Growth Fund" />
+      <node id="ALFM Money Market Fund" label="ALFM Money Market Fund" />
+      <node id="ALFM Peso Bond Fund" label="ALFM Peso Bond Fund" />
+      <node id="ATRAM Alpha Opportunity Fund, Inc." label="ATRAM Alpha Opportunity Fund, Inc." />
+      <node id="ATRAM Corporate Bond Fund, Inc." label="ATRAM Corporate Bond Fund, Inc." />
+      <node id="ATRAM Philippine Balanced Fund, Inc." label="ATRAM Philippine Balanced Fund, Inc." />
+      <node id="ATRAM Philippine Equity Opportunity Fund" label="ATRAM Philippine Equity Opportunity Fund" />
+      <node id="ATRAM Unicapital Diversified Growth Fund" label="ATRAM Unicapital Diversified Growth Fund" />
+      <node id="BPI Equity Value Fund" label="BPI Equity Value Fund" />
+      <node id="BPI Philippine High Dividend Equity Fund" label="BPI Philippine High Dividend Equity Fund" />
+      <node id="BPI Philippine Infrastructure Equity Index Fund" label="BPI Philippine Infrastructure Equity Index Fund" />
+      <node id="BPI Premium Bond Fund" label="BPI Premium Bond Fund" />
+      <node id="BPI Short Term Fund" label="BPI Short Term Fund" />
+      <node id="BPI US Equity Index Feeder Fund (Php)" label="BPI US Equity Index Feeder Fund (Php)" />
+      <node id="First Metro Save and Learn Balanced Fund" label="First Metro Save and Learn Balanced Fund" />
+      <node id="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." label="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." />
+      <node id="First Metro Save and Learn Money Market Fund" label="First Metro Save and Learn Money Market Fund" />
+      <node id="MANULIFE EQUITY WEALTH FUND" label="MANULIFE EQUITY WEALTH FUND" />
+      <node id="Manulife American Growth Equity Feeder Fund" label="Manulife American Growth Equity Feeder Fund" />
+      <node id="Manulife Asia Best Select Equity Fund" label="Manulife Asia Best Select Equity Fund" />
+      <node id="Manulife Asia Dynamic Bond Feeder Fund" label="Manulife Asia Dynamic Bond Feeder Fund" />
+      <node id="Manulife Dragon Growth Equity Feeder Fund" label="Manulife Dragon Growth Equity Feeder Fund" />
+      <node id="Manulife Global Healthcare Equity Feeder Fund" label="Manulife Global Healthcare Equity Feeder Fund" />
+      <node id="Manulife Global Multi-Asset Diversified Income Feeder Fund" label="Manulife Global Multi-Asset Diversified Income Feeder Fund" />
+      <node id="Manulife Global Technology Equity Feeder Fund" label="Manulife Global Technology Equity Feeder Fund" />
+      <node id="Manulife Global Thematic Opportunities Equity Feeder Fund" label="Manulife Global Thematic Opportunities Equity Feeder Fund" />
+      <node id="Manulife Income Builder Fund" label="Manulife Income Builder Fund" />
+      <node id="Manulife Money Market Fund�" label="Manulife Money Market Fund�" />
+      <node id="Manulife Stable Income Fund" label="Manulife Stable Income Fund" />
+      <node id="Odyssey Philippine High Conviction Equity Fund" label="Odyssey Philippine High Conviction Equity Fund" />
+      <node id="PAMI Equity Index Fund" label="PAMI Equity Index Fund" />
+      <node id="PAMI Horizon Fund" label="PAMI Horizon Fund" />
+      <node id="PhilEquity MSCI Philippines Index Fund" label="PhilEquity MSCI Philippines Index Fund" />
+      <node id="Philam Bond Fund" label="Philam Bond Fund" />
+      <node id="Philam Fund" label="Philam Fund" />
+      <node id="Philam Managed Income Fund" label="Philam Managed Income Fund" />
+      <node id="Philam Strategic Growth Fund" label="Philam Strategic Growth Fund" />
+      <node id="Philequity Dividend Yield Fund" label="Philequity Dividend Yield Fund" />
+      <node id="Philequity Fund" label="Philequity Fund" />
+      <node id="Philequity PSE Index Fund" label="Philequity PSE Index Fund" />
+      <node id="Philippine Stock Index Fund" label="Philippine Stock Index Fund" />
+      <node id="Philippine Stock Index Fund (Unit Class)" label="Philippine Stock Index Fund (Unit Class)" />
+      <node id="Sun Life Prosperity Balanced Fund" label="Sun Life Prosperity Balanced Fund" />
+      <node id="Sun Life Prosperity Bond Fund�" label="Sun Life Prosperity Bond Fund�" />
+      <node id="Sun Life Prosperity Equity Fund" label="Sun Life Prosperity Equity Fund" />
+      <node id="Sun Life Prosperity GS Fund" label="Sun Life Prosperity GS Fund" />
+      <node id="Sun Life Prosperity Peso Starter Fund" label="Sun Life Prosperity Peso Starter Fund" />
+      <node id="Sun Life Prosperity Philippine Stock Index Fund" label="Sun Life Prosperity Philippine Stock Index Fund" />
+      <node id="Sun Life Prosperity World Equity Index Feeder Fund" label="Sun Life Prosperity World Equity Index Feeder Fund" />
+    </nodes>
+    <edges>
+      <edge source="ABF Philippines Bond Index Fund" target="BPI Premium Bond Fund" id="0" weight="0.1528">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="ATRAM Philippine Balanced Fund, Inc." id="1" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="ATRAM Philippine Equity Opportunity Fund" id="2" weight="0.35650000000000004">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="ATRAM Unicapital Diversified Growth Fund" id="3" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="BPI Equity Value Fund" id="4" weight="0.48560000000000003">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="BPI Philippine High Dividend Equity Fund" id="5" weight="0.3183">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="BPI Philippine Infrastructure Equity Index Fund" id="6" weight="0.1164">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="First Metro Save and Learn Balanced Fund" id="7" weight="0.30000000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="MANULIFE EQUITY WEALTH FUND" id="8" weight="0.388">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Odyssey Philippine High Conviction Equity Fund" id="9" weight="0.5005000000000001">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="PAMI Equity Index Fund" id="10" weight="0.48600000000000004">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="PAMI Horizon Fund" id="11" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="PhilEquity MSCI Philippines Index Fund" id="12" weight="0.2">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philam Fund" id="13" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philam Strategic Growth Fund" id="14" weight="0.5069">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philequity Fund" id="15" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philequity PSE Index Fund" id="16" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philippine Stock Index Fund" id="17" weight="0.4787">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Philippine Stock Index Fund (Unit Class)" id="18" weight="0.3006">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Sun Life Prosperity Balanced Fund" id="19" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Sun Life Prosperity Equity Fund" id="20" weight="0.2098">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Growth Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="21" weight="0.20020000000000002">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Peso Bond Fund" target="Philam Bond Fund" id="22" weight="0.0816">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ALFM Peso Bond Fund" target="Philam Managed Income Fund" id="23" weight="0.1424">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="ATRAM Philippine Balanced Fund, Inc." id="24" weight="0.0394">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="ATRAM Philippine Equity Opportunity Fund" id="25" weight="0.0741">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="BPI Equity Value Fund" id="26" weight="0.0524">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="BPI Philippine High Dividend Equity Fund" id="27" weight="0.0559">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Alpha Opportunity Fund, Inc." target="Philequity Dividend Yield Fund" id="28" weight="0.07">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="ATRAM Philippine Equity Opportunity Fund" id="29" weight="0.25549999999999995">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="ATRAM Unicapital Diversified Growth Fund" id="30" weight="0.2627">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="BPI Equity Value Fund" id="31" weight="0.1592">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="BPI Philippine High Dividend Equity Fund" id="32" weight="0.0687">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="First Metro Save and Learn Balanced Fund" id="33" weight="0.2168">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="MANULIFE EQUITY WEALTH FUND" id="34" weight="0.1794">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Odyssey Philippine High Conviction Equity Fund" id="35" weight="0.1592">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PAMI Equity Index Fund" id="36" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PAMI Horizon Fund" id="37" weight="0.053099999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="PhilEquity MSCI Philippines Index Fund" id="38" weight="0.11069999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philam Fund" id="39" weight="0.053099999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philam Strategic Growth Fund" id="40" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philequity Dividend Yield Fund" id="41" weight="0.0576">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philequity Fund" id="42" weight="0.1637">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philequity PSE Index Fund" id="43" weight="0.1637">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philippine Stock Index Fund" id="44" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Philippine Stock Index Fund (Unit Class)" id="45" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Sun Life Prosperity Balanced Fund" id="46" weight="0.053099999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Sun Life Prosperity Equity Fund" id="47" weight="0.053099999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Balanced Fund, Inc." target="Sun Life Prosperity Philippine Stock Index Fund" id="48" weight="0.11069999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="ATRAM Unicapital Diversified Growth Fund" id="49" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="BPI Equity Value Fund" id="50" weight="0.4136000000000001">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="BPI Philippine High Dividend Equity Fund" id="51" weight="0.17620000000000002">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="First Metro Save and Learn Balanced Fund" id="52" weight="0.4403">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." id="53" weight="0.0453">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="MANULIFE EQUITY WEALTH FUND" id="54" weight="0.4936">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Odyssey Philippine High Conviction Equity Fund" id="55" weight="0.44289999999999996">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="PAMI Equity Index Fund" id="56" weight="0.3739">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="PAMI Horizon Fund" id="57" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="PhilEquity MSCI Philippines Index Fund" id="58" weight="0.2781">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philam Fund" id="59" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philam Strategic Growth Fund" id="60" weight="0.35710000000000003">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philequity Dividend Yield Fund" id="61" weight="0.07">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philequity Fund" id="62" weight="0.3415">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philequity PSE Index Fund" id="63" weight="0.3415">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philippine Stock Index Fund" id="64" weight="0.37060000000000004">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Philippine Stock Index Fund (Unit Class)" id="65" weight="0.30590000000000006">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Sun Life Prosperity Balanced Fund" id="66" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Sun Life Prosperity Equity Fund" id="67" weight="0.2359">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Philippine Equity Opportunity Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="68" weight="0.3129">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="BPI Equity Value Fund" id="69" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="BPI Philippine High Dividend Equity Fund" id="70" weight="0.0393">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="First Metro Save and Learn Balanced Fund" id="71" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="MANULIFE EQUITY WEALTH FUND" id="72" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Odyssey Philippine High Conviction Equity Fund" id="73" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PAMI Equity Index Fund" id="74" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PAMI Horizon Fund" id="75" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="PhilEquity MSCI Philippines Index Fund" id="76" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philam Fund" id="77" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philam Strategic Growth Fund" id="78" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philequity Fund" id="79" weight="0.0393">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philequity PSE Index Fund" id="80" weight="0.0393">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philippine Stock Index Fund" id="81" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Philippine Stock Index Fund (Unit Class)" id="82" weight="0.0766">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Sun Life Prosperity Balanced Fund" id="83" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Sun Life Prosperity Equity Fund" id="84" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="ATRAM Unicapital Diversified Growth Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="85" weight="0.0373">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="BPI Philippine High Dividend Equity Fund" id="86" weight="0.4476">
+        <attvalues>
+          <attvalue for="0" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="BPI Philippine Infrastructure Equity Index Fund" id="87" weight="0.1463">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="First Metro Save and Learn Balanced Fund" id="88" weight="0.3388">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." id="89" weight="0.04">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="MANULIFE EQUITY WEALTH FUND" id="90" weight="0.4568">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Odyssey Philippine High Conviction Equity Fund" id="91" weight="0.6409">
+        <attvalues>
+          <attvalue for="0" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="PAMI Equity Index Fund" id="92" weight="0.5064">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="PAMI Horizon Fund" id="93" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="PhilEquity MSCI Philippines Index Fund" id="94" weight="0.3352">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philam Fund" id="95" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philam Strategic Growth Fund" id="96" weight="0.4867">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philequity Dividend Yield Fund" id="97" weight="0.0938">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philequity Fund" id="98" weight="0.2841">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philequity PSE Index Fund" id="99" weight="0.2841">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philippine Stock Index Fund" id="100" weight="0.4999">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Philippine Stock Index Fund (Unit Class)" id="101" weight="0.3303">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Sun Life Prosperity Balanced Fund" id="102" weight="0.1785">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Sun Life Prosperity Equity Fund" id="103" weight="0.3152">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Equity Value Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="104" weight="0.361">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="BPI Philippine Infrastructure Equity Index Fund" id="105" weight="0.40209999999999996">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="First Metro Save and Learn Balanced Fund" id="106" weight="0.1981">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." id="107" weight="0.1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="MANULIFE EQUITY WEALTH FUND" id="108" weight="0.2609">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Odyssey Philippine High Conviction Equity Fund" id="109" weight="0.3619">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="PAMI Equity Index Fund" id="110" weight="0.3101">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="PAMI Horizon Fund" id="111" weight="0.0613">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="PhilEquity MSCI Philippines Index Fund" id="112" weight="0.26280000000000003">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philam Fund" id="113" weight="0.057699999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philam Strategic Growth Fund" id="114" weight="0.319">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philequity Dividend Yield Fund" id="115" weight="0.1865">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philequity Fund" id="116" weight="0.20280000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philequity PSE Index Fund" id="117" weight="0.20280000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philippine Stock Index Fund" id="118" weight="0.30820000000000003">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Philippine Stock Index Fund (Unit Class)" id="119" weight="0.1951">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Sun Life Prosperity Balanced Fund" id="120" weight="0.11129999999999998">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Sun Life Prosperity Equity Fund" id="121" weight="0.17670000000000002">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine High Dividend Equity Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="122" weight="0.1837">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." id="123" weight="0.1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Odyssey Philippine High Conviction Equity Fund" id="124" weight="0.12560000000000002">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="PAMI Equity Index Fund" id="125" weight="0.1158">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="PAMI Horizon Fund" id="126" weight="0.0613">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="PhilEquity MSCI Philippines Index Fund" id="127" weight="0.1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Philam Fund" id="128" weight="0.057699999999999994">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Philam Strategic Growth Fund" id="129" weight="0.11449999999999999">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Philequity Dividend Yield Fund" id="130" weight="0.13140000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Philippine Stock Index Fund" id="131" weight="0.1137">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Philippine Infrastructure Equity Index Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="132" weight="0.0436">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Premium Bond Fund" target="BPI Short Term Fund" id="133" weight="0.024399999999999998">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Premium Bond Fund" target="Sun Life Prosperity Peso Starter Fund" id="134" weight="0.049100000000000005">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI Short Term Fund" target="Sun Life Prosperity Peso Starter Fund" id="135" weight="0.024399999999999998">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Manulife Global Technology Equity Feeder Fund" id="136" weight="0.12929999999999997">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="BPI US Equity Index Feeder Fund (Php)" target="Manulife Global Thematic Opportunities Equity Feeder Fund" id="137" weight="0.0414">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." id="138" weight="0.4">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="MANULIFE EQUITY WEALTH FUND" id="139" weight="0.4">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Odyssey Philippine High Conviction Equity Fund" id="140" weight="0.36429999999999996">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="PAMI Equity Index Fund" id="141" weight="0.2986">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="PAMI Horizon Fund" id="142" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="PhilEquity MSCI Philippines Index Fund" id="143" weight="0.30000000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philam Fund" id="144" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philam Strategic Growth Fund" id="145" weight="0.30000000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philequity Dividend Yield Fund" id="146" weight="0.07">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philequity Fund" id="147" weight="0.28">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philequity PSE Index Fund" id="148" weight="0.28">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philippine Stock Index Fund" id="149" weight="0.29669999999999996">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Philippine Stock Index Fund (Unit Class)" id="150" weight="0.29700000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Sun Life Prosperity Balanced Fund" id="151" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Sun Life Prosperity Equity Fund" id="152" weight="0.2">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn Balanced Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="153" weight="0.2972">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="PhilEquity MSCI Philippines Index Fund" id="154" weight="0.1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Sun Life Prosperity Equity Fund" id="155" weight="0.034">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="First Metro Save and Learn FOCCUS Dynamic Fund, Inc." target="Sun Life Prosperity Philippine Stock Index Fund" id="156" weight="0.0436">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Odyssey Philippine High Conviction Equity Fund" id="157" weight="0.5004">
+        <attvalues>
+          <attvalue for="0" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="PAMI Equity Index Fund" id="158" weight="0.4023">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="PAMI Horizon Fund" id="159" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="PhilEquity MSCI Philippines Index Fund" id="160" weight="0.45199999999999996">
+        <attvalues>
+          <attvalue for="0" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philam Fund" id="161" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philam Strategic Growth Fund" id="162" weight="0.3886">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philequity Dividend Yield Fund" id="163" weight="0.1806">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philequity Fund" id="164" weight="0.4922000000000001">
+        <attvalues>
+          <attvalue for="0" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philequity PSE Index Fund" id="165" weight="0.4922000000000001">
+        <attvalues>
+          <attvalue for="0" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philippine Stock Index Fund" id="166" weight="0.3945">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Philippine Stock Index Fund (Unit Class)" id="167" weight="0.3303">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Sun Life Prosperity Balanced Fund" id="168" weight="0.1813">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Sun Life Prosperity Equity Fund" id="169" weight="0.3318">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="MANULIFE EQUITY WEALTH FUND" target="Sun Life Prosperity Philippine Stock Index Fund" id="170" weight="0.43000000000000005">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Manulife American Growth Equity Feeder Fund" target="Sun Life Prosperity World Equity Index Feeder Fund" id="171" weight="0.024">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Manulife Asia Best Select Equity Fund" target="Manulife Dragon Growth Equity Feeder Fund" id="172" weight="0.1238">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Manulife Global Technology Equity Feeder Fund" target="Manulife Global Thematic Opportunities Equity Feeder Fund" id="173" weight="0.1219">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="Manulife Income Builder Fund" target="Manulife Stable Income Fund" id="174" weight="0.4495">
+        <attvalues>
+          <attvalue for="0" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="PAMI Equity Index Fund" id="175" weight="0.5171">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="PAMI Horizon Fund" id="176" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="PhilEquity MSCI Philippines Index Fund" id="177" weight="0.33399999999999996">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philam Fund" id="178" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philam Strategic Growth Fund" id="179" weight="0.499">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philequity Dividend Yield Fund" id="180" weight="0.0484">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philequity Fund" id="181" weight="0.35950000000000004">
+        <attvalues>
+          <attvalue for="0" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philequity PSE Index Fund" id="182" weight="0.35950000000000004">
+        <attvalues>
+          <attvalue for="0" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philippine Stock Index Fund" id="183" weight="0.5082000000000001">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Philippine Stock Index Fund (Unit Class)" id="184" weight="0.3303">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Sun Life Prosperity Balanced Fund" id="185" weight="0.1813">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Sun Life Prosperity Equity Fund" id="186" weight="0.31479999999999997">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="Odyssey Philippine High Conviction Equity Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="187" weight="0.3214">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="PAMI Horizon Fund" id="188" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="PhilEquity MSCI Philippines Index Fund" id="189" weight="0.1986">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philam Fund" id="190" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philam Strategic Growth Fund" id="191" weight="0.4851">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philequity Fund" id="192" weight="0.2061">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philequity PSE Index Fund" id="193" weight="0.2061">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philippine Stock Index Fund" id="194" weight="0.5082000000000001">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Philippine Stock Index Fund (Unit Class)" id="195" weight="0.3303">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Sun Life Prosperity Balanced Fund" id="196" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Sun Life Prosperity Equity Fund" id="197" weight="0.2287">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Equity Index Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="198" weight="0.22970000000000002">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="PhilEquity MSCI Philippines Index Fund" id="199" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Philam Fund" id="200" weight="0.1182">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Philam Strategic Growth Fund" id="201" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Philippine Stock Index Fund" id="202" weight="0.12179999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Philippine Stock Index Fund (Unit Class)" id="203" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Sun Life Prosperity Balanced Fund" id="204" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Sun Life Prosperity Equity Fund" id="205" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PAMI Horizon Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="206" weight="0.0605">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philam Fund" id="207" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philam Strategic Growth Fund" id="208" weight="0.2">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philequity Dividend Yield Fund" id="209" weight="0.14">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philequity Fund" id="210" weight="0.28">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philequity PSE Index Fund" id="211" weight="0.28">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philippine Stock Index Fund" id="212" weight="0.19669999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Philippine Stock Index Fund (Unit Class)" id="213" weight="0.197">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Sun Life Prosperity Balanced Fund" id="214" weight="0.25">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Sun Life Prosperity Equity Fund" id="215" weight="0.5059">
+        <attvalues>
+          <attvalue for="0" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="PhilEquity MSCI Philippines Index Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="216" weight="0.6416000000000001">
+        <attvalues>
+          <attvalue for="0" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Bond Fund" target="Philam Fund" id="217" weight="0.13369999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Bond Fund" target="Philam Managed Income Fund" id="218" weight="0.1507">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Philam Strategic Growth Fund" id="219" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Philippine Stock Index Fund" id="220" weight="0.11929999999999999">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Philippine Stock Index Fund (Unit Class)" id="221" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Sun Life Prosperity Balanced Fund" id="222" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Sun Life Prosperity Equity Fund" id="223" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="224" weight="0.0616">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Philequity Fund" id="225" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Philequity PSE Index Fund" id="226" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Philippine Stock Index Fund" id="227" weight="0.4791000000000001">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Philippine Stock Index Fund (Unit Class)" id="228" weight="0.301">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Sun Life Prosperity Balanced Fund" id="229" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Sun Life Prosperity Equity Fund" id="230" weight="0.21089999999999998">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philam Strategic Growth Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="231" weight="0.2006">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Dividend Yield Fund" target="Philequity Fund" id="232" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Dividend Yield Fund" target="Philequity PSE Index Fund" id="233" weight="0.21000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Dividend Yield Fund" target="Sun Life Prosperity Balanced Fund" id="234" weight="0.044199999999999996">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Dividend Yield Fund" target="Sun Life Prosperity Equity Fund" id="235" weight="0.07">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Dividend Yield Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="236" weight="0.1129">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Philequity PSE Index Fund" id="237" weight="0.7000000000000002">
+        <attvalues>
+          <attvalue for="0" value="10" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Philippine Stock Index Fund" id="238" weight="0.20480000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Philippine Stock Index Fund (Unit Class)" id="239" weight="0.14">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Sun Life Prosperity Balanced Fund" id="240" weight="0.11129999999999998">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Sun Life Prosperity Equity Fund" id="241" weight="0.14">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="242" weight="0.1829">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity PSE Index Fund" target="Philippine Stock Index Fund" id="243" weight="0.20480000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity PSE Index Fund" target="Philippine Stock Index Fund (Unit Class)" id="244" weight="0.14">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity PSE Index Fund" target="Sun Life Prosperity Balanced Fund" id="245" weight="0.11129999999999998">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity PSE Index Fund" target="Sun Life Prosperity Equity Fund" id="246" weight="0.14">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philequity PSE Index Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="247" weight="0.1829">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund" target="Philippine Stock Index Fund (Unit Class)" id="248" weight="0.3297">
+        <attvalues>
+          <attvalue for="0" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund" target="Sun Life Prosperity Balanced Fund" id="249" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund" target="Sun Life Prosperity Equity Fund" id="250" weight="0.2268">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="251" weight="0.22920000000000001">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="Sun Life Prosperity Balanced Fund" id="252" weight="0.1371">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="Sun Life Prosperity Equity Fund" id="253" weight="0.22709999999999997">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Philippine Stock Index Fund (Unit Class)" target="Sun Life Prosperity Philippine Stock Index Fund" id="254" weight="0.22949999999999998">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Balanced Fund" target="Sun Life Prosperity Bond Fund�" id="255" weight="0.1855">
+        <attvalues>
+          <attvalue for="0" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Balanced Fund" target="Sun Life Prosperity Equity Fund" id="256" weight="0.32289999999999996">
+        <attvalues>
+          <attvalue for="0" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Balanced Fund" target="Sun Life Prosperity GS Fund" id="257" weight="0.1602">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Balanced Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="258" weight="0.24869999999999998">
+        <attvalues>
+          <attvalue for="0" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Bond Fund�" target="Sun Life Prosperity GS Fund" id="259" weight="0.3109">
+        <attvalues>
+          <attvalue for="0" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="Sun Life Prosperity Equity Fund" target="Sun Life Prosperity Philippine Stock Index Fund" id="260" weight="0.506">
+        <attvalues>
+          <attvalue for="0" value="7" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
